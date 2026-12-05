@@ -1,0 +1,14 @@
+ESTRUCTURA 17: "Establecimientos donde labora el trabajador"
+Para importar información en el T-Registro de los establecimientos donde labora el trabajador, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo: RP_###########.est
+########### = Es el RUC del empleador que efectua el registro.
+Estructura del archivo de texto
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del trabajador	Texto	2	Ver tabla 3
+2	Número de documento del trabajador	Texto	15
+3	País emisor del documento	Texto	3	Observación: Ver tabla 26. Obligatorio para los tipos de documento 07 -  Pasaporte y 24 - Documento de identidad extranjero.
+4	RUC propio o del empleador a quien destaco o desplazo Personal	Texto	11	Si labora en establecimiento propio ingrese el RUC del empleador. Si labora en establecimiento de un tercero, ingrese el RUC del empleador al que lo destaca o desplaza.
+5	Código de establecimiento	Texto	4	Ingrese el código del establecimiento donde labora, propio o de tercero. De laborar en el establecimiento de un tercero, este previamente debe haber sido seleccionado en Establecimientos donde destaco/Empleadores a quienes destaco o desplazo personal. De no existir el código esta información no se carga.
+Importante:
+Los campos deben estar separados por el carácter "|"
+Para obtener los códigos de establecimiento que usted o el empleador a quien destaca o desplaza registran en el RUC, ingrese a la "Consulta RUC" existente en SUNAT Virtual.

@@ -1,0 +1,20 @@
+ESTRUCTURA 19:  Pensionista - Detalle de ingresos, tributos y descuentos
+Para importar en el PLAME la información de ingresos y demás conceptos del pensionista, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo: ffffaaaamm###########.pen
+Donde:
+ffff = Es el código del formulario (0601)
+aaaa = Es el año del período que se está importando.
+mm = Es el mes del periodo que se está importando.
+########### = Es el RUC de la empresa a la que pertenece el pensionista.
+Estructura del archivo de texto:
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del pensionista	Texto	2	Ver tabla 3.  Sólo tipos 01, 04 y 07.
+2	Número de documento del pensionista	Texto	15
+3	Código de concepto o ingreso	Numérico	4	Ver tabla 22. No incluir códigos 0100, 0200, 0300, 0400, 0500, 0600, 0601, 0602, 0604, 0605, 0606, 0607, 0608, 0609, 0610, 0612, 0613, 0614, 0700, 0702, 0704, 0705, 0800, 0801, 0802, 0803, 0804, 0805, 0806, 0807, 0808, 0810, 811.
+4	Monto devengado	Numérico	7,2	Obligatorio si se consignó importe en la columna de monto pagado /descontado.
+5	Monto pagado / descontado	Numérico	7,2	Obligatorio si se consignó importe en la columna de monto devengado.
+Importante:
+-  Los campos deben estar separados por el carácter "|"
+- Los datos numéricos pueden ser montos enteros (sin separador decimal).
+Si son decimales deben llevar separador (punto decimal) y dos dígitos decimales como máximo.
+- Para el caso de los códigos 703, 706, 707, 603, 611 y 809 sólo se considera el monto consignado en la columna pagado/descontado.

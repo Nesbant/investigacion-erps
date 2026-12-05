@@ -1,0 +1,36 @@
+ESTRUCTURA 5: "Datos del TRABAJADOR"
+Para importar en el T-Registro la información de los trabajadores de un empleador, incluyendo a prestadores de servicios a que se refiere el numeral ii) y iii) del literal d) del artículo 1° del Decreto Supremo N.° 018-2007-TR y modificatorias, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo :  RP_###########.tra
+########### = Es el RUC del empleador que realizará la inscripción en el T-Registro.
+Estructura del archivo de texto
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del trabajador (TD)	Texto	2	Ver tabla 3. Solo tipo 01 - DNI; 04 – Carné de Extranjería; 07 - Pasaporte; 09 - Carné de Solicit. de Refugio; 22 - Carné de Ident.-RR EE; 23 - Carné PTP y 24 - Documento de identidad extranjero.
+2	N.° de documento del trabajador	Texto	15
+3	País emisor del documento	Texto	3	Observación: Ver tabla 26. Obligatorio para los tipos de documento 07 -  Pasaporte y 24 - Documento de identidad extranjero”.
+4	Regimen Laboral (1)	Texto	2	Ver tabla 33
+5	Situación Educativa (2)	Texto	2	Ver tabla 9. No aplica a los TT: 23, 66 y 71.
+6	Ocupación	Texto	6	Ver tabla 10(S.Púb y otras entid) y T30 (Sector Privado). No aplica a los TT:23, 66 y 71.
+7	Discapacidad	Texto	1	1:Si / 0:No. No aplica al TT 66.
+8	CUSPP	Texto	12	Solo para trabajadores afiliados a una AFP.
+9	SCTR Pensión	Texto	1	0:Ninguno / 1:ONP / 2: Cía privada. No se habilita para los TT: 88 y 98.
+10	Tipo de contrato de trabajo/condición laboral (1)	Texto	2	Ver tabla 12.
+11	Sujeto a régimen alternativo, acumulativo o atípico de jornada de trabajo y descanso.	Texto	1	1:Si / 0:No. No aplica a los TT: 23, 66 y 71.
+12	Sujeto a jornada de trabajo máxima	Texto	1	1:Si / 0:No. No aplica a los TT: 23, 66 y 71.
+13	Sujeto a horario nocturno	Texto	1	1:Si / 0:No. No aplica a los TT: 23, 66 y 71.
+14	Es sindicalizado (1)	Texto	1	1:Si / 0:No.
+15	Periodicidad de la remuneración o ingreso (1)	Texto	1	Ver tabla 13.
+16	Monto de la remuneración básica inicial de los trabajadores sujetos al régimen del D.Leg. 728	Numérico	7,2	Aplicable a los trabajadores que se inscriban a partir de la entrada del T-Registro.
+17	Situación	Texto	2	Ver tabla 15.
+18	Rentas de 5ta categoría exoneradas (inciso e) del Art. 19 de la Ley del Impuesto a la Renta)	Texto	1	1:Si / 0:No. No aplica a los TT: 23, 66, 67 y 71.
+19	Situación especial del trabajador	Texto	1	Ver tabla 35. No aplica a los TT:23, 66 y 71.
+20	Tipo de pago (1)	Texto	1	Ver tabla 16.
+21	Categoría ocupacional del trabajador	Texto	2	Ver tabla 24. No aplica a los TT: 19, 20, 21, 23, 66 71, 88, 89, 90, 91 y 98.
+22	Convenio para evitar la doble tributación	Texto	1	Ver tabla 25. No aplica a los TT: 23, 66, 67 y 71.
+23	N.° de RUC	Texto	11	Solo para los CAS (tipo de trabajador = 67).
+Importante:
+(1) Datos no aplicables al tipo de trabajador 23, 66, 71 y 73.
+(2) Antes Nivel Educativo. Vigente a partir del 01/07/2014.
+Los campos deben estar separados por el carácter "|"
+Los datos numéricos deben registrarse sin comas.
+Pueden ser montos enteros (sin separador decimal).
+Si son decimales deben llevar separador (punto decimal) y dos dígitos decimales como máximo

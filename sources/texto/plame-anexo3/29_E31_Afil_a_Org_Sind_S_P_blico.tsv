@@ -1,0 +1,16 @@
+ESTRUCTURA N° 31 - "Datos de Afiliación a un Organización Sindical de Servidores Públicos"
+Para importar al T-Registro la afiliación de los trabajadores a una Organización Sindical de Servidores Públicos, la entidad pública empleadora, elabora un archivo con el siguiente nombre:
+Nombre del archivo :  RP_###########.aos
+########### = Es el RUC del empleador que realizará la inscripción en el T-Registro.
+Estructura del archivo de texto
+Nro.	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento de identidad	Texto	2	Ver tabla 3. Solo tipo 01 - DNI, 04 - Carné de Extranjería, 07 - Pasaporte, 09 - Carné de Solicit. de Refugio, 22 - Carné de indent. - RR EE, 23 - Carné PTP y 24 - Documento de Identidad Extranjero.
+2	N° de documento de identidad	Texto	15
+3	País emisior del documento	Texto	3	Observación: ver tabla 26. Obligatorio para los tipos de documento 07 - Pasaporte y 24 - Documento de identidad Extranjero.
+4	categoría	Texto	1	Solo aplica para la categoría: 1: Trabajador.
+5	Código de la Organización Sindical de Servidores Públicos a la que se encuentra el/la Trabajador (a) afiliado (a)	Texto	8	Ver Tabla N° 37, denominada: “Organizaciones Sindicales de Servidores Públicos”.
+6	Fecha de Afiliación del Trabajador (a) a la Organización Sindical de Servidores Públicos	Fecha	-----	En formato dd/mm/aaaa
+7	Fecha de Desafiliación de la Organización Sindical de Servidores Públicos del Trabajador (a)	Fecha	-----	En formato dd/mm/aaaa
+Importante:
+-  Los campos deben estar separados por el carácter "|"
+- Estructura incorporada con la R.M. N° 170-2023-TR aprobada por el Ministerio de Trabajo y Promoción del Empleo.

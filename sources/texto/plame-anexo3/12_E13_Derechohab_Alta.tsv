@@ -1,0 +1,60 @@
+ESTRUCTURA 13: "Importar Datos de derechohabientes - ALTAS"
+Para importar información de los derechohabientes de los trabajadores, pensionistas  Prestadores de Servicios a que se refiere el numeral iii) del literal d) del artículo 1° del D.S. N.° 15-2010/TR de un determinado empleador, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo: RD_RRRRRRRRRRR_DDMMAAAA_ALTA.TXT
+DONDE:
+RD: PREFIJO
+RRRRRRRRRRR = Es el RUC del empleador al que pertenece el trabajador o pensionista
+DDMMAAAA= Es la fecha en que se va a remitir el archivo a través de SOL.
+Estructura del archivo de texto
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del trabajador o pensionista	Texto	2	Ver tabla 3.  Sólo tipos 01, 04 y 07.
+2	Número de documento del trabajador o pensionista	Texto	15
+3	Tipo de documento del derechohabiente	Texto	2	Ver tabla 3. Sólo tipos 01, 04 y 07.
+4	Número de documento del derechohabiente	Texto	15
+5	País emisor del documento	Texto	3	Ver tabla 26.
+6	Fecha de nacimiento	Fecha	-	En formato dd/mm/aaaa
+7	Apellido paterno del derechohabiente	Texto	40
+8	Apellido materno del derechohabiente	Texto	40
+9	Nombres del derechohabiente	Texto	40
+10	Sexo	Texto	1	1: Masculino / 2:Femenino
+11	Vínculo familiar	Texto	2	Ver tabla 19
+12	Tipo de Documento que acredita el vínculo	Texto	2	Ver tabla 27.
+13	N.° de Documento que acredita el vínculo	Texto	20	Obligatorio para el vínculo Concubino(a) e Hijo mayor de edad incapacitado permanente.
+14	Mes de concepción	Texto	6	Solo para Gestante. En formato mmaaaa.
+15	Dirección 1 del derechohabiente - tipo de vía (1)	Texto	2	Ver tabla 5.
+16	Dirección 1 del derechohabiente - Nombre de vía (1)	Texto	20
+17	Dirección 1 del derechohabiente - Número de vía (1)	Texto	4
+18	Dirección 1 del derechohabiente - Departamento (1)	Texto	4
+19	Dirección 1 del derechohabiente - Interior (1)	Texto	4
+20	Dirección 1 del derechohabiente - Manzana (1)	Texto	4
+21	Dirección 1 del derechohabiente - Lote (1)	Texto	4
+22	Dirección 1 del derechohabiente - Kilometro (1)	Texto	4
+23	Dirección 1 del derechohabiente - Block (1)	Texto	4
+24	Dirección 1 del derechohabiente - Etapa (1)	Texto	4
+25	Dirección 1 del derechohabiente - Tipo de zona (1)	Texto	2	Ver tabla 6
+26	Dirección 1 del derechohabiente - Nombre de zona (1)	Texto	20
+27	Dirección 1 del derechohabiente - Referencia (1)	Texto	40
+28	Dirección 1 del derechohabiente - UBIGEO (1)	Texto	6	Ver tabla 28
+29	Dirección 2 del derechohabiente - Tipo de vía	Texto	2	Ver tabla 5
+30	Dirección 2 del derechohabiente - Nombre de vía	Texto	20
+31	Dirección 2 del derechohabiente - Número de vía	Texto	4
+32	Dirección 2 del derechohabiente - Departamento	Texto	4
+33	Dirección 2 del derechohabiente - Interior	Texto	4
+34	Dirección 2 del derechohabiente - Manzana	Texto	4
+35	Dirección 2 del derechohabiente - Lote	Texto	4
+36	Dirección 2 del derechohabiente - Kilometro	Texto	4
+37	Dirección 1 del derechohabiente - Block	Texto	4
+38	Dirección 1 del derechohabiente - Etapa	Texto	4
+39	Dirección 2 del derechohabiente - Tipo de zona	Texto	2	Ver tabla 6
+40	Dirección 2 del derechohabiente - Nombre de zona	Texto	20
+41	Dirección 2 del derechohabiente - Referencia	Texto	40
+42	Dirección 2 del derechohabiente - UBIGEO	Texto	6	Ver tabla 28
+43	Indicador Centro Asistencial EsSalud	Texto	1	Se registrará este dato cuando el derechohabiente registre 2 direcciones. Indicará  1 para que se considere la Dirección 1 y 2 cuando se tome como referente la Dirección 2. La dirección que seleccione será considerada por el EsSalud para la asignación del Centro donde le brindará las prestaciones de salud.
+44	Teléfono – código de la ciudad  (larga distancia nacional)	Texto	2	Ver tabla 29
+45	Teléfono – número de teléfono	Texto	10
+46	Correo electrónico	Texto	50	Debe contener el símbolo arroba "@".
+Importante:
+(1) Solo se debe registrar información en los campos del 15 al 28, cuando el derechohabiente se identifique con Pasaporte, Carné de extranjería o DNI de menor de edad. Para DNI de mayores de edad, de consignarse información en la dirección 1, ésta no será registrada.
+Adicionalmente, el empleador podrá registrar una segunda dirección para todos los derechohabientes.
+Los campos deben estar separados por el carácter "|"
+Los datos numéricos deben registrarse sin comas.

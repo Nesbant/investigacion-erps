@@ -1,0 +1,640 @@
+                                       CAPITULO XII
+
+  DE LA ADMINISTRACIÓN DEL IMPUESTO Y SU DETERMINACIÓN SOBRE
+                        BASE PRESUNTA
+   (Capítulo XII sustituido por el Artículo 36 del Decreto Supremo N° 134-2004-EF, publicado el
+                           05.10.2004 y vigente a partir del 06.10.2004)
+                                                                         Ver Capítulo XII anterior
+
+
+
+Artículo 59.- APLICACIÓN DE LAS PRESUNCIONES
+
+La presunción a que se refiere el inciso 1) del Artículo 91° de la Ley, también será
+de aplicación cuando se comprueben diferencias entre los incrementos patrimoniales
+y los ingresos percibidos, declarados o no.
+
+Tratándose de las presunciones a que se refiere el Artículo 93° de la Ley, sólo se
+aplicarán cuando no sea posible determinar la obligación tributaria sobre base cierta
+y cuando no sea aplicable alguna otra presunción establecida en el Código Tributario.
+
+Artículo 60.- MÉTODOS DE DETERMINACIÓN DE INCREMENTO
+PATRIMONIAL CUYO ORIGEN NO PUEDE SER JUSTIFICADO
+
+Para efecto de la determinación de la obligación tributaria en base a la presunción a
+que se refiere el Artículo 52 y el inciso 1) del Artículo 91 de la Ley, se tendrá en
+cuenta lo siguiente:
+
+       a) Definiciones
+       Para los efectos de esta presunción, se entenderá por:
+
+       1. Patrimonio.- Al conjunto de activos (bienes) deducidos los pasivos
+          (obligaciones) del deudor tributario.
+
+       2. Pasivos.- Al conjunto de obligaciones que guarden relación directa con el
+          patrimonio adquirido y que sean demostradas fehacientemente.
+
+       3. Patrimonio Inicial.- Al patrimonio del deudor tributario determinado por la
+          SUNAT al 1 de enero del ejercicio, según información obtenida del propio
+          deudor tributario y/o de terceros.
+
+       4. Patrimonio Final.- Al determinado por la SUNAT al 31 de diciembre del
+          ejercicio gravable, sumando al patrimonio inicial las adquisiciones de
+          bienes, los depósitos en las cuentas de entidades del sistema financiero
+          nacional o del extranjero, los ingresos de dinero en efectivo y otros
+          activos; y deduciendo las transferencias de propiedad, los retiros de las
+          cuentas antes mencionadas, los préstamos de dinero que reúnan los
+          requisitos a que se refiere el artículo 60-A y otros pasivos.
+
+           Para efecto de determinar el patrimonio final:
+
+           (i)      Se    considerarán      las   adquisiciones,    depósitos, ingresos,
+                    transferencias y retiros efectuados por el deudor tributario durante
+                    el ejercicio, sean a título oneroso o gratuito.
+           (ii)     No se computarán los depósitos en cuentas de entidades del
+                    sistema financiero nacional o del extranjero que correspondan a
+                    operaciones entre terceros que cumplan con los requisitos previstos
+                    en el cuarto párrafo del artículo 92 de la Ley, ni los retiros
+                    vinculados con dichos depósitos.
+   Sin embargo, si por causas imputables al deudor tributario no fuera posible
+   determinar el patrimonio final de acuerdo a lo indicado en los párrafos
+   precedentes, la SUNAT lo determinará considerando los bienes y depósitos
+   existentes al 31 de diciembre.
+
+5. Variación patrimonial.- A la diferencia entre el patrimonio final y el
+   patrimonio inicial del ejercicio.
+
+6. Consumos.- A todas aquellas erogaciones de dinero efectuadas durante el
+   ejercicio, destinadas a gastos personales tales como alimentación,
+   vivienda, vestido, educación, transporte, energía, recreación, entre otros,
+   y/o a la adquisición de bienes que al final del ejercicio no se reflejan en su
+   patrimonio, sea por extinción, enajenación o donación, entre otros.
+   También se consideran consumos a los retiros de las cuentas de entidades
+   del sistema financiero nacional o del extranjero de fondos depositados
+   durante el ejercicio, excepto aquellos que correspondan a operaciones
+   entre terceros que cumplan con los requisitos previstos en el cuarto
+   párrafo del artículo 92 de la Ley.
+   (Inciso a) del artículo 60 modificado por el artículo 1 del Decreto Supremo
+   N.° 259-2022-EF, publicado el 15.11.2022 y vigente desde el 1.1.2023).
+
+
+
+         TEXTO ANTERIOR
+
+         a) Definiciones
+            Para los efectos de esta presunción, se entenderá por:
+                 1. Patrimonio.- Al conjunto de activos (bienes) deducidos los pasivos
+                 (obligaciones) del deudor tributario.
+
+                2. Pasivos.- Al conjunto de obligaciones que guarden relación directa con el
+                patrimonio adquirido y que sean demostradas fehacientemente.
+
+                3. Patrimonio Inicial.- Al patrimonio del deudor tributario determinado por la
+                Administración Tributaria al 1 de enero del ejercicio, según información
+                obtenida    del     propio      deudor    tributario    y/o    de    terceros.
+
+                4. Patrimonio Final.- Al determinado por la Administración Tributaria al 31
+                de diciembre del ejercicio gravable, sumando al patrimonio inicial las
+                adquisiciones de bienes, los depósitos en las cuentas de entidades del
+                sistema financiero, los ingresos de dinero en efectivo y otros activos; y,
+                deduciendo las transferencias de propiedad, los retiros de las cuentas antes
+                mencionadas, los préstamos de dinero que reúnan los requisitos a que se
+                refiere el Artículo 60°-A y otros pasivos. Para tal efecto, se tomará en cuenta
+                las adquisiciones, depósitos, ingresos, transferencias y retiros efectuados por
+                el deudor tributario durante el ejercicio, sean a título oneroso o gratuito.
+
+                Sin embargo, si por causas imputables al deudor tributario no fuera posible
+                determinar el patrimonio final de acuerdo a lo indicado en el párrafo
+                precedente, la SUNAT lo determinará considerando los bienes y depósitos
+                existentes al 31 de diciembre.
+
+                5. Variación patrimonial.- A la diferencia entre el patrimonio final menos el
+                patrimonio inicial del ejercicio.
+
+                6. Consumos.- A todas aquellas erogaciones de dinero efectuadas durante
+                el ejercicio, destinadas a gastos personales tales como alimentación,
+                vivienda, vestido, educación, transporte, energía, recreación, entre otros, y/o
+                a la adquisición de bienes que al final del ejercicio no se reflejan en su
+                patrimonio, sea por extinción, enajenación o donación, entre otros. También
+                se consideran consumos a los retiros de las cuentas de entidades del sistema
+                financiero de fondos depositados durante el ejercicio.
+b) Signos exteriores de riqueza
+
+De conformidad con el segundo párrafo del Artículo 92° de la Ley, la SUNAT
+podrá determinar el incremento patrimonial tomando en cuenta los signos
+exteriores de riqueza, tales como el valor del inmueble donde resida
+habitualmente el contribuyente y su familia o el alquiler que paga por el
+mismo, el valor de las fincas de recreo o esparcimiento, los vehículos,
+embarcaciones, caballerizas de lujo, el número de servidores, viajes al
+exterior, clubes sociales, gastos en educación, obras de arte, entre otros.
+
+Para tal efecto, se tomará el valor de adquisición, producción o construcción,
+según corresponda, sin perjuicio de lo previsto en el inciso f). En caso de haber
+adquirido el bien a título gratuito, se tomará el valor de mercado.
+
+c) Exclusiones
+
+Para los efectos de esta presunción no se tomarán en cuenta las nuevas
+acciones recibidas producto de una capitalización de utilidades, la fluctuación
+de valores, entre otros, cuya propiedad no hubiera sido transferida por el
+deudor tributario.
+
+d) Métodos para determinar el incremento patrimonial
+
+Para determinar el incremento patrimonial en el ejercicio sujeto a fiscalización,
+la SUNAT utilizará, a su elección, cualquiera de los métodos que se señalan a
+continuación, siendo de aplicación, en cada uno de ellos, lo dispuesto en el
+artículo 92 de la Ley:
+
+ 1. Método del Balance más Consumo:
+    Consiste en adicionar a las variaciones patrimoniales del ejercicio, los
+    consumos.
+
+ 2. Método de Adquisiciones y Desembolsos:
+    Consiste en sumar las adquisiciones de bienes, a título oneroso o gratuito,
+    los depósitos en las cuentas de entidades del sistema financiero nacional
+    o del extranjero, excepto aquellos que correspondan a operaciones entre
+    terceros que cumplan con los requisitos previstos en el cuarto párrafo del
+    artículo 92 de la Ley, los gastos y, en general, todos los desembolsos
+    efectuados durante el ejercicio. Asimismo, se deducirán las adquisiciones
+    y los depósitos provenientes de préstamos que cumplan los requisitos a
+    que se refiere el artículo 60-A.
+
+    Tratándose de bienes y depósitos en cuentas, no es necesario distinguir
+    si estos se reflejan en el patrimonio al final del ejercicio.
+
+    Como desembolsos se computarán, incluso, las disposiciones de dinero
+    para pagos de consumos realizados a través de tarjetas de crédito, cuotas
+    de préstamos, pago de tributos, entre otros. No se computarán los
+    desembolsos realizados para la adquisición de bienes considerados en el
+    primer párrafo de este numeral.
+
+    El incremento patrimonial se determinará, en ambos métodos,
+    deduciendo el patrimonio que no implique una variación patrimonial y/o
+    consumo, tales como las transferencias entre cuentas del propio deudor
+ tributario, las diferencias de cambio, los préstamos, los intereses, la
+ adquisición de bienes y/o consumos realizados en el ejercicio con rentas
+ e ingresos percibidos en el ejercicio y/o en ejercicios anteriores y
+ dispuestos o retirados con tal fin.
+
+(Inciso d) del artículo 60 modificado por el artículo 1 del Decreto Supremo
+N.° 259-2022-EF, publicado el 15.11.2022 y vigente desde el 1.1.2023).
+
+
+
+     TEXTO ANTERIOR
+
+     d) Métodos para determinar el incremento patrimonial
+
+     Para determinar el incremento patrimonial en el ejercicio sujeto a fiscalización,
+     la SUNAT utilizará, a su elección, cualquiera de los métodos que se señalan a
+     continuación, siendo de aplicación, en cada uno de ellos, lo dispuesto en el
+     Artículo 92° de la Ley:
+
+                 1. Método del Balance más Consumo:
+
+                 Consiste en adicionar a las variaciones patrimoniales del ejercicio,
+                 los consumos.
+
+                 2. Método de Adquisiciones y Desembolsos:
+
+                 Consiste en sumar las adquisiciones de bienes, a título oneroso o
+                 gratuito, los depósitos en las cuentas de entidades del sistema
+                 financiero, los gastos y, en general, todos los desembolsos
+                 efectuados durante el ejercicio. Asimismo, se deducirán las
+                 adquisiciones y los depósitos provenientes de préstamos que
+                 cumplan los requisitos a que se refiere el Artículo 60°-A.
+
+                 Tratándose de bienes y depósitos en cuentas, no es necesario
+                 distinguir si éstos se reflejan en el patrimonio al final del ejercicio.
+
+                 Como desembolsos se computarán, incluso, las disposiciones de
+                 dinero para pagos de consumos realizados a través de tarjetas de
+                 crédito, cuotas de préstamos, pago de tributos, entre otros. No se
+                 computarán los desembolsos realizados para la adquisición de
+                 bienes considerados en el primer párrafo de este numeral.
+
+                 El incremento patrimonial se determinará, en ambos métodos,
+                 deduciendo el patrimonio que no implique una variación patrimonial
+                 y/o consumo, tales como las transferencias entre cuentas del propio
+                 deudor tributario, las diferencias de cambio, los préstamos, los
+                 intereses, la adquisición de bienes y/o consumos realizados en el
+                 ejercicio con rentas e ingresos percibidos en el ejercicio y/o en
+                 ejercicios anteriores y dispuestos o retirados con tal fin.
+d1)      Tipos de cambio aplicables
+
+      1. Para la determinación del incremento patrimonial conforme al
+      Método del Balance más Consumo se deberá tener en cuenta lo
+      siguiente:
+
+             1.1        El importe del patrimonio inicial del ejercicio sujeto a
+             fiscalización será el que corresponda al patrimonio final al 31
+             de diciembre del ejercicio precedente, el cual se determinará
+             conforme a lo señalado en el numeral 1.2.
+
+             1.2.       En la determinación del patrimonio final del ejercicio
+             sujeto a fiscalización se deberá considerar lo siguiente:
+
+                    i) A fin de reexpresar en moneda nacional los elementos
+                    del patrimonio al 31 de diciembre de dicho ejercicio, que
+                    se encuentren expresados en moneda extranjera,
+                    tratándose de activos o pasivos se utilizará el tipo de
+                    cambio promedio ponderado compra cotización de
+                    oferta y demanda que corresponde al cierre de
+                    operaciones de dicha fecha.
+
+                    ii) Para   reexpresar   en    moneda     nacional  las
+                    adquisiciones de bienes cuya contraprestación se pactó
+                    en moneda extranjera, se utilizará el tipo de cambio
+                    promedio ponderado compra cotización de oferta y
+                    demanda que corresponda al cierre de operaciones de la
+                    fecha en que se efectuó dicha adquisición.
+
+             1.3      Para la determinación del consumo se utilizará el tipo
+             de cambio promedio ponderado compra cotización de oferta y
+             demanda que corresponde al cierre de operaciones de las
+             fechas que se señalan a continuación:
+
+                    i) A fin de reexpresar en moneda nacional los consumos
+                    cuya contraprestación es pactada en moneda
+                    extranjera, incluyendo las adquisiciones de bienes cuya
+                    contraprestación es pactada en moneda extranjera y
+                    que al final del ejercicio no se reflejan en el patrimonio
+                    del deudor tributario, se utilizará el tipo de cambio que
+                    corresponde a la fecha en que se efectuaron tales
+                    consumos.
+
+                    ii) Para retiros de moneda extranjera de las cuentas en
+                    entidades del Sistema Financiero, así como retiros de
+                    efectivo en moneda extranjera del patrimonio del
+                    deudor tributario, y de los cuales se desconoce el destino
+                    dado a los mismos, se utilizará el tipo de cambio que
+                    corresponde a la fecha en que se efectuaron tales
+                    retiros.
+
+      2. Tratándose del Método de Adquisiciones y Desembolsos, para la
+      determinación del incremento patrimonial del ejercicio sujeto a
+      fiscalización, se utilizará el tipo de cambio promedio ponderado compra
+      cotización de oferta y demanda que corresponde al cierre de
+      operaciones de las fechas que se señalan a continuación:
+              2.1       A fin de reexpresar en moneda nacional las
+              adquisiciones de bienes cuya contraprestación es pactada en
+              moneda extranjera, se utilizará el tipo de cambio que
+              corresponde a la fecha en que se efectúe dicha adquisición.
+
+              2.2       A fin de reexpresar en moneda nacional los gastos y
+              desembolsos expresados en moneda extranjera, se utilizará el
+              tipo de cambio que corresponde a la fecha en que éstos se
+              efectúen.
+
+              2.3      A fin de reexpresar en moneda nacional los depósitos
+              en moneda extranjera en las cuentas en entidades del Sistema
+              Financiero, se utilizará el tipo de cambio que corresponde a la
+              fecha en que se efectúen tales depósitos.
+
+       3. Para efecto de la determinación del incremento patrimonial no
+       justificado, la venta o compra de moneda extranjera se considerará
+       efectuada según el tipo de cambio promedio ponderado compra o
+       venta, respectivamente, cotización de oferta y demanda, que
+       corresponde al cierre de operaciones de la fecha en que se efectúen
+       tales operaciones.
+
+       4. A fin de reexpresar en moneda nacional las rentas e ingresos a que
+       se refiere el numeral 1 del inciso e), percibidos por el deudor tributario
+       en moneda extranjera, así como las donaciones u otras liberalidades a
+       que se refiere el numeral 2 del mismo inciso, expresadas en moneda
+       extranjera, se utilizará el mismo tipo de cambio que se emplee en la
+       determinación del incremento patrimonial para la reexpresión en
+       moneda nacional de los conceptos expresados en moneda extranjera,
+       que se justifiquen con tales rentas, ingresos, donaciones u otras
+       liberalidades, según corresponda.
+
+       5. Los tipos de cambio referidos en el presente inciso son los
+       publicados por la Superintendencia de Banca, Seguros y
+       Administradoras Privadas de Fondos de Pensiones en su página web o
+       en el Diario Oficial El Peruano.
+
+       Si la referida Superintendencia no publica el tipo de cambio promedio
+       ponderado compra y/o promedio ponderado venta correspondiente a
+       las fechas señaladas en el presente inciso, se deberá utilizar el tipo de
+       cambio que corresponde al cierre de operaciones del último día anterior
+       a tales fechas, según corresponda. Para este efecto, se considera
+       como último día anterior al último día respecto del cual la citada
+       Superintendencia hubiere efectuado la publicación correspondiente,
+       aun cuando dicha publicación se efectúe con posterioridad a las fechas
+       señaladas en los numerales anteriores”.
+
+(Inciso d1) del artículo 60°, incorporado por el Artículo 22° del Decreto
+Supremo N° 219-2007-EF, publicado el 31.12.2007 y vigente a partir del
+01.01.2008)
+
+e) Determinación del incremento patrimonial no justificado
+
+Del incremento patrimonial determinado conforme al inciso precedente, se
+deducirán:
+1. Las rentas e ingresos percibidos por el deudor tributario en el ejercicio,
+previa comprobación de la SUNAT, aun cuando no hubiere presentado la
+declaración. Para tal efecto, no forman parte de las rentas o ingresos:
+
+(i) Las rentas fictas.
+(ii) Las retenciones y otros descuentos, tales como los realizados por mandato
+judicial, debidamente comprobados por la SUNAT.
+(iii) Las rentas o ingresos a que se refieren los incisos b) y c) del artículo 52
+de la Ley.
+(iv) Los ingresos provenientes de préstamos, cumplan o no los requisitos a
+que se refiere el artículo 60-A.
+
+2. Las adquisiciones de bienes por donaciones u otras liberalidades, que
+consten en escritura pública, documento de fecha cierta o en documento que
+las acredite de manera fehaciente, según correspondan, de acuerdo con lo
+establecido en el inciso a) del segundo párrafo del artículo 52 de la Ley.
+
+El incremento patrimonial no justificado estará constituido por la parte del
+incremento patrimonial que no haya sido absorbido por las deducciones a que
+se refiere este inciso.
+
+(Inciso e) del artículo 60 modificado por el artículo 1 del Decreto Supremo
+N.° 259-2022-EF, publicado el 15.11.2022 y vigente desde el 1.1.2023).
+
+
+
+         TEXTO ANTERIOR
+
+         e)   Determinación    del    incremento     patrimonial    no    justificado
+
+         Del incremento patrimonial determinado conforme al inciso precedente, se
+         deducirán:
+
+                1. Las rentas e ingresos percibidos por el deudor tributario en el
+                   ejercicio, previa comprobación de la SUNAT, aun cuando no
+                   hubiere presentado la declaración. Para tal efecto, no forman
+                   parte de las rentas o ingresos:
+                       (i) Las rentas fictas.
+                       (ii) Las retenciones y otros descuentos, tales como los
+                       realizados por mandato judicial, debidamente comprobados
+                       por la Administración Tributaria.
+                       (iii) Las rentas o ingresos a que se refieren los incisos b) y
+                       c) del Artículo 52° de la Ley.
+                       (iv) Los ingresos provenientes de préstamos, cumplan o no
+                       los requisitos a que se refiere el Artículo 60°-A.
+
+                2. Las adquisiciones de bienes por donaciones u otras liberalidades,
+                que consten en escritura pública o en otro documento fehaciente.
+
+                El incremento patrimonial no justificado estará constituido por la
+                parte del incremento patrimonial que no haya sido absorbido por las
+                deducciones a que se refiere este inciso.
+       f) Valor de Mercado
+
+       Tratándose de bienes cuyo valor asignado ofreciere dudas, la SUNAT podrá
+       ajustarlo al valor de mercado.
+
+       g) Renta neta presunta
+
+       La renta neta presunta estará constituida por el incremento patrimonial no
+       justificado, la misma que deberá adicionarse a la renta de trabajo.
+
+(Inciso g) del artículo 60° sustituido por el Artículo 11° del Decreto Supremo N° 313-
+2009-EF, publicado el 30.12.2008 y vigente desde el 31.12.2009).
+
+          TEXTO ANTERIOR
+
+          g) Renta neta presunta
+
+          La renta neta presunta estará constituida por el incremento
+          patrimonial no justificado, la misma que deberá adicionarse a la renta
+          neta global o a la renta neta de tercera categoría, según
+          corresponda, conforme a lo establecido en el Código Tributario.
+
+
+Artículo 60-A.- JUSTIFICACIÓN DE LOS INCREMENTOS PATRIMONIALES
+
+ De conformidad con el inciso e) del artículo 52 de la Ley y el último párrafo del
+artículo 8 de la Ley N.° 28194, los préstamos de dinero sólo podrán justificar los
+incrementos patrimoniales cuando:
+
+          1. El préstamo otorgado esté vinculado directamente con la necesidad de
+adquisición del patrimonio y/o de incurrir en un consumo cuyo origen se requiera
+justificar.
+
+         2. El mutuante se encuentre plenamente identificado y no tenga la condición
+de no habido, ni la condición de sujeto sin capacidad operativa, al momento de
+suscribir el contrato ni al momento de efectuar el desembolso del dinero.
+
+         3. El mutuatario comunique a la SUNAT que el mutuante, al momento de
+suscribir el contrato o al momento de efectuar el desembolso del dinero:
+
+          (i) es residente de un país o territorio no cooperante o de baja o nula
+imposición o un establecimiento permanente situado o establecido en tales países o
+territorios y/o,
+
+        (ii) ha canalizado el préstamo a través de empresas bancarias o financieras
+residentes de países o territorios no cooperantes o de baja o nula imposición o
+establecimientos permanentes situados o establecidos en tales países o territorios,
+
+         En dicha comunicación el mutuatario debe identificar al mutuante, al (los)
+país(es) o territorio(s) no cooperante(s) o de baja o nula imposición involucrado(s)
+y a la(s) empresa(s) bancaria(s) o financiera(s), que correspondan, y señalar,
+además, el monto del préstamo recibido y el plazo y número de cuotas pactadas,
+entre otra información vinculada al préstamo que se establezca mediante resolución
+de superintendencia, así como adjuntar a dicha comunicación la documentación de
+sustento respectiva.
+        Para tal efecto, se considera que son países o territorios no cooperantes o
+de baja o nula imposición los señalados en el Anexo 1 del presente Reglamento.
+        4. Adicionalmente, tratándose de los mutuatarios se tendrá en cuenta lo
+siguiente:
+
+         a) Aquellos obligados a utilizar los Medios de Pago a que se refiere el artículo
+5 de la Ley N.° 28194:
+
+         a.1) Podrán justificar los incrementos patrimoniales cuando el dinero hubiera
+sido recibido a través de los Medios de Pago. En este supuesto deberán identificar la
+entidad del Sistema Financiero que intermedió la transferencia de fondos.
+
+        a.2) La devolución del dinero recibido en préstamo sin utilizar los Medios de
+Pago, se reputará como incremento patrimonial. De haber empleado los Medios de
+Pago, deberá justificar el origen del dinero devuelto.
+
+         b) Aquellos exceptuados de utilizar los Medios de Pago por cumplir con las
+condiciones a que se refiere el último párrafo, incisos a) al c), del artículo 6 de la Ley
+N.° 28194, podrán justificar los incrementos patrimoniales cuando cumplan con los
+requisitos a que se refiere el numeral siguiente.
+
+         5. Tratándose de mutuantes, podrán justificar los incrementos patrimoniales
+con los intereses provenientes de los préstamos, cuando los contratos de préstamo
+consten en documento de fecha cierta y contengan por lo menos la siguiente
+información:
+
+        a) La denominación de la moneda e importe del préstamo.
+        b) La fecha de entrega del dinero.
+        c) Los intereses pactados.
+        d) La forma, plazo y fechas de pago.
+        6. La fecha cierta del documento en que consta el contrato y la fecha del
+desembolso del préstamo, deberán ser anteriores o coincidentes con las fechas de
+las adquisiciones, inversiones, consumos o gastos que se pretendan justificar.
+
+         Sin perjuicio de lo previsto en el presente artículo, la SUNAT podrá verificar
+si la operación es fehaciente.
+
+(Artículo 60-A modificado por el artículo 1 del Decreto Supremo N.° 233-2022-EF,
+publicado el 6.10.2022 y en vigor desde el 1.1.2023).
+
+De conformidad con la Segunda Disposición Complementaria Final del Decreto Supremo N.º
+233-2022-EF (publicado el 6.10.2022 y en vigor desde el 1.1.2023), para efecto de lo señalado
+en el numeral 2 del artículo 60-A del Reglamento de la Ley del Impuesto a la Renta, la condición
+de sujeto sin capacidad operativa se verifica a partir del día calendario siguiente a la publicación
+realizada por la SUNAT, a que se refiere el artículo 7 del Decreto Legislativo N.° 1532, que
+regula el procedimiento de atribución de la condición de sujeto sin capacidad operativa.
+
+De conformidad con la Tercera Disposición Complementaria Final del Decreto Supremo N.º 233-
+2022-EF (publicado el 6.10.2022 y en vigor desde el 1.1.2023), la presentación de la
+comunicación a que se refiere el numeral 3 del artículo 60-A del Reglamento de la Ley del
+Impuesto a la Renta se realiza en la forma, plazo y condiciones, entre ellas, el monto mínimo a
+partir del cual se presentará dicha comunicación, que establezca la SUNAT mediante resolución
+de superintendencia. La obligación señalada, así como la de adjuntar la documentación de
+sustento respectiva conforme se dispone en el citado numeral 3 son exigibles a partir de la
+entrada en vigencia de la resolución de superintendencia que regule dichas obligaciones, según
+corresponda.
+ TEXTO ANTERIOR
+
+ Artículo 60-A.- JUSTIFICACIÓN DE LOS INCREMENTOS PATRIMONIALES
+
+ De conformidad con el inciso e) del Artículo 52° de la Ley y del último párrafo del Artículo 8° de la
+ Ley N° 28194, los préstamos de dinero sólo podrán justificar los incrementos patrimoniales
+ cuando:
+     1. El préstamo otorgado esté vinculado directamente a la necesidad de adquisición del
+        patrimonio y/o de incurrir en un consumo cuyo origen se requiera justificar.
+
+     2. El mutuante se encuentre plenamente identificado y no tenga la condición de no habido al
+        momento de suscribir el contrato ni al momento de efectuar el desembolso del dinero.
+
+     3. Tratándose de los mutuatarios, adicionalmente se tendrá en cuenta lo siguiente:
+
+         a) Aquellos obligados a utilizar los medios de pago a que se refiere el Artículo 5° de la Ley
+         N° 28194:
+                a.1) Podrán justificar los incrementos patrimoniales cuando el dinero hubiera sido
+                recibido a través de los medios de pago. En este supuesto deberán identificar la
+                entidad del Sistema Financiero que intermedió la transferencia de fondos.
+
+                  a.2) La devolución del dinero recibido en préstamo sin utilizar los medios de pago,
+                  se reputará como incremento patrimonial. De haber empleado los medios de pago,
+                  deberá justificar el origen del dinero devuelto.
+         b) Aquellos exceptuados de utilizar los medios de pago por cumplir con las condiciones a
+         que se refiere el último párrafo, incisos a) al c), del Artículo 6° de la Ley N° 28194, podrán
+         justificar los incrementos patrimoniales cuando cumplan con los requisitos a que se refiere
+         el numeral siguiente.
+     4. Tratándose de mutuantes, podrán justificar los incrementos patrimoniales con los intereses
+         provenientes de los préstamos, cuando los contratos de préstamo consten en documento
+         de fecha cierta y contengan por lo menos la siguiente información:
+                  a) La denominación de la moneda e importe del préstamo.
+                  b) La fecha de entrega del dinero.
+                  c) Los intereses pactados.
+                  d) La forma, plazo y fechas de pago.
+     5. La fecha cierta del documento en que consta el contrato y la fecha del desembolso del
+         préstamo, deberán ser anteriores o coincidentes con las fechas de las adquisiciones,
+         inversiones, consumos o gastos que se pretendan justificar.
+ Sin perjuicio de lo previsto en el presente Artículo, la SUNAT podrá verificar si la operación es
+ fehaciente.
+
+
+
+
+Artículo 61.- PRESUNCIONES POR                      APLICACIÓN          DE     PROMEDIOS,
+COEFICIENTES Y/O PORCENTAJES
+
+Para la aplicación de las presunciones previstas en el Artículo 93° de la Ley, se tendrá
+en cuenta lo siguiente:
+   a. Empresas similares
+        Se considerarán como empresas similares a aquéllas que teniendo la misma
+        actividad o giro principal que la del deudor tributario al que se aplicará la
+        presunción, se equiparen en tres o más de las siguientes condiciones:
+            1. Número de trabajadores.
+            2. Puntos de venta.
+            3. Monto de los pasivos
+            4. Monto de compras, costos o gastos.
+            5. Consumos de agua, energía eléctrica o servicio telefónico.
+      6. Capital invertido en la explotación.
+      7. Volumen de las transacciones.
+      8. Existencia de mercaderías o bienes.
+      9. Monto de los depósitos bancarios.
+      10. Cualquier otra información que tenga a su disposición la
+          Administración Tributaria.
+b. Personas en condiciones similares
+   Tratándose de sujetos perceptores de rentas de cuarta categoría, se
+   considerarán como personas naturales que se encuentran en condiciones
+   similares, a aquellas que ejerzan la misma profesión, ciencia, arte, oficio o
+   que realicen las mismas funciones.
+   Adicionalmente, para seleccionar a las personas en condiciones similares, la
+   SUNAT tomará en cuenta aquellas que se equiparen en tres o más
+   condiciones, tales como:
+      1. Número de trabajadores.
+      2. Monto de los depósitos bancarios.
+      3. Valor estimado de los instrumentos, equipos que utiliza para el
+          desempeño de sus funciones.
+      4. La fecha de inicio de actividades declarada para la inscripción en el
+          Registro Único de Contribuyentes – RUC, salvo que se detecte que no
+          le corresponde tal fecha, en cuyo caso será la que se determine en el
+          proceso de fiscalización.
+      5. Otra información que, a criterio de la SUNAT, sirva para seleccionar
+          personas que se encuentren en condiciones similares a las del deudor
+          tributario al que aplicará la presunción.
+c. Selección de empresas similares o personas en condiciones similares
+      1. Cuando la SUNAT considere otras condiciones conforme a los
+          numerales 10) del inciso a) y 5) del inciso b), éstas deberán ser
+          razonables para la selección de empresas o personas similares,
+          debiendo elegirse aquellas que tengan en cuenta la realidad económica
+          y situación personal del contribuyente.
+      2. Las condiciones que seleccione la SUNAT a fin de determinar las
+          empresas o personas similares, serán aquellas de las que tenga
+          información fehaciente.
+          Si por causas imputables al deudor tributario, la SUNAT no tuviera
+          información fehaciente de, al menos, tres condiciones de aquél, la
+          Administración Tributaria podrá utilizar sólo las condiciones de las que
+          tenga información a fin de seleccionar las empresas o personas
+          similares.
+          Para seleccionar a las empresas o personas similares se tomarán las
+          condiciones existentes en el ejercicio fiscalizado, admitiéndose en cada
+          condición una diferencia de hasta el diez por ciento (10%) respecto de
+          la información con que cuente la SUNAT del sujeto fiscalizado.
+
+          En todos los procedimientos presuntivos en los que deba aplicarse
+          promedios, coeficientes y/o porcentajes de empresas o personas
+          similares, se seleccionarán tres empresas o personas, según
+          corresponda.
+
+       3. De no haber empresas o personas de acuerdo a las condiciones del
+          deudor tributario, o de no tener información fehaciente de ninguna
+          condición del deudor tributario por no estar inscrito en el RUC o por
+          cualquier otra causa imputable a él, se seleccionará, a criterio de la
+          Administración Tributaria, tres empresas o personas que se
+          encuentren en la misma Clasificación Industrial Internacional Uniforme
+          – CIIU del deudor tributario.
+          La CIIU será la declarada por el deudor tributario en el RUC o la que
+          se determine en el procedimiento de verificación o fiscalización, de no
+          estar inscrito en dicho registro o de no haber declarado la CIIU que le
+          corresponde.
+          Para tal efecto, se tomarán todos los dígitos de la CIIU. De no existir
+          empresas o personas a seleccionar que se ubiquen en la misma CIIU,
+          se tomarán los tres primeros dígitos o, en su defecto, menos dígitos
+          hasta encontrar una empresa o persona similar, no pudiendo en ningún
+          caso considerar menos de dos dígitos para realizar dicha selección.
+
+      4. De haber más de tres empresas o personas que reúnan las condiciones
+         para ser consideradas como similares o que se encuentren en la misma
+         CIIU, se seleccionará a aquéllas que tengan la misma ubicación
+         geográfica en el ejercicio fiscalizado, prefiriéndose las empresas o
+         personas del mismo distrito, provincia, departamento, región, en ese
+         mismo orden de prelación o, en su defecto, de cualquier zona
+         geográfica del país.
+      5. De las empresas o personas seleccionadas de acuerdo a lo dispuesto
+         en el presente Artículo, se tomará a aquellas empresas o personas que
+         declaren el mayor impuesto resultante.
+d. Promedio    de   renta    neta    de   empresas     o   personas   similares
+
+   Para efecto de las presunciones previstas en los incisos 3) y 4) del Artículo
+   93° de la Ley, una vez seleccionadas las tres empresas o personas, se
+   promediará las rentas netas de las mismas correspondientes al ejercicio
+   fiscalizado. Sin embargo, se tomará la renta neta del ejercicio inmediato
+   anterior de aquellas empresas o personas que no tengan renta neta en el
+   ejercicio fiscalizado.
+

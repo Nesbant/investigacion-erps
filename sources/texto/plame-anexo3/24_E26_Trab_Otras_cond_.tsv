@@ -1,0 +1,21 @@
+ESTRUCTURA 26:  Trabajador - Otras condiciones
+Para importar en el PLAME los indicadores de otras condiciones de los trabajadores de una determinada empresa, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo: ffffaaaamm###########.toc
+Donde:
+ffff = Es el código del formulario (0601)
+aaaa = Es el año del período que se está importando.
+mm = Es el mes del periodo que se está importando.
+########### = Es el RUC de la empresa
+Estructura del archivo de texto:
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del trabajador	Texto	2	Ver tabla 3. Solo tipo 01 - DNI; 04 – Carné de Extranjería; 07 - Pasaporte; 09 - Carné de Solicit. de Refugio; 22 - Carné de Ident.-RR EE; 23 - PTP,  24 - Documento de identidad extranjero y 26 - Carné CPP
+2	Número de documento del trabajador	Texto	15
+3	Indicador de aporte a Asegura tu Pensión	Texto	1	0: No aporta	Derogado con R.S. N.° 223-2017/SUNAT.
+4	Indicador de aporte a +Vida Seguro de Accidentes	Texto	1	0: No aporta; 1: Aporte a cargo del trabajador y 2: Aporte a cargo del empleador.	Indicador 2: Incorporado 29.9.2022
+5	Indicador de aporte al Fondo de Derechos Sociales del Artista (FDSA) o de retención de Régimen Pensionario -Ley 29903.	Texto	1	Si Tipo de trabajador  es "56"(Artista), dato obligatorio con indicadores:                                                                       1:  CTS,  vacaciones y gratificaciones.                             2: Solo gratificaciones.                                                   Si Tipo de trabajador es 98: (Persona que genera ingresos de 4ta-5ta cat.). dato obligatorio con indicadores:  0:  No retiene y 1:  Sí retiene.	Modificado por R.S. N.°  235-2013/SUNAT.
+6	Domiciliado	Texto	1	1: Domiciliado / 2: No domiciliado
+Importante:
+-  Los campos deben estar separados por el carácter "|"
+-  El indicador de aporte a Asegura tu Pensión fue recaudado por la SUNAT hasta el periodo Mayo 2017.  (R.S. N.° 223-2017/SUNAT).
+-  El indicador de aporte a + Vida Seguro de Accidentes podrá ser "1" o "2" si el Régimen de Salud es 00, 01, 02, 03 y 04 de la Tabla 32.
+-  De no registrar datos de otras condiciones del trabajador, por defecto se consideran valores "0" (No aporta) en el Indicador de aporte a Asegura tu Pensión y +Vida Seguro de Accidentes, y el valor "1" en  los indicadores de Domiciliado y del Tipo de aporte al FDSA, cuando el tipo de trabajador sea 56 (Artista) de la Tabla 8.

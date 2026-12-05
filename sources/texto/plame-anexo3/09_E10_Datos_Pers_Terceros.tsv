@@ -1,0 +1,13 @@
+ESTRUCTURA 10: "Datos del PERSONAL DE TERCEROS"
+Para importar en el T-Registro información del personal de terceros, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo :  RP_###########.ter
+########### = Es el RUC del empleador declarante que asume el pago del SCTR que realizará la inscripción en el T-Registro, respecto del personal destacado o desplazado.
+Estructura del archivo de texto
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del personal de terceros	Texto	2	Ver tabla 3. Solo tipo 01 - DNI; 04 – Carné de Extranjería; 07 - Pasaporte; 09 - Carné de Solicit. de Refugio; 22 - Carné de Ident.-RR EE; 23 - Carné PTP y 24 - Documento de identidad extranjero.
+2	N° documento del personal de terceros	Texto	15
+3	País emisor del documento	Texto	3	Observación: Ver tabla 26. Obligatorio para los tipos de documento 07 -  Pasaporte y 24 - Documento de identidad extranjero.
+4	RUC del empleador que me destaca/desplaza personal	Texto	11	Este empleador debe encontrarse habilitado en Empleadores que me destacan o desplazan personal.
+5	SCTR Pensión	Texto	1	1:ONP / 2: Seguro Privado.
+Importante:
+Los campos deben estar separados por el carácter "|"

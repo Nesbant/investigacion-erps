@@ -1,0 +1,20 @@
+ESTRUCTURA 29: "Datos de estudios concluidos"				Aprobada por R.M. N.° 107-2014-TR
+Para importar información en el T-Registro de los estudios concluidos del trabajador, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo :  RP_###########.edu
+########### = Es el RUC del empleador que realizará la inscripción en el T-Registro.
+Estructura del archivo de texto
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del trabajador (TD)	Texto	2	Ver tabla 3. Solo tipo 01 - DNI; 04 – Carné de Extranjería; 07 - Pasaporte; 09 - Carné de Solicit. de Refugio; 22 - Carné de Ident.-RR EE; 23 - Carné PTP y 24 - Documento de identidad extranjero.
+2	N.° de documento del trabajador	Texto	15
+3	País emisor del documento	Texto	3	Observación: Ver tabla 26. Obligatorio para los tipos de documento 07 -  Pasaporte y 24 - Documento de identidad extranjero.
+4	Formación Superior Completa (1)	Texto	2	Solo indicar Situación Educativa 11 o 13.
+5	Indicador de educación completa en una Institución Educativa del Perú	Texto	1	1: Si / 0: No                                                                                       No aplica para Situación Educativa: 01; 02; 03; 04; 05; 06; 07; 08; 09; 10 y 12. Si el indicador es valor "0",  los siguientes campos se deben enviar vacíos (palotes juntos “||”).
+6	Código de la Institución Educativa	Texto	9	Ver tabla 34.
+7	Código de la Carrera	Texto	6	Ver tabla 34.
+8	Año de Egreso	Texto	4	A partir del año 1950.
+Importante:
+(1) Para Situación Educativa del tipo 14 al 21, deberá indicarse como formación superior completa el tipo 13:"Educación universitaria completa".
+No aplica para tipo de trabajador: 23, 66, 71, 73, 88 y 98.
+La información del campo Código de la Institución Educativa y siguientes, será necesaria siempre que el trabajador tenga estudios concluidos en una
+institución educativa del Perú.
+Los campos deben estar separados por el carácter "|".

@@ -1,0 +1,17 @@
+ESTRUCTURA 21: Modalidad en Formación - Modalidad formativa laboral y Otros - Monto pagado
+Para importar en el PLAME la información de los montos pagados al Personal en Formación - modalidad formativa laboral y otros, elabore un archivo con el siguiente detalle.
+Nombre del archivo: ffffaaaamm###########.for
+Donde:
+ffff = Es el código del formulario (0601)
+aaaa = Es el año del período que se está importando.
+mm = Es el mes del periodo que se está importando.
+########### = Es el RUC de la empresa
+Estructura del archivo de texto:
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del personal en formación	Texto	2	Ver tabla 3.
+2	Número de documento del personal en formación - modalidad formativa laboral	Texto	15
+3	Monto pagado	Numérico	7,2
+Importante:
+-  Los campos deben estar separados por el carácter "|"
+- Los datos numéricos pueden ser montos enteros (sin separador decimal).
+Si son decimales deben llevar separador (punto decimal) y dos dígitos decimales como máximo.

@@ -1,0 +1,905 @@
+                    Guía rápida para Empleadores
+
+
+                                        Guía rápida para Empleadores
+    ¿Qué es AFPnet?
+          •       Es un servicio gratuito para todos los empleadores.
+          •       Simplifica la tarea de preparar, declarar y pagar las planillas de AFP.
+                  o     No requiere conocer la AFP y calcula automáticamente los aportes. En caso de pago tardío,
+                        también calcula los intereses moratorios.
+                  o     Las planillas se presentan vía internet.
+                  o     Los pagos se pueden hacer en línea desde AFPnet y también en bancos (vía Internet o en
+                        agencias).
+          •       Permite realizar la afiliación de sus trabajadores al SPP.
+
+    ¿Cómo usar AFPnet?
+    1         Registre su empresa ............................................................................................................................. 2
+    2         Ingrese a AFPnet .................................................................................................................................. 3
+        2.1       Si olvida la contraseña o su usuario se bloqueó .............................................................................. 3
+    3         Administre sus usuarios y opciones ..................................................................................................... 4
+        3.1       Cree nuevos usuarios en AFPnet .................................................................................................... 4
+        3.2       Modifique los datos de un usuario de AFPnet ................................................................................. 4
+        3.3       Asigne accesos a un usuario de AFPnet ......................................................................................... 5
+        3.4       Asigne una contraseña a un usuario de AFPnet ............................................................................. 6
+    4      Conozca qué trabajadores están afiliados a una AFP ......................................................................... 6
+        4.1 Consulte Afiliados en forma unitaria ................................................................................................ 6
+        4.2       Consulte afiliados en forma masiva ................................................................................................. 7
+    5         Presente y Pague sus planillas de AFP ............................................................................................... 8
+        5.1       Prepare el archivo de planillas ......................................................................................................... 8
+        5.2       Prepare el archivo de semanas contributivas ................................................................................10
+        5.3       Cargue el archivo y trabaje las planillas .........................................................................................11
+        5.4       Pague las planillas .........................................................................................................................13
+    6      Consulte y pague sus Planillas y Regularizaciones ........................................................................... 13
+        6.1 Consulte una Planilla o Regularización ..........................................................................................14
+        6.2       Pague una Planilla o Regularización .............................................................................................14
+        6.3       Pagos con doble firma ....................................................................................................................15
+        6.4       Bancos Recaudadores y Horario de pagos ...................................................................................16
+        6.5       Solicite la anulación de una planilla ...............................................................................................17
+    7         Afilie a sus trabajadores al SPP. ........................................................................................................ 18
+    8         Consulte sus Obligaciones de Pago ................................................................................................... 18
+    9         Descargue el Reporte de sus Deudas ................................................................................................ 18
+    10        Consulte y Pague sus Cuotas REPRO .............................................................................................. 18
+
+
+
+
+Actualización: 20.08.26                                                  Pág. 1/18
+               Guía rápida para Empleadores
+
+
+      1 Registre su empresa
+               1. Ingrese a la página web de AFPnet (www.afpnet.com.pe), haga clic en
+               2. Complete los siguientes datos:
+                   •       RUC
+                   •       Razón Social
+                   •       Teléfono Fijo
+                   •       Celular
+                   •       Dirección de la empresa
+                   •       Datos del Administrador de AFPnet (*)
+                   •       Datos del Representante legal
+                   •       Datos del Contacto
+
+                   (*) El Usuario Administrador de AFPnet es la persona de su empresa encargada de crear y
+                   modificar los usuarios que realizarán las operaciones que ofrece AFPnet: declaraciones,
+                   afiliaciones, pagos y consultas de su empresa.
+               3. Grabe su registro e imprima la Declaración Jurada del Empleador (DJ) que respalda la
+                  información declarada a través de AFPnet.
+               4. Prepare un correo electrónico dirigido a: registroempleadores@afpnet.com.pe con las
+                  siguientes características:
+                      a. Coloca como Asunto el RUC de tu empresa
+                      b. Adjunta dos archivos que tengan los siguientes nombres:
+                                i. DeclaraciónJurada.pdf (firmada y sellada)
+                               ii. DNI.pdf (imagen legible y por ambos lados)
+                      c. Los archivos deben tener extensión PDF, JPG o GIF
+                  Si el correo no cumple con las indicaciones no podrá ser procesado.
+               5. En el transcurso de 5 días útiles, recibirá un correo electrónico en la dirección del usuario
+                  que usted registró como usuario Administrador de AFPnet, en el que se le informará el
+                  usuario y la contraseña correspondientes.
+
+
+                  Importante:
+                       •     La Declaración Jurada solo será válida si es presentada dentro de los 60 días
+                             siguientes a la fecha de registro en AFPnet. Después de ese plazo, deberás
+                             registrarte nuevamente.
+                       •     Asegúrese que la dirección de correo electrónico que ha ingresado sea correcta.
+                             AFPnet le enviará cualquier comunicación a esta dirección, incluyendo las nuevas
+                             contraseñas en caso la solicite por haber olvidado la anterior.
+                       •     Si es empleador de un(a) trabajador(a) del hogar, debe seguir este procedimiento
+                             considerando su RUC personal. Si no cuenta con RUC, previamente debe inscribirse
+                             en el Registro de Empleadores de Trabajadores del Hogar, administrado por la
+                             SUNAT y luego registrarse en AFPnet con el Código de Inscripción del Empleador
+                             (CIE) que te entreguen. Para más información da clic aquí.
+
+
+
+
+Actualización: 20.08.26                              Pág. 2/18
+               Guía rápida para Empleadores
+
+
+      2 Ingrese a AFPnet
+               1. Ingrese a la página web de AFPnet (www.afpnet.com.pe).
+               2. Complete los datos que se muestran en la
+                    sección Iniciar Sesión con la información que
+                    AFPnet le envió a su correo electrónico.
+                          a. RUC:       <coloque el RUC de su
+                               empresa>
+                          b. Usuario: <coloque         ADM0001       o
+                               EMP0001>
+                          c.   Contraseña: <ingrese la contraseña>
+                          d. Texto de la imagen
+                          e. Haga clic en el botón
+
+
+
+               3. Cambie su contraseña por motivos de seguridad de la información registrada en la
+                  plataforma. AFPnet le solicitara la actualización de la contraseña cada 110 días.
+               4. El Usuario Administrador tendrá habilitadas todas las opciones disponibles en AFPnet, lo
+                  que le permitirá realizar la gestión integral de la plataforma.
+               5. Si otras personas de la empresa realizarán tareas en AFPnet, debe crear nuevos usuarios,
+                  asignarles contraseñas y los accesos que correspondan.
+               6. Para más detalle sobre la gestión de usuarios, consulte 3 Administre sus usuarios y
+                  opciones de la presente guía.
+
+
+    2.1    Si olvida la contraseña o su usuario se bloqueó
+
+               1. Haga clic en                         o
+                  para solicitar una nueva contraseña.
+               2. AFPnet le enviará las instrucciones que debe seguir para
+                  generar una nueva contraseña a la dirección de correo
+                  electrónico que usted registró en AFPnet.
+               3. Para solicitar la nueva contraseña coloque la siguiente
+                  información:
+                          a. RUC:       <El RUC de su empresa>
+                          b. Usuario: <ADM0001 o EMP0001>
+                          c.   Tipo de Documento: <Tipo de doc. de identidad
+                               registrado para el usuario>
+                          d. N° de Documento: <Número de doc. de identidad
+                             registrado para el usuario>
+                          e. Texto de la imagen
+                          f.   Haga clic en   ENVIAR
+
+
+
+
+Actualización: 20.08.26                                Pág. 3/18
+               Guía rápida para Empleadores
+
+
+      3 Administre sus usuarios y opciones
+           •   El usuario Administrador “ADM0001”, es activado con los datos de la persona a quien se indicó
+               como: “Usuario Administrador de AFPnet” al momento de registrar su empresa.
+           •   Los demás usuarios se crearán con el prefijo EMP y usted les puede asignar una o más opciones
+               de AFPnet dependiendo de las tareas que realizarán.
+           •   El usuario o usuarios que tengan la opción Administración>Usuarios es el único que puede
+               crear usuarios, asignar o retirar accesos. Un usuario EMP también puede tener acceso a esta
+               opción.
+
+
+    3.1 Cree nuevos usuarios en AFPnet
+
+               1. Ingrese a la opción Administración>Usuarios
+               2. Haga clic en        AGREGAR
+
+               3. Llene los datos de la persona a la cual dará acceso a AFPnet.
+                   o      Si desea que el usuario pueda ver el detalle de las planillas de aportes declaradas o
+                          pagadas, asegúrese de colocar el check en Ver detalle de planillas.
+               4. Haga clic en        GRABAR
+
+
+
+
+               5. Se mostrará un mensaje de éxito con la cuenta del nuevo usuario creado: EMP<NNN>.
+               6. Ahora es necesario que brinde los accesos correspondientes y una contraseña. Para más
+                  detalles consulte 3.3 Asigne accesos a un usuario de AFPnet
+
+
+    3.2 Modifique los datos de un usuario de AFPnet
+
+               1. Ingrese la opción Administración>Usuarios
+               2. Ingrese la cuenta del usuario o los apellidos y haga clic en    BUSCAR
+
+               3. Seleccione el usuario (link) al que desea darle acceso.
+               4. Cambie uno o varios datos del usuario.
+
+
+
+
+Actualización: 20.08.26                             Pág. 4/18
+               Guía rápida para Empleadores
+
+               5. Si desea que el usuario pueda ver el detalle de las planillas de aportes declaradas o
+                  pagadas, asegúrese de marcar el check de Ver detalle de planillas.
+               6. Haga clic en     GRABAR
+
+
+
+
+    3.3 Asigne accesos a un usuario de AFPnet
+
+               1. Ingrese la opción Administración>Usuarios
+                                                                                 BUSCAR
+               2. Ingrese la cuenta del usuario o los apellidos y haga clic en
+               3. Seleccione el usuario al que desea darle acceso y haga clic en      ASIGNAR ACCESOS
+
+
+               4. Seleccione una o más opciones de la Lista de opciones del Sistema.
+               5. Marque las opciones que debe tener el usuario y de clic en     GUARDAR
+
+
+
+
+Actualización: 20.08.26                           Pág. 5/18
+               Guía rápida para Empleadores
+
+
+                  Nota: Al activar su empresa en AFPnet, se crea automáticamente el usuario ADM0001, el
+                        cual tiene habilitadas todas las opciones disponibles en la plataforma.
+                        Si desea modificarlas, ingrese a AFPnet > Administración > Usuarios,
+                        y asigne únicamente las opciones que considere necesarias.
+
+
+    3.4 Asigne una contraseña a un usuario de AFPnet
+
+               1. Ingrese la opción Administración>Usuarios
+               2. Ingrese la cuenta del usuario o los apellidos y haga clic en   BUSCAR
+
+
+               3. Seleccione el usuario (link) al que desea darle acceso y haga clic en   ASIGNAR CLAVE
+
+               4. Asigne una contraseña al usuario y de clic en      GRABAR
+
+
+
+
+      4 Conozca qué trabajadores están afiliados a una AFP
+           •   En AFPnet usted podrá conocer si sus trabajadores se encuentran afiliados a una AFP con solo
+               ingresar el documento de identidad y nombres de sus trabajadores.
+           •   Podrá obtener el devengue máximo a aportar, el motivo de pensión, el último devengue en el
+               SPP, el motivo de salida del SPP; y si consulta por un devengue específico, recibirá la AFP y el
+               porcentaje de comisión sobre remuneración.
+
+
+    4.1 Consulte Afiliados en forma unitaria
+
+               1. Ingrese a la opción Afiliados>Consulta de Afiliados Unitaria.
+               2. Ingrese el documento de identidad (tipo y número) o los apellidos y nombres de un trabajador
+                  y obtendrá su CUSPP.
+
+
+
+
+Actualización: 20.08.26                           Pág. 6/18
+               Guía rápida para Empleadores
+
+
+    4.2 Consulte afiliados en forma masiva
+
+               1. Ingrese a la opción Afiliados>Consulta de Afiliados Masiva.
+               2. Seleccione un archivo Excel con los documentos de identidad y nombres de sus
+                  trabajadores.
+               3. Si no selecciona el devengue y hace clic en      CARGAR
+
+                   Obtendrá un archivo con los CUSPP de todos ellos y sus nombres registrados en AFPnet, y
+                   los siguientes datos:
+                    a. El devengue máximo a aportar: Devengue hasta el cual se permite aportar por el
+                       afiliado. Si el afiliado continúa aportando se muestra el mes actual.
+                    b. El motivo de pensión: Según sea el caso, se muestra Jubilación, Invalidez o Retiro de
+                       95.5%. Para el afiliado en alguna de estas situaciones presentan un devengue máximo
+                       a aportar.
+                    c.    El último devengue en el SPP: Es el mes en que dejan de pertenecer al Sistema Privado
+                          de Pensiones.
+                    d. El motivo de salida del SPP: Según sea el caso, se muestra Desincorporación o
+                       Fallecimiento.
+
+
+               4. Si selecciona un devengue y hace clic en      CARGAR
+
+                   Además de los datos anteriores, obtendrá la AFP y el porcentaje de comisión sobre
+                   remuneración que corresponde a cada uno de sus trabajadores en el devengue
+                   seleccionado.
+
+
+
+
+Actualización: 20.08.26                            Pág. 7/18
+                    Guía rápida para Empleadores
+
+           Formato del archivo en Excel para la consulta masiva de afiliado:
+
+                                                                                                                          Excel
+      Ítem               Campo                          Valores                             Observaciones
+                                                                                                                          Col.
+                                        0: DNI
+                                        1: Carnet de Extranjería
+                                        2: Carnet Militar y Policial
+                                        3: Libreta Adolescente Trabajador
+                                        4: Pasaporte
+                 Tipo de documento de
+       1                                6: Permiso Temporal de Permanencia                                                 A
+                 identidad                                                      Dato Obligatorio
+                                        7: Carné de Relaciones Exteriores
+                                        8: Cedula Identidad de Extranjero
+                                        9: Carné Solicitante de Refugio
+                                        10. Carné Permiso Temporal de
+                                        Permanencia
+                                        Número de DNI, Carnet de Extranjería u Dato Obligatorio
+                 Número de documento
+       2                                otro tipo de documento de identidad    Configurar la columna con formato texto     B
+                 de identidad
+                                        válido                                 para conservar los ceros a la izquierda.
+       3         Apellido paterno       Apellido paterno del afiliado           Dato referencial                           C
+       4         Apellido materno       Apellido materno del afiliado           Dato referencial                           D
+       5         Nombres                Nombres del afiliado                    Dato referencial                           E
+
+
+
+      5 Presente y Pague sus planillas de AFP
+             •      AFPnet preparará automáticamente las planillas de aportes para cada AFP, para lo cual usted
+                    solo debe cargar un archivo con algunos datos de sus trabajadores.
+             •      Al preparar el archivo de planillas, recuerde tener a la mano la siguiente información:
+                    o    Datos de la identificación del trabajador: Tipo y número del documento de identidad,
+                         nombres y apellidos de su trabajador. El CUSPP es opcional.
+                    o    Datos de la relación laboral en el mes declarado: Si hubo relación laboral en el mes, si inició
+                         o terminó relación laboral en el mes, si recibió remuneración y cuál fue, o, de ser el caso, el
+                         motivo por el que el trabajador estuvo exceptuado de pagar los aportes del mes.
+                    o    El tipo de trabajo: Normal, Construcción, Minería, Pesquería.
+             •      Si el archivo de planillas tiene al menos un trabajador pesquero, también debe preparar un
+                    archivo de las semanas contributivas laboradas.
+             •      En AFPnet, para cada AFP, se creará una planilla por cada tipo de trabajo que haya registrado
+                    en su archivo.
+
+
+    5.1 Prepare el archivo de planillas
+
+                    1. Prepare un archivo con los datos de sus trabajadores con el siguiente formato de Excel o
+                       Texto. Si lo desea, descargue un modelo del archivo ingresando a Aportes>Presentación
+                       y Pago de planillas.
+
+
+                        Importante: Antes de cargar su archivo Excel en AFPnet elimine las filas 1, 2 y 3, porque
+                                    no se requiere incluir los títulos.
+
+
+
+
+Actualización: 20.08.26                                      Pág. 8/18
+                 Guía rápida para Empleadores
+
+                                                                                                   Excel               Texto
+    Ítem        Campo                          Valores                      Observaciones                  Posición
+                                                                                                   Col.                Long Formato
+                                                                                                           Ini   Fin
+           Número de
+      1                       Número correlativo                           Dato Obligatorio         A       1    5       5       9(5)
+           secuencia
+           Código único       Código Único del Sistema Privado de
+      2                                                                                             B       6    17     12      A(12)
+           (CUSPP)            Pensiones del afiliado
+                               0 = DNI
+                               1 = Carnet de Extranjería
+                               2 = Carnet Militar y Policial
+                               3 = Libreta Adolescente Trabajador
+           Tipo de             4 = Pasaporte
+                                                                           Dato Obligatorio
+      3    Documento de        6 = Permiso Temporal de Permanencia                                  C      18    18      1       9(1)
+           identidad           7 = Carné de Relaciones Exteriores
+                               8 = Cedula Identidad de Extranjero
+                               9 = Carné Solicitante de Refugio
+                              10= Carné Permiso Temporal de
+                                    Permanencia
+                                                                           Dato Obligatorio.
+           Número de          Número de DNI, Carnet de Extranjería u
+                                                                           Usar formato texto
+      4    documento de       otro tipo de documento de identidad                                   D      19    38     20      A(20)
+                                                                           para conservar los
+           identidad          válido.
+                                                                           ceros a la izquierda.
+      5    Apellido paterno   Apellido paterno del afiliado.                                        E      39    58     20      A(20)
+      6    Apellido materno   Apellido materno del afiliado.                                        F      59    78     20      A(20)
+      7    Nombres            Nombres del afiliado.                                                 G      79    98     20      A(20)
+           Relación laboral   S = RL vigente en el mes
+      8                                                                    Dato Obligatorio         H      99    99      1       A(1)
+           (RL)               N = RL no vigente en el mes
+                              S = RL inicia en el mes
+      9    Inicio de la RL                                                 Dato Obligatorio          I     100   100     1       A(1)
+                              N = RL no inicia en el mes
+                              S = RL termina en el mes
+     10    Cese de la RL                                                   Dato Obligatorio          J     101   101     1       A(1)
+                              N = RL no termina en el mes
+                              En blanco = Es el valor normal, significa
+                                    que si corresponde aportar por el
+                                    trabajador.
+                              L = No corresponde aportar debido a
+                                   Licencia sin remuneración en el
+                                   mes.
+                              U = No corresponde aportar porque
+                                   existe un subsidio pagado
+                                   directamente por ESSALUD y en el
+                                                                           En caso sí
+                                   mes no hubo remuneración pagada
+                                                                           corresponda
+                                   por el empleador.
+                                                                           aportar:
+                              J = No corresponde aportar porque el
+                                   trabajador se encuentra pensionado
+                                                                            - Archivo texto:
+                                   por jubilación en el mes.
+           Excepción de                                                       llenar con
+     11                       I = No corresponde aportar porque el                                  K      102   102     1       A(1)
+           aportar                                                            espacio en
+                                   trabajador se encuentra pensionado
+                                                                              blanco
+                                   por invalidez en el mes.
+                              P = No corresponde aportar porque la
+                                                                            - Archivo Excel:
+                                   relación laboral se inició en el mes
+                                                                              dejar celda
+                                   después del cierre de planillas, el
+                                                                              vacía
+                                   aporte del mes se incluirá en el mes
+                                   siguiente.
+                              O = No corresponde aportar debido a
+                                   otro motivo, no hubo remuneración
+                                   en el mes, o el afiliado no desea
+                                   aportar por estar en situación de
+                                   desplazamiento en el marco de los
+                                   Convenios de Seguridad Social
+                                   suscritos por el Perú.
+           Remuneración       Monto de la remuneración asegurable del
+     12                                                               Dato Obligatorio              L      103   111     9     9(7).9(2)
+           asegurable         afiliado
+
+
+
+
+Actualización: 20.08.26                                        Pág. 9/18
+                  Guía rápida para Empleadores
+
+                                                                                                   Excel                    Texto
+    Ítem          Campo                           Valores                    Observaciones                  Posición
+                                                                                                   Col.                     Long Formato
+                                                                                                            Ini       Fin
+            Aporte voluntario     Monto del aporte voluntario con fin
+     13                                                                      Dato Obligatorio       M       112       120     9        9(7).9(2)
+            con fin previsional   previsional del afiliado
+
+            Aporte voluntario     Monto del aporte voluntario sin fin
+     14                                                                      Dato Obligatorio       N       121       129     9        9(7).9(2)
+            sin fin previsional   previsional del afiliado
+
+            Aporte voluntario     Monto del aporte voluntario del
+     15                                                                      Dato Obligatorio       O       130       138     9        9(7).9(2)
+            del empleador         empleador a la cuenta del afiliado
+                                  N = Dependiente Normal
+            Tipo de Trabajo       C = Dependiente Construcción               Si está en blanco:     P
+     16                                                                                                     139       139     1          A(1)
+            (*)                   M = Dependiente Minería                    se asume N
+                                  P = Dependiente Pesquería
+                                                                             Si no conoce la
+                                  HA   = Hábitat
+                                                                             AFP del afiliado:
+                                  HO   = Horizonte
+            AFP                                                              - Archivo texto:
+                                  NV   = Unión Vida
+     17                                                                        llenar con           Q       140       141     2          A(2)
+                                  IN   = Integra
+                                                                               espacios
+                                  PR   = Profuturo
+                                                                             - Archivo Excel:
+                                  RI   = Prima
+                                                                               dejar celda vacía
+
+                      Nota:
+                      En el formato texto los montos numéricos se ingresan sin punto decimal y completando con
+                      ceros (0), a la izquierda en la parte entera y a la derecha en para la parte decimal, para ocupar
+                      las longitudes especificadas. Por ejemplo, 600.2 expresado en formato 9(7).9(2) es:
+                      000060020
+
+
+                      Importante: (*) En el archivo de declaración debe haber una sola línea de detalle por cada
+                                  trabajador. Solo si el mismo trabajador realiza distintos “Tipos de trabajo” en el
+                                  mismo mes, deberá haber una línea de detalle del trabajador por cada “Tipo de
+                                  trabajo” realizado durante el mes.
+
+
+    5.2 Prepare el archivo de semanas contributivas
+
+                  1. Si su archivo contiene al menos un trabajador de tipo Pesquero, prepare también un archivo
+                     con las semanas contributivas a las que corresponden dichos aportes, con el siguiente
+                     formato de Excel o de Texto.
+                                                                                                    Excel              Texto
+                                                                                                                                         Formato
+     Ítem           Campo                         Descripción                 Observaciones                  Posición Long
+                                                                                                    Col.
+                                                                                                              Ini Fin
+                                      0: DNI
+                                      1: Carnet de Extranjería
+                                      2: Carnet Militar y Policial
+                                      3: Libreta Adolescente Trabajador
+                                      4. Pasaporte
+             Tipo de documento
+      1                               6: Permiso Temporal de Permanencia Dato Obligatorio               A         1     1         1         9(1)
+             de identidad
+                                      7: Carné de Relaciones Exteriores
+                                      8: Cedula Identidad de Extranjero
+                                      9: Carné Solicitante de Refugio
+                                     10. Carné Permiso Temporal de
+                                     Permanencia
+             Número de               Número de DNI o de Carné de
+      2      documento de            Extranjería u otro tipo de documento de Dato Obligatorio           B         2    21         20       A(20)
+             identidad               identidad válido
+
+
+
+
+Actualización: 20.08.26                                         Pág. 10/18
+                Guía rápida para Empleadores
+
+                                                                                              Excel        Texto
+                                                                                                                       Formato
+     Ítem        Campo                      Descripción                Observaciones                  Posición Long
+                                                                                              Col.
+                                                                                                      Ini Fin
+            Número de semana    Número de semana contributiva según
+      3                                                             Dato Obligatorio           C      22   23      2     9(2)
+            contributiva        cronograma publicado por la ONP
+
+                                Indicador de producción pesquera con
+            Indicador de        valor:
+      4                                                              Dato Obligatorio          D      24   24      1     9(1)
+            producción pesquera 1: Si
+                                0: No
+                                                                     En caso de que el
+                                                                     afiliado no tuvo
+                                Cargo desempeñado en la semana:
+                                                                     producción
+                                1: Patrón
+                                                                     pesquera:
+            Código de cargo     2: Segundo patrón
+                                                                     - Archivo de texto:
+      5     desempeñado en la   3: Motorista                                                   E      25   25      1     9(1)
+                                                                        llenar con espacios
+            semana              4: Segundo motorista
+                                                                        en blanco.
+                                5: Cocinero
+                                                                     - Archivo Excel:
+                                6: Tripulante
+                                                                        dejar la celda
+                                                                        vacía.
+
+
+
+                   Nota:     En el formato texto los montos de tipo entero son completados con ceros (0) a la
+                             izquierda. Por ejemplo, 2 expresado en formato 9(2) es: 02
+
+
+    5.3 Cargue el archivo y trabaje las planillas
+
+                1. Ingrese a la opción Aportes>Presentación y Pago de planillas.
+                2. Seleccione el periodo de devengue al que corresponden los aportes de sus trabajadores.
+                3. Seleccione el archivo Excel o el archivo de texto que preparó y, si no tiene trabajadores
+                     pesqueros, haga clic en          CARGAR
+
+
+
+
+              Si su archivo contiene al menos un trabajador de tipo Pesquero,
+
+                4. Marque el check de Cargar Semanas Contributivas.
+                5. Seleccione el archivo en Excel o texto que preparó con las semanas contributivas.
+                6. Haga clic en         CARGAR
+
+
+
+
+Actualización: 20.08.26                                 Pág. 11/18
+               Guía rápida para Empleadores
+
+
+
+
+               7. Revise el resultado del proceso del archivo o archivos cargados. Puede presentar errores o
+                  haber terminado correctamente.
+
+
+                  Importante:
+                              ▪   Puede cambiar de pantalla o salir de AFPnet y revisar el resultado de su carga en
+                                  otro momento (siempre y cuando sea el mismo día) ingresando a la opción
+                                  Aportes>Presentación y Pago de planillas.
+                              ▪   Por las noches se limpia la información de la bandeja de trabajo, por lo que, al día
+                                  siguiente, deberá volver a cargar el archivo.
+
+               8. Si el proceso terminó con errores, en la pantalla se listan los distintos errores presentados
+                  en cada línea del archivo.
+                          a. Revise y corrija los errores Restrictivos para continuar con el proceso del archivo de
+                             planillas.
+                          b. Revise los errores de Advertencia. Estos no requieren ser corregidos para continuar
+                             con el proceso del archivo de planillas.
+               9. Si el proceso terminó correctamente, AFPnet le muestra los registros generados según la
+                  AFP en la que se encuentre cada trabajador, con el cálculo de los aportes por los conceptos
+                  de fondo, seguro y comisión.
+
+                  Importante:
+                          •       Si el archivo presenta solo errores de Advertencia haga clic en VER ADVERTENCIAS
+                          •       En caso de que, a pesar de las correcciones realizadas, no se logre procesar el
+                                  archivo, recomendamos realizar la carga en formato TXT. Para descargar la
+                                  plantilla, haga clic aquí.
+
+                                                                                            DESCARGAR
+               10. Imprima o descargue el detalle de cada planilla haciendo clic en
+
+
+
+
+                  Notas:
+                              ▪   El Reporte genera un archivo PDF,
+                              ▪   Los archivos de Cabecera y Detalle son archivos de texto (formato normado), y
+                              ▪   El Excel contiene una hoja con el Resumen y una hoja con el detalle de la planilla.
+
+
+
+
+Actualización: 20.08.26                                Pág. 12/18
+               Guía rápida para Empleadores
+
+               11. Si no desea procesar una planilla, por ejemplo, porque ya fue presentada anteriormente,
+                   haga clic en DESCARTAR
+               12. Envíe cada planilla a la AFP haciendo clic en PRESENTAR . Se le asignará un numero de
+                   planilla y el estado cambiará a PRESENTADA. Asimismo, se habilitarán las opciones para
+                   la emisión de ticket y pago.
+
+
+    5.4 Pague las planillas
+
+           Pague cada planilla por el medio que usted prefiera:
+               1. Pague en línea, haciendo clic en        PAGAR
+
+                          a. Se paga la planilla con cargo a su cuenta bancaria.
+                          b. Puede contar con mayor seguridad en sus transacciones a través de la doble firma
+                             para el pago en línea. Vea cómo activar esta opción en 6.3 Pagos con doble firma.
+                   Importante:      Para empezar a usar esta opción, acérquese a su banco y suscríbase al
+                   servicio de pago en línea de AFPnet. Para más detalles de cómo afiliarte al pago en línea
+                   de clic aquí.
+               2. Emita un ticket haciendo clic en  EMITIR    y páguelo en los bancos que brindan este
+                  servicio:
+                      a. Ingresando a la página web del banco recaudador, o
+                          b. Visitando una agencia o agente del banco recaudador.
+
+
+                   Importante:
+                            ▪ Al imprimir el ticket se muestra la fecha y hora a partir de las cuales podrá realizar
+                              el pago. Los tickets son enviados a los bancos en horarios específicos (6.4 Bancos
+                              Recaudadores y Horario de pagos).
+                            ▪ Para efectuar el pago basta indicar la AFP y el número de ticket, no es necesario
+                              imprimir el formato.
+
+
+
+      6 Consulte y pague sus Planillas y Regularizaciones
+
+           •   AFPnet le permite consultar las planillas o regularizaciones en cualquier estado PRESENTADA,
+               PAGADA o ANULADA.
+           •   Cuando una planilla se encuentre PRESENTADA, usted puede imprimirla, pagarla en línea,
+               anularla, o imprimir un ticket para pago en el banco recaudador que brinde el servicio de pago
+               de tickets de AFPnet.
+           •   Las planillas y los pagos en línea son transferidos inmediatamente a la AFP que le corresponde.
+           •   Los tickets son enviados a los bancos en horarios específicos (6.4 Bancos Recaudadores y
+               Horario de pagos).
+
+
+
+
+Actualización: 20.08.26                              Pág. 13/18
+               Guía rápida para Empleadores
+
+
+    6.1 Consulte una Planilla o Regularización
+
+               1. Ingrese a la opción Aportes>Consulta y Pago de Planillas o Aportes>Consulta y Pago
+                  de Regularizaciones
+               2. Ingrese los filtros necesarios para ubicar una o varias planillas o regularizaciones.
+               3. AFPnet le presenta el resultado en la pantalla al hacer clic en      BUSCAR
+
+               4. AFPnet genera un archivo de texto con el resultado de la consulta y otros datos adicionales
+                  de las planillas o regularizaciones al hacer clic en DESCARGAR
+               5. AFPnet genera un reporte con el resultado al hacer clic en        IMPRIMIR
+
+
+
+
+               Para cada planilla:
+               6. Imprima la planilla o regularización que desee haciendo clic en        IMPRIMIR
+
+                          a. El archivo PDF que se genera también puede descargarlo en su PC.
+
+
+
+
+    6.2 Pague una Planilla o Regularización
+
+           Pague cada planilla o regularización por el medio que usted prefiera:
+               1. Pague en línea, haciendo clic en    PAGAR EN LÍNEA
+
+
+
+
+                   Notas:
+
+
+
+
+Actualización: 20.08.26                           Pág. 14/18
+               Guía rápida para Empleadores
+
+                            ▪   Para empezar a usar esta opción, acérquese a su banco y suscríbase al servicio
+                                de pago en línea de AFPnet. Para más detalles de cómo afiliarte al pago en línea
+                                de clic aquí.
+                            ▪   La planilla o regularización se paga con cargo a su cuenta bancaria.
+                            ▪   Puede contar con mayor seguridad en sus transacciones a través de la doble
+                                firma para el pago en línea. Vea cómo activar esta opción en 6.3 Pagos con doble
+                                firma.
+
+
+
+
+               2. Emita un ticket haciendo clic en EMITIR TICKET y páguelo en la web, agencia o agente de
+                  uno de los bancos recaudadores que brindan este servicio.
+
+
+                   Notas:
+                            ▪   Al imprimir el ticket se mostrará la fecha y hora a partir de las cuales podrá realizar
+                                el pago.
+                            ▪   Vea más detalle en 6.4 Bancos Recaudadores y Horario de pagos.
+
+
+    6.3 Pagos con doble firma
+
+           En caso requiera que sus pagos en línea se hagan con la conformidad de dos usuarios:
+               1. Ingrese a la opción Administración>Datos de la Empresa.
+               2. Haga clic en       SOLICITAR ACTIVACIÓN
+
+
+
+
+                    Nota:       La doble firma se activará al 3er día de realizada la solicitud.
+           Para realizar un pago después de activado el indicador de pago con segunda firma:
+               3. Ingrese la opción Aportes>Presentación y Pago de planillas, Aportes>Consulta y Pago
+                  de Planillas o Aportes>Consulta y Pago de Regularizaciones.
+               4. Pague en línea, haciendo clic en          PAGAR EN LÍNEA   Este pago se considera como la
+                  primera firma del pago.
+
+
+           Para realizar la doble firma (usuario distinto al de la primera firma)
+               5. Ingrese a la opción Aportes>Pagos pendientes de 2da firma
+               6. Pague en línea haciendo clic en           PAGAR
+
+               7. Si no está de acuerdo con el pago puede hacer clic en            ELIMINAR
+
+
+
+
+                    Notas:
+                            ▪   El registro de la doble firma deber realizarse durante el mismo día en que se
+                                realizó la primera firma.
+
+
+
+
+Actualización: 20.08.26                               Pág. 15/18
+               Guía rápida para Empleadores
+
+                            ▪   La instrucción de pago es enviada al banco en el momento en que se registra la
+                                segunda firma.
+                            ▪   Por razones de seguridad, los pagos pendientes de 2da firma que no se confirman
+                                en el mismo día son eliminados al final del día. Para realizar el pago de la planilla
+                                se debe realizar todo el proceso, por lo que debe registrar nuevamente la primera
+                                firma.
+
+
+
+
+    6.4 Bancos Recaudadores y Horario de pagos
+
+           Bancos Recaudadores
+
+           Los bancos recaudadores son:
+
+                                             Pago en                     Pago con Ticket
+                          Banco            línea desde     Página web       Ventanilla         Agente
+                                              AFPnet        del banco       del banco         Bancario
+                BanBif                           ✓                ✓               ✓              ✓
+                BBVA                             ✓                ✓                              ✓*
+                Scotiabank                       ✓                ✓ **
+                Interbank                        ✓
+                BCP                              ✓
+                Citibank                         ✓
+
+           (*) El límite de pago en Agente BBVA es de hasta S/.1,900 diarios.
+           (**) El pago de tickets en Scotiabank (Web/App) se reciben únicamente hasta las 9:00 p.m.
+           Los pagos que se realizan fuera de este horario serán considerados como pagados el siguiente día
+           útil.
+
+
+           Horario para pago de tickets en bancos
+
+           Los tickets de pago que genere en AFPnet, los podrá pagar en los bancos afiliados según los
+           siguientes horarios:
+
+
+
+
+Actualización: 20.08.26                              Pág. 16/18
+               Guía rápida para Empleadores
+
+
+
+                                   Generados                 Disponibles para pago
+                           Hasta las 11am                 A partir de las 12pm
+                           Entre las 11am y 2pm           A partir de las 3pm
+                           Después de las 2pm             A partir del día siguiente
+
+           Horario para pagos en línea desde AFPnet
+
+           Los pagos en línea desde AFPnet podrá realizarlos hasta:
+
+
+                                        Banco                        Horario
+                             BanBif                             Hasta las 9:00pm
+                             BBVA                               Hasta las 9:00pm
+                             BCP Banco de Crédito               Hasta las 9:00pm
+                             Citibank                           Hasta las 9:00pm
+                             Interbank                          Hasta las 9:00pm
+                             Scotiabank                         Hasta las 9:00pm
+
+
+    6.5 Solicite la anulación de una planilla
+           Si se presentara la necesidad de anular una planilla por tener un error su declaración, por ejemplo:
+           si la planilla está incompleta, si fue declarada por duplicado, si corresponde a otro periodo de
+           devengue, etc. Usted puede solicitarlo a través de AFPnet de la siguiente manera:
+               1. Asigne la opción Aportes>Presentación y Pago de Planillas al usuario responsable de
+                  realizar esta función en AFPnet.
+               El usuario que tenga acceso a la opción indicada puede solicitar la anulación de una planilla
+               continuando con el siguiente paso.
+               2. Ingrese a la opción Aportes>Consulta y Pago de planillas
+               3. Ingrese los filtros para ubicar la planilla que desea anular y luego haga clic en   BUSCAR
+
+
+               4. Luego, haga clic en       para que se muestre los detalles de la planilla.
+                                                                               ANULAR
+               5. Una vez ubicada la planilla que desea anular, haga clic
+               6. Seleccione el motivo de anulación. Si elige el motivo de anulación: Otros, complete el
+                  espacio con el detalle del motivo de anulación. Registre el número de la planilla correcta en
+                  caso corresponda
+                                                                                         ENVIAR
+               7. Marque la casilla de Confirmar Datos de Contacto y haga clic en
+
+
+
+
+Actualización: 20.08.26                           Pág. 17/18
+               Guía rápida para Empleadores
+
+
+
+               8. Recibirá    un    correo                                                               desde
+
+
+
+
+                    administrador@afpnet.com.pe confirmando que su solicitud de anulación de planilla ha sido
+                    enviada correctamente.
+               9. Al cuarto día siguiente de haber realizado su solicitud de anulación, recibirá un correo desde
+                  administrador@afpnet.com.pe con los resultados.
+
+
+      7 Afilie a sus trabajadores al SPP.
+          •    Para afiliar al SPP a sus nuevos trabajadores debe hacerlo a través de AFPnet. Para mayor
+               detalle, descargue la Guía de usuario - Afiliar nuevos trabajadores en el SPP.
+          •    Para sus trabajadores con nacionalidad peruana (aquellos que cuentan con DNI), el proceso de
+               afiliación también se inicia cuando los registra en el T-REGISTRO indicando como régimen
+               pensionario el SPP (Sistema Privado de Pensiones).
+
+
+      8 Consulte sus Obligaciones de Pago
+          •    AFPnet te permite revisar y actualizar las obligaciones de pago de tus trabajadores.
+          •    Para mayor detalle, descargue la Guía de usuario - Obligaciones de Pago.
+
+
+      9 Descargue el Reporte de sus Deudas
+           •   AFPnet te permite obtener un reporte que contiene deudas ciertas y presuntas que mantiene su
+               entidad con las AFP.
+           •   Para mayor detalle, descargue la Guía de usuario - Deuda Ciertas y Presuntas.
+
+
+      10 Consulte y Pague sus Cuotas REPRO
+           •   AFPnet te permite consultar tus convenios y cuotas del REPRO, además de descargar la
+               constancia de acogimiento y el detalle de la deuda asociada.
+           •   Para mayor detalle, descargue la Guía de usuario - Consulta y Pago REPRO.
+
+
+
+
+Actualización: 20.08.26                           Pág. 18/18
+

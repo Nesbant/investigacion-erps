@@ -1,0 +1,27 @@
+ESTRUCTURA 20:  Prestador de Servicios con Rentas de cuarta categoría - Detalle de comprobantes
+Para importar en el PLAME la información de comprobantes de prestadores de servicios con rentas de cuarta categoria, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo: ffffaaaamm###########.4ta
+Donde:
+ffff = Es el código del formulario (0601)
+aaaa = Es el año del período que se está importando.
+mm = Es el mes del periodo que se está importando.
+########### = Es el RUC de la empresa
+Estructura del archivo de texto:
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del prestador de servicios - 4ta categoría	Texto	2	Ver tabla 3.  Si es Domiciliado, debe registrarse con tipo 06 (RUC).
+2	Número de documento del prestador de servicios - 4ta categoría	Texto	15	Para RUC, máximo 11 dígitos.
+3	Tipo del comprobante emitido	Texto	1	Ver tabla 23
+4	Serie del comprobante emitido	Alfanumérico	4	Si es Recibo por honorarios o Nota de crédito.
+5	Número del comprobante emitido	Texto	8	Si es Recibo por honorarios o Nota de crédito.
+6	Monto total del servicio	Numérico	12,2
+7	Fecha de emisión	Fecha	-	En formato dd/mm/aaaa
+8	Fecha de pago	Fecha	-	En formato dd/mm/aaaa
+9	Indicador de Retención de Cuarta Categoría	Texto	1	1=SI / 0=NO
+10	Indicador de Retención a Régimen Pensionario (obligatorio a partir del per. 08/2013).	Texto	1	Los valores pueden ser:                                1= Sistema Nacional de Pensiones (ONP)    2= Sistema Privado de Pensiones.       3=Sin retención / No aplica.	Modificado por R.S. N.°  235-2013/SUNAT.
+11	Importe del aporte al Régimen Pensionario	Numérico	7,2	Dato obligatorio sólo si campo 10 es "1" o "2".  En caso el campo 10 sea 3, el campo debe estar vacío.	Modificado por R.S. N.°  027-2014/SUNAT.
+Importante:
+-  Los campos deben estar separados por el carácter "|"
+- Los datos numéricos pueden ser montos enteros (sin separador decimal).
+Si son decimales deben llevar separador (punto decimal) y dos dígitos decimales como máximo.
+- No aplica el tipo de documento Partida de Nacimiento ("11") de la Tabla 3.
+- La fecha de pago debe ser mayor o igual a la fecha de emisión, y debe corresponder al período de declaración.

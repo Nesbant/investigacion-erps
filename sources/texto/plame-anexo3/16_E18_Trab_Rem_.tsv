@@ -1,0 +1,27 @@
+ESTRUCTURA 18:  Trabajador - Detalle de ingresos, tributos y descuentos.
+Para importar en el PLAME la información de detalle de los conceptos remunerativos y/o no remunerativos, así como descuentos del trabajador, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo: ffffaaaamm###########.rem
+Donde:
+ffff = Es el código del formulario (0601)
+aaaa = Es el año del período que se está importando.
+mm = Es el mes del periodo que se está importando.
+########### = Es el RUC de la empresa a la que pertenece el trabajador
+Estructura del archivo de texto:
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del trabajador	Texto	2	Ver tabla 3. Solo tipo 01 - DNI; 04 – Carné de Extranjería; 07 - Pasaporte; 09 - Carné de Solicit. de Refugio; 22 - Carné de Ident.-RR EE; 23 - PTP, 24 - Documento de identidad extranjero y 26 - Carné CPP.
+2	Número de documento del trabajador	Texto	15
+3	Código de concepto remunerativo y/o no remunerativo	Numérico	4	Ver tabla 22. No incluir códigos 0100, 0200, 0300, 0400, 0500, 0600, 0603, 0604, 0607, 0610, 0612, 0616, 0800, 0802, 0804, 0806 y 0808.
+4	Monto devengado	Numérico	7,2	Obligatorio si se consignó importe en la columna de monto pagado /descontado.
+5	Monto pagado/descontado	Numérico	7,2	Obligatorio si se consignó importe en la columna de monto devengado.
+Importante:
+-  Los campos deben estar separados por el carácter "|"
+- Los datos numéricos pueden ser montos enteros (sin separador decimal).
+-   Si son decimales deben llevar separador (punto decimal) y dos dígitos decimales como máximo.
+- Para el caso de los códigos 700s (descuentos), 601, 602, 605, 606, 608, 609, 611, 613, 614, 615, 617, 618, 801, 803, 805, 807, 809, 810 y 811 sólo se considera el monto consignado en la columna pagado/descontado.
+- Para registrar los códigos 0601, 0606, 0608 y 0609, el régimen pensionario debe corresponder al Sistema Privado de Pensiones (Ver Tabla 11: tipos 21, 22, 23, 24 y 25).
+- Para registrar el concepto 0613, el trabajador debe tener Régimen Pensionario D. Ley 20530  (Ver Tabla 11: tipo 3).
+- Para registrar el concepto 0614, el trabajador debe tener Régimen Pensionario del Servicio Diplomático de la República SDR  (Ver Tabla 11: tipo 13).
+- Para registrar el concepto 0615, el trabajador debe tener Régimen de Pensioniones Militar - Policial (Ver Tabla 11: tipo 10 ú 11).
+- Sólo si empleador es microempresa inscrita en el REMYPE podrá registrar los conceptos 126 ó 127 de la Tabla 22.
+- Para el concepto 617 en la columna monto devengado se consignará la base de cálculo y en la columna monto pagado se consignará la cuota retenida.  La base de cálculo corresponde a las remuneraciones devengadas hasta abril de 2012. (Concepto 617 incorporado en la versión 2.3 del PDT PLAME).
+- El concepto 618 solo aplica para trabajadores con Contrato Administrativo de Servicios - CAS.

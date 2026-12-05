@@ -1,0 +1,19 @@
+ESTRUCTURA 28:  Trabajador - Semanas contributivas						Aprobada por RS 027-2014/SUNAT
+Para importar en el PLAME, información adicional de los afiliados al Régimen Especial de Pensiones para los Trabajadores Pesqueros (Ley 30003), elabore un archivo texto con el siguiente detalle.
+Nombre del archivo: ffffaaaamm###########.sec
+Donde:
+ffff = Es el código del formulario (0601)
+aaaa = Es el año del período que se está importando.
+mm = Es el mes del periodo que se está importando.
+########### = Es el RUC de la empresa
+Estructura del archivo de texto:
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del trabajador	Texto	2	Ver tabla 3. Solo tipo 01 - DNI; 04 – Carné de Extranjería; 07 - Pasaporte; 09 - Carné de Solicit. de Refugio; 22 - Carné de Ident.-RR EE; 23 - PTP, 24 - Documento de identidad extranjero y 26 - Carné CPP
+2	Número de documento del trabajador	Texto	15
+3	Número de semana	Texto	2	Campo debe corresponder a la semana a informar en el período de la declaración.
+4	Con actividad pesquera o relacionada a esta	Texto	1	1: Si / 0: No
+5	Cargo desempeñado en la semana.	Texto	1	Si campo 4 es “1”, puede tener los siguientes valores:  1(Patrón), 2 (Segundo patrón), 3 (Motorista), 4 (Segundo motorista), 5 (Cocinero),, 6 (Tripulante), 7 (Otra actividad relacionada a la pesca);  caso contrario, debe ser nulo.
+Importante:
+-  Los campos deben estar separados por el carácter "|"
+-  Sólo aplica para los afiliados al Régimen Especial de Pensiones para los trabajadores pesqueros - Ley 30003 (Código 15 de la Tabla 11)
+-  Las semanas a informar corresponden al cronograma que aprueba la ONP, cuya fecha de término se encuentra comprendida en el periodo de la declaración.

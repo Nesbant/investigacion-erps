@@ -1,0 +1,51 @@
+ESTRUCTURA 4: "Datos personales del trabajador, pensionista, personal en formación - modalidad formativa laboral y personal de terceros"
+Para importar en el T-Registro los datos personales de los trabajadores, pensionistas, personal en formación - modalidad formativa laboral y otros y personal de terceros de un determinado empleador, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo : RP_###########.ide
+########### = Es el RUC del empleador que realizará la inscripción en el T-Registro.
+Estructura del archivo de texto
+Nro	Descripción	Tipo	Long máxima	Observaciones
+1	Tipo de documento (TD)	Texto	2	Ver tabla 3. Dato obligatorio.
+2	N° de documento	Texto	15	Dato obligatorio.
+3	País emisor del documento	Texto	3	Observación: Ver tabla 26. Obligatorio para los tipos de documento 07 -  Pasaporte y 24 - Documento de identidad extranjero”.
+4	Fecha de nacimiento	Fecha	-	En formato dd/mm/aaaa. Dato obligatorio.
+5	Apellido paterno	Texto	40	Si TD es "01" (DNI), estos datos serán validados con RENIEC.
+6	Apellido materno	Texto	40
+7	Nombres	Texto	40
+8	Sexo	Texto	1	1: masculino / 2: femenino. Dato obligatorio
+9	Nacionalidad	Texto	4	Ver tabla 4.  Obligatorio para TD: 04 - Carné Extr. y 07- Pasaporte.
+10	Teléfono - Código Larga Distancia Nacional	Texto	3	Ver tabla 29. Dato no vigente a partir del 01 de marzo de 2018.
+11	Teléfono - Número (Teléfono móvil)	Texto	9	Dato obligatorio para trabajadores cuya alta se registre en el T-Registro desde el 1 de marzo de 2018.
+12	Correo electrónico	Texto	50	Dato obligatorio para trabajadores cuya alta se registre en el T-Registro desde el 1 de marzo de 2018.
+13	Dirección 1 - Tipo de vía	Texto	2	Ver tabla 5.
+14	Dirección 1 - Nombre de vía	Texto	20
+15	Dirección 1  - Número de vía	Texto	4
+16	Dirección 1  - Departamento	Texto	4
+17	Dirección 1  - Interior	Texto	4
+18	Dirección 1 - Manzana	Texto	4
+19	Dirección 1  - Lote	Texto	4
+20	Dirección 1  - Kilometro	Texto	4
+21	Dirección 1  - Block	Texto	4
+22	Dirección 1  - Etapa	Texto	4
+23	Dirección 1  - Tipo de zona	Texto	2	Ver tabla 6.
+24	Dirección 1 - Nombre de zona	Texto	20
+25	Dirección 1 - Referencia	Texto	40
+26	Dirección 1 - UBIGEO	Texto	6	Ver tabla 28.
+27	Dirección 2 - Tipo de vía	Texto	2	Ver tabla 5.  La Dirección 2 es opcional.
+28	Dirección 2  - Nombre de vía	Texto	20
+29	Dirección 2 - Número de vía	Texto	4
+30	Dirección 2 - Departamento	Texto	4
+31	Dirección 2 - Interior	Texto	4
+32	Dirección 2 - Manzana	Texto	4
+33	Dirección 2 - Lote	Texto	4
+34	Dirección 2 - Kilometro	Texto	4
+35	Dirección 2 - Block	Texto	4
+36	Dirección 2 - Etapa	Texto	4
+37	Dirección 2 - Tipo de zona	Texto	2	Ver tabla 6.
+38	Dirección 2 - Nombre de zona	Texto	20
+39	Dirección 2 - Referencia	Texto	40
+40	Dirección 2 - UBIGEO	Texto	6	Ver tabla 28.
+41	Indicador Centro Asistencial EsSalud (solo asegurados al EsSalud)	Texto	1	Se registra cuando el Trab/Pens registre 2 direcciones. La dirección que seleccione será tomada por el EsSalud para la asignación a un Centro Asistencial.  Indicará  "1" para señalar la dirección 1 y "2" para la dirección 2.
+Importante:
+- Si el TD es 01: DNI y la información de RENIEC obra en poder de la SUNAT, la información de apellidos y nombres, sexo, estado civil y la primera dirección, será contrastada con SUNAT, tomándose la información de RENIEC como válida.
+- Opcionalmente, el empleador podrá informar una dirección adicional (Dirección 2) para el sujeto a registrar.
+- Los campos deben estar separados por el carácter "|"

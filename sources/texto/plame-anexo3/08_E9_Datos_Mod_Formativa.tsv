@@ -1,0 +1,21 @@
+ESTRUCTURA 9: "Datos del PERSONAL EN FORMACIÓN -  modalidad formativa laboral y otros"
+Para importar en el T-Registro información del personal en formación - modalidad formativa laboral y otros, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo : RP_###########.pfl
+########### = Es el RUC del empleador que ha suscrito el convenio de formación laboral con las personas a inscribir en el T-Registro.
+Estructura del archivo de texto
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del personal en formación	Texto	2	Ver tabla 3.
+2	N.° de documento del personal en formación	Texto	15
+3	País emisor del documento	Texto	3	Observación: Ver tabla 26. Obligatorio para los tipos de documento 07 -  Pasaporte y 24 - Documento de identidad extranjero.
+4	Tipo de modalidad formativa laboral	Texto	2	Ver tabla  18.
+5	Seguro Médico (1)	Texto	1	1:ESSALUD / 2:Seguro Privado.
+6	Situación Educativa (2)	Texto	2	Ver tabla 9.
+7	Ocupación (1)	Texto	6	Ver tabla 10.
+8	Madre con responsabilidad Familiar (1)	Texto	1	1:Sí / 0:No. Se ingresa solo para personal en formación de sexo femenino.
+9	Discapacidad (1)	Texto	1	1:Sí / 0:No.
+10	Tipo de Centro de Formación Profesional (1)	Texto	1	1: Centro Educativo / 2: Universidad / 3:Instituto / 4:Otros.
+11	Sujeto a trabajo en horario nocturno (1)	Texto	1	1:Sí / 0:No.
+Importante:
+(1) Datos no aplicables a la modalidad SECIGRA.
+(2) Antes Nivel Educativo. Vigente a partir del 01/07/2014.
+Los campos deben estar separados por el carácter "|"

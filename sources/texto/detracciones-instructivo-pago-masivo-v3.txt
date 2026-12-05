@@ -1,0 +1,1393 @@
+                                                  INDICE
+
+
+
+1.- ¿A quiénes está dirigido este servicio? ……………………………..……………………………………..… 2
+
+2.- ¿Cómo funciona esta forma de pago? …………………………………..……………………………………. 2
+
+    2.1 - ¿Cómo realizo un pago masivo por internet? …………………………………………………… 3
+
+    2.2 - ¿Cómo realizo un pago masivo en el Banco de la Nación ……………………………….. 5
+
+3.- ¿Existe un límite para el número de depósitos contenido en el archivo de pago? ……. 6
+
+4.- ¿Qué beneficios ofrecen estas soluciones?.......................................................... 7
+
+5.- ¿Cuáles son las características del archivo para ambas opciones de depósito? …………7
+
+    5.1 – Tipo de archivo …………………………………………………………………………………………………. 7
+
+    5.2 – Longitud de cada línea o registro ……………………………………………………………………. 7
+
+    5.3 – Datos que debe contener el archivo ………………………………………………………………... 8
+
+    5.4 – Tabla de códigos de bienes o servicios sujetos de detracción…………………….……22
+
+    5.5 – Tabla de tipo de operaciones sujetas al sistema ……………………………………………. 24
+
+    5.6 – Tabla de tipo de comprobante ………………………………………………………………………… 24
+
+    5.7 – Tabla de serie de comprobante………………………………………………………………………… 25
+
+    5.8 – Tabla de tipo de documento del adquiriente …………………………………………………… 25
+
+    5.9 – Nombre o rótulo del archivo ……………………………………………………………………………. 26
+
+6.- ¿Por qué motivos el sistema rechaza un archivo? …..……………………………………………….. 26
+
+7.- ¿En qué Sucursales u Oficinas del Banco de la Nación está implementado este
+     servicio……………………………………………………………………………………………………………………….. 26
+
+EJEMPLOS………………………………………………………………………………………………………………………..… 27
+
+
+
+
+                            DEPÓSITO MASIVO DE DETRACCIONES:
+                                                                                                            1
+                    POR INTERNET Y EN EL BANCO DE LA NACIÓN
+
+                                     INSTRUCTIVO
+
+1.- ¿A quiénes está dirigido este servicio?
+
+      A los adquirientes que realizan múltiples operaciones sujetas a detracción de
+      manera frecuente, y tienen la necesidad de efectuar gran cantidad de depósitos en
+      las cuentas bancarias de un número significativo de proveedores.
+
+      A los proveedores que tienen la necesidad de realizar múltiples depósitos en su
+      cuenta propia a consecuencia de las operaciones realizadas con múltiples
+      adquirientes. En esta alternativa, es el mismo proveedor que realiza los depósitos de
+      la detracción.
+
+2.- ¿Cómo funciona esta forma de pago?
+
+      Tiene usted dos medios para realizarlo:
+      a) Por Internet, a través de la página web de SUNAT, para tal efecto deberá utilizar
+         su código de usuario y password de acceso al ambiente SOL (SUNAT Operaciones
+         en Línea).
+      b) Con apersonamiento a las ventanillas de las sucursales y agencias autorizadas del
+         Banco de la Nación.
+
+      Características de ambas opciones:
+
+               BANCO DE LA NACIÓN                        INTERNET (AMBIENTE S.O.L)
+       Tiene costo cero.                         Se paga una comisión, la cual es fijada en
+                                                 libre competencia por cada banco comercial.
+       Se realiza en las ventanillas de la red   Se realiza a través de la página web de la
+       de agencias autorizadas del Banco de      SUNAT. No es necesario el apersonamiento a
+       la Nación.                                ningún banco, solo se necesita tener afiliada
+                                                 la cuenta de cargo respectiva en su banco de
+                                                 confianza y naturalmente cuenta de usuario
+                                                 y password de acceso al ambiente SOL de
+                                                 SUNAT.
+       Es necesario generar un archivo           Es necesario generar un archivo y grabarlo
+       grabarlo en disquete para presentarlo     en cualquier dispositivo de memoria de su
+       en el Banco de la Nación. El archivo      PC y transmitirlo por Internet.
+       debe contener la relación de depósitos
+       a realizar siguiendo la estructura que
+       en este documento se detalla.
+       Realizado el depósito, la constancia es Realizado el depósito, la generación de las
+       impresa y entregada en la misma constancias es automática. Se denominan
+       agencia como mínimo dentro de las 36 “Constancias Virtuales de Pago Masivo”.
+       horas. siguientes. Se denominan
+       “Constancias Autogeneradas.”
+
+      2.1 - ¿Cómo realizo un pago masivo por Internet?
+                                                                                            2
+Siga los siguientes pasos:
+
+a) Elabore un archivo de texto (archivo plano) con los datos que identifican los
+   depósitos a realizar y grábelo en cualquier unidad o dispositivo de memoria de su
+   PC. La estructura del archivo difiere de acuerdo a su categoría como depositante,
+   es decir si lo hace como Adquiriente del bien o servicio o como Proveedor; los
+   atributos de dicho archivo y ejemplos prácticos se detallan más adelante.
+b) Ingresar al ambiente SUNAT Operaciones en Línea (SOL) en la página web de la
+   SUNAT (www.sunat.gob.pe).
+c) Si el Código de Usuario y Clave de Acceso al sistema son correctos, usted podrá
+   acceder al ambiente para realizar el depósito masivo.
+d) Aparecerá la pantalla siguiente para que usted pueda ubicar y cargar el archivo de
+   pagos mediante la opción “Examinar” del rubro “Depósitos Masivos” ubicado en la
+   parte superior:
+
+
+
+
+                                                                                   3
+e) Si el archivo es correcto y cumple con las validaciones que realiza el sistema,
+   mostrará los datos de cabecera que identifican la operación y un listado de los
+   pagos a realizar para que usted pueda confirmar la operación:
+
+
+
+
+f)   El sistema entre otras validaciones verificará que el RUC de los titulares de las
+     cuentas a las que se destina el depósito sea válido y tenga una cuenta de
+     detracciones asociada en el Banco de la Nación, si no hay motivos de rechazo
+     presentará la pasarela de pagos siguiente:
+
+
+
+
+                                                                                    4
+g) Elegida la modalidad de pago y el icono de la entidad bancaria en donde usted
+   tiene una cuenta afiliada o si lo prefiere mediante tarjetas afiliadas al sistema
+   VISA, podrá realizar automáticamente el cargo en dicha(s) cuenta(s) por el total
+   indicado y emitirá la constancia de pago conteniendo cada uno de los depósitos
+   que conforman la relación.
+   Evocará una pantalla que le permitirá “Abrir” o “Guardar” en un dispositivo de
+   memoria de su PC, el archivo conteniendo la “Constancia Virtual de Depósitos
+   Masivos”.
+
+
+
+
+2.2 - ¿Cómo realizo un pago masivo en el Banco de la Nación?
+
+Deberá usted seguir los siguientes pasos:
+
+a) Elabore un archivo de texto (archivo plano) con los datos que identifican los
+   depósitos a realizar. La estructura del archivo difiere de acuerdo a su categoría
+   como depositante, es decir si lo hace como Adquiriente del bien o servicio o
+   como Proveedor; los atributos de dicho archivo y ejemplos prácticos se detallan
+   más adelante.
+
+b) Apersonarse a la oficina del Banco de la Nación (BN) más cercana a su domicilio
+   fiscal autorizada (Ver punto 7) para recibir este tipo de depósitos, portando:
+
+             Un disquete conteniendo el archivo mencionado en el punto a).
+
+                                                                                  5
+                    El cheque de gerencia respectivo por un monto equivalente a la suma
+                     total de los depósitos girado a nombre del Banco de la Nación. Puede
+                     ser más de un cheque si lo estima necesario.
+                    Carta simple con firma de un responsable y sello de la empresa,
+                     dirigida al Banco de la Nación informando el número de depósitos a
+                     realizar por este medio, número del(los) cheque(s) que se presentan,
+                     monto, banco emisor y anexando el detalle de las cuentas y sus
+                     titulares a las que se realizarán los depósitos. La copia de la carta será
+                     sellada por el Banco y entregada al contribuyente como cargo de
+                     recepción de los cheques.
+
+      c) Las agencias receptoras del BN cuentan con un sistema de recepción que validará
+         el contenido del archivo plano y emitirá un reporte de conformidad o rechazo
+         según detecte inconsistencias al validar la información de los disquetes (Por
+         ejemplo, información incompleta, no-coincidencia del total de pagos consignado
+         en el disquete respecto al monto total sumarizado de registros, números de
+         cuenta erróneos, formato de periodo tributario errado, etc.).
+
+      d) Si la operación es válida el sistema cargará la información a la base de datos y
+         generará un reporte de conformidad, el cual será impreso y entregado junto con
+         la copia de la carta presentada como respaldo de haber realizado el depósito
+         correspondiente.
+
+      e) El BN después del cierre de las operaciones del día imprimirá las constancias de
+         depósito individuales con el detalle de los pagos realizados. En la parte superior
+         derecha de las constancias aparecerá el número autogenerado que identifica la
+         constancia y el depósito respectivo por cada proveedor.
+
+      f)   Le serán entregadas tres copias de las constancias impresas con la firma y sello
+           del BN.
+
+      g) Tanto el Depositante como el Proveedor (Titulares de las cuentas) tienen la
+         posibilidad de consultar posteriormente los depósitos realizados, verificando la
+         relación histórica de sus pagos en la opción “Consulta de Detracciones” del
+         ambiente SOL.
+
+      h) En el traslado de la mercadería es importante que tenga a la mano las
+         constancias de depósito pues los datos que identifican la operación serán
+         verificados en las acciones permanentes de control de la SUNAT.
+
+3.- ¿Existe un límite para el número de depósitos contenido en el archivo de pago?
+
+      No existe un límite máximo para ambas opciones de pago, sin embargo, si existe un
+      número mínimo de depósitos cuando el depósito masivo se efectúa en el Banco de la
+      Nación (mínimo 10 depósitos), mientras que por internet, se puede utilizar la
+      modalidad masiva cuando se realicen uno (1) o más depósitos.
+
+
+
+
+                                                                                             6
+4.- ¿Qué beneficios ofrecen estas soluciones?
+
+         Ahorro significativo de tiempo para el cumplimiento de sus obligaciones.
+         Menor costo pues se evita tramitar cheques de gerencia en la Banca Comercial.
+         En una sola operación puede realizar el depósito de detracciones para “n”
+          proveedores.
+         Menor costo administrativo para todos, dado que la constancia de depósito es
+          generada automáticamente en su PC (Internet) o generada y numerada
+          automáticamente por el sistema (Banco de la Nación), sin necesidad de llenar
+          formularios pre impresos con tres copias.
+         Puede consultar en el ambiente SOL, en cualquier momento, la relación histórica
+          de sus depósitos, generar una nueva constancia y/o enviarla por correo
+          electrónico a su proveedor.
+         Puede consultar en línea el Estado de su Cuenta de Detracciones en el Banco de la
+          Nación, accediendo a la dirección http://www.bn.com.pe, en donde podrá
+          identificar a todas la Personas Naturales o Jurídicas que han realizado depósitos a
+          su cuenta. En esta dirección se indican los requisitos para obtener su cuenta de
+          usuario y password correspondiente.
+
+5.- ¿Cuáles son las características del archivo para ambas opciones de depósito?
+
+      5.1 Tipo y tamaño de archivo:
+
+            El tipo es Texto, es decir, el nombre debe tener la extensión .txt, esta extensión
+            no deber ser puesta manualmente, sino por el propio procesador de texto al
+            momento de grabar el archivo con la opción “Guardar”.
+
+            El tamaño del archivo tiene una capacidad de hasta 200,000 bytes.
+
+      5.2 Longitud de cada línea o registro:
+
+          5.2.1 Por internet
+
+          Es de 68 bytes para la primera línea (datos de cabecera) y de 107 bytes para los
+          registros o filas del detalle. Es decir, los datos necesarios para el pago de cada
+          detracción deben consignarse en cada una de estas líneas, la suma de todos los
+          caracteres y espacios en blanco debe totalizar 107.
+
+          Si un campo o dato que compone una línea, no totaliza el ancho requerido
+          (descrito en la tabla respectiva), debe completarse con espacios en blanco; si
+          excede 107 se recortarán los caracteres necesarios.
+
+
+          5.2.2 En el Banco de la Nación
+
+          Es de 68 bytes para la primera línea (datos de cabecera) y de 66 bytes para los
+          registros o filas del detalle. Es decir, los datos necesarios para el pago de cada
+          detracción deben consignarse en cada una de estas líneas, la suma de todos los
+          caracteres y espacios en blanco debe totalizar 66.
+                                                                                            7
+   Si un campo o dato que compone una línea, no totaliza el ancho requerido
+   (descrito en la tabla respectiva), debe completarse con espacios en blanco; si
+   excede 66 se recortarán los caracteres necesarios.
+
+
+
+5.3 Datos que debe contener el archivo:
+
+    5.3.1 Por internet
+
+    Caso 1:
+
+    Si es usted un adquiriente que realiza de manera frecuente múltiples
+    operaciones sujetas a detracción, y tiene la necesidad de efectuar gran cantidad
+    de depósitos en las cuentas de un número significativo de proveedores,
+    construya su archivo de la siguiente manera:
+
+    a) Datos de cabecera del archivo (primera línea):
+
+
+                                      POSICIÓN
+           CAMPO         LONGITUD                           OBSERVACIONES
+                                     EN LA LÍNEA
+         Indicador de
+                            01          01-01       Consignar siempre un asterisco ( * )
+           maestra
+                                                   Verificar que sea el correcto, en la
+      RUC del
+                            11          02-12      Página Web de SUNAT hay una
+      adquiriente
+                                                   opción para confirmarlo.
+
+                                                   No debe quedar espacio en blanco, si
+                                                   pasa de 35 caracteres se deben
+      Nombre / Razón
+                                                   recortar los sobrantes; si es menor de
+      Social del            35          13-47
+                                                   35 se completará con espacios en
+      adquiriente
+                                                   blanco para respetar las posiciones de
+                                                   los demás datos.
+
+                                                   Debe cumplir el formato AANNNN,
+                                                   donde ‘N’ es el número de secuencia
+                                                   del lote en el año ‘A’. No se podrá
+                                                   repetir un número de lote para una
+                                                   misma       empresa     (adquiriente).
+      N° de lote            06          48-53
+                                                   Ejemplo 150001, 150002,150003.....
+                                                   (15 es el año y los cuatro dígitos
+                                                   restantes los números correlativos de
+                                                   los lotes o envíos al BN que la
+                                                   empresa debe ir controlando).
+
+
+
+
+                                                                                       8
+                                                Los 13 primeros caracteres son para
+                                                la parte entera de la suma de los
+                                                importes de los depósitos y los últimos
+ Importe total lote       15         54-68      2 para los decimales (que deben ser
+                                                ceros). No se debe incluir el punto
+                                                decimal, con respetar la posición
+                                                basta.
+
+
+b) Datos de las filas subsiguientes (Registro de los Abonos)
+
+
+                                   POSICIÓN
+       CAMPO           LONGITUD                          OBSERVACIONES
+                                  EN LA LÍNEA
+ Tipo de documento                              Debe consignar siempre el número 6
+                          1          01-01
+ del Proveedor                                  correspondiente al RUC.
+
+                                                Verificar que sea el correcto, en la
+ RUC del Proveedor        11         02-12      Página Web de SUNAT hay una
+                                                opción para confirmarlo.
+
+ Nombre / Razón                                 Debe quedar en blanco y se deberá
+ Social del               35         13-47      respetar los 35 caracteres con
+ Proveedor                                      espacios en blanco.
+                                                Puede        quedar en blanco o
+                                                completarse con ceros (0) ya que no
+ N ° de Proforma.         09         48-56
+                                                es dato obligatorio y debe respetarse
+                                                la posición de los datos siguientes.
+                                                Debe existir en la tabla de códigos de
+ Código bien o
+                          03         57-59      bienes o servicios (ver tabla del
+ servicio
+                                                numeral 5.4 del presente documento).
+ N° Cuenta                                      Debe ser una cuenta activa, abierta
+ Corriente                11         60-70      por los proveedores en el Banco de la
+ Proveedor                                      Nación.
+                                                Los 13 primeros caracteres son para
+                                                la parte entera del importe del
+ Importe del                                    depósito y los últimos 2 para los
+                          15         71-85
+ depósito                                       decimales (que deben ser ceros). No
+                                                se debe incluir el punto decimal, con
+                                                respetar la posición basta.
+ Código del Tipo de
+                                                Debe existir en la tabla de Tipo de
+ Operación
+                          02         86-87      Operación (ver tabla del numeral 5.5
+ realizada (venta,
+                                                del presente documento).
+ retiro, traslado….)
+
+
+
+
+                                                                                     9
+                                                   El periodo tributario es un dato
+                                                   obligatorio y viene a ser el año y mes
+                                                   correspondiente a la fecha de emisión
+                                                   del comprobante de pago de la
+                                                   operación sujeta al Sistema de
+                                                   Detracciones.
+
+                                                   Debe cumplir el formato aaaamm
+ Periodo Tributario        06           88-93      donde aaaa es el año y mm es el
+                                                   número de mes. Los cuatro primeros
+                                                   caracteres (año) debe ser mayor o
+                                                   igual a 2004 y los dos últimos
+                                                   caracteres (mes) corresponde a
+                                                   valores de 01 a 12. El periodo
+                                                   tributario no podrá ser posterior al
+                                                   mes de pago (actual) ni anterior al
+                                                   periodo 200409.
+                                                   Debe existir en la tabla de tipo de
+                                                   comprobante (ver tabla del numeral
+                                                   5.6 del presente documento).
+
+                                                   En el caso que el tipo de comprobante
+                                                   que origina el depósito de detracción
+ Tipo de
+                           02           94-95      sea una Nota de Débito, Ticket o cinta
+ comprobante (**)
+                                                   emitida por máquina registradora que
+                                                   permita ejercer el derecho al crédito
+                                                   fiscal, sustentar gasto o costo para
+                                                   efecto tributario o Póliza emitida por
+                                                   Bolsa de Productos, se seleccionará
+                                                   el Tipo 01.
+                                                   Puede ser numérico o alfanumérico
+ Serie de                                          según el tipo de comprobante (ver
+                           04           96-99
+ comprobante (**)                                  tabla del numeral 5.7 del presente
+                                                   documento).
+
+                                                   Debe ser numérico.
+ Número de
+                           08         100-107      Si el número del comprobante es
+ comprobante (**)
+                                                   mayor a 8 caracteres deberá ingresar
+                                                   los últimos 8 dígitos de dicho número.
+
+(*) De acuerdo al numeral 19.1 del artículo 19 de la Resolución de Superintendencia N°
+    183-2004/SUNAT, los comprobantes de pago que se emitan por las operaciones
+    sujetas al Sistema:
+     a) No podrán incluir operaciones distintas a éstas.
+     b) Deberán consignar como información no necesariamente impresa la frase:
+         Operación sujeta al Sistema de Pago de Obligaciones Tributarias con el Gobierno
+         Central."
+
+
+
+                                                                                     10
+(**) La información del comprobante es obligatoria por cuanto el depósito cuando es
+     realizado respecto de una operación de venta, prestación de servicio o contrato de
+     construcción, debe hacerse emitido el respectivo comprobante de pago en
+     concordancia con lo previsto en la Ley del Impuesto General a las Ventas y el
+     Reglamento de Comprobante de Pago.
+
+
+Caso 2:
+
+Si usted es un proveedor que tiene múltiples adquirientes y tiene la necesidad
+de pagar en una sola operación el total de las detracciones, construya su
+archivo de la siguiente manera:
+
+
+a) Datos de cabecera del archivo (primera línea):
+
+
+                                    POSICIÓN
+       CAMPO          LONGITUD                             OBSERVACIONES
+                                   EN LA LÍNEA
+ Indicador de                                     Consignar siempre la letra P (en
+                          01           01-01
+ maestra                                          mayúscula).
+
+                                                  Verificar que sea el correcto, en la
+ RUC del Proveedor        11           02-12      Página Web de SUNAT hay una
+                                                  opción para confirmarlo.
+
+                                                  No debe quedar en blanco, si pasa de
+ Nombre / Razón                                   35 caracteres deben recortarse los
+ Social del               35           13-47      sobrantes, si es menor se completará
+ Proveedor                                        con espacios en blanco para respetar
+                                                  las posiciones de los demás datos.
+
+
+                                                  Debe cumplir el formato AANNNN,
+                                                  donde ‘N’ es el número de secuencia
+                                                  del lote en el año ‘A’. No se podrá
+                                                  repetir un número de lote para una
+                                                  misma       empresa     (adquiriente).
+ N° de lote               06           48-53
+                                                  Ejemplo 150001, 150002, 150003.....
+                                                  (15 es el año y los cuatro dígitos
+                                                  restantes los números correlativos de
+                                                  los lotes o envíos al BN que la
+                                                  empresa debe ir controlando).
+
+
+
+
+                                                                                    11
+                                               Los 13 primeros caracteres son para
+                                               la parte entera de la suma de los
+                                               importes de los depósitos y los últimos
+ Importe total lote     15         54-68       2 para los decimales (que deben ser
+                                               ceros). No se debe incluir el punto
+                                               decimal, con respetar la posición
+                                               basta.
+
+
+
+b) Datos de las filas subsiguientes (Registro de los Abonos)
+
+
+                                  POSICIÓN
+       CAMPO          LONGITUD                          OBSERVACIONES
+                                 EN LA LÍNEA
+                                               Debe existir en la Tabla de Tipo de
+ Tipo de documento
+                         1          01-01      Documento del Adquiriente (ver tabla
+ del Adquiriente
+                                               del numeral 5.8)
+
+                                               Si es RUC, en la Página Web de
+                                               SUNAT hay una opción para
+                                               confirmar que el número es correcto.
+
+                                               Si es DNI, la composición del campo
+                                               será:
+                                               - Los      primeros    8    caracteres
+                                                  corresponderán al DNI.
+ Número de                                     - Los 3 caracteres siguientes se
+ documento del           11         02-12         completarán con espacios en
+ Adquiriente                                      blanco.
+                                               Si es otro tipo de documento diferente
+                                               al RUC y DNI:
+                                               - Y el número es mayor a los 11
+                                               caracteres deberá ingresar los últimos
+                                               11 dígitos de dicho número.
+                                               - Y el número es menor se completará
+                                               con espacios en blanco para respetar
+                                               las posiciones de los demás datos.
+
+                                               Si el Código ingresado en el campo
+                                               Bien o Servicio es distinto a 040 y/o el
+                                               Tipo de documento del Adquiriente
+                                               ingresado es RUC, se deberá respetar
+ Nombre / Razón                                los 35 caracteres con espacios en
+ Social del              35         13-47      blanco.
+ Adquiriente
+                                               Si el Código ingresado en el campo
+                                               Bien o Servicio es 040 y el Tipo de
+                                               documento del Adquiriente ingresado
+                                               es distinto al RUC, no debe quedar en
+                                                                                   12
+                                   blanco, si pasa de 35 caracteres
+                                   deben recortarse los sobrantes, si es
+                                   menor se completará con espacios en
+                                   blanco para respetar las posiciones de
+                                   los demás datos.
+
+                                   Si es nombre, primero se deberán
+                                   ingresar los apellidos seguido de los
+                                   nombres.
+
+                                   Puede        quedar en blanco o
+                                   completarse con ceros (0) ya que no
+N ° de Proforma.      09   48-56
+                                   es dato obligatorio y debe respetarse
+                                   la posición de los datos siguientes.
+
+                                   Debe existir en la tabla de códigos de
+Código bien o
+                      03   57-59   bien (ver tabla del numeral 5.4 del
+servicio
+                                   presente documento)
+N° Cuenta
+Corriente
+Proveedor
+(En este caso se
+                                   Debe ser una cuenta activa abierta
+repite el mismo
+                      11   60-70   por el proveedor en el Banco de la
+número para todos
+                                   Nación.
+los registros, ya
+que es el proveedor
+quien hace el
+depósito)
+                                   Los 13 primeros caracteres son para
+                                   la parte entera del importe del
+Importe del                        depósito y los últimos 2 para los
+                      15   71-85
+depósito                           decimales (que deben ser ceros). No
+                                   se debe incluir el punto decimal, con
+                                   respetar la posición basta.
+                                   Debe existir en la tabla de Tipo de
+Código Tipo de
+                      02   86-87   Operación (ver tabla del numeral 5.5
+Operación
+                                   del presente documento).
+
+
+
+
+                                                                        13
+                                                   El periodo tributario es un dato
+                                                   obligatorio y viene a ser el año y mes
+                                                   correspondiente a la fecha de emisión
+                                                   del comprobante de pago de la
+                                                   operación sujeta al Sistema de
+                                                   Detracciones.
+
+                                                   Debe cumplir el formato aaaamm
+                                                   donde aaaa es el año y mm es el
+ Periodo Tributario        06           88-93
+                                                   número de mes. Los cuatro primeros
+                                                   caracteres (año) debe ser mayor o
+                                                   igual a 2004 y los dos últimos
+                                                   caracteres (mes) corresponde a
+                                                   valores de 01 a 12.
+
+                                                   El periodo tributario no podrá ser
+                                                   posterior al mes de pago (actual) ni
+                                                   anterior al periodo 200409.
+                                                   Debe existir en la tabla de tipo de
+                                                   comprobante (ver tabla del numeral
+                                                   5.6 del presente documento).
+
+                                                   En el caso que el tipo de comprobante
+                                                   que origina el depósito de detracción
+ Tipo de
+                           02           94-95      sea Nota de Débito, Ticket o cinta
+ comprobante (**)
+                                                   emitida por máquina registradora que
+                                                   permita ejercer el derecho al crédito
+                                                   fiscal, sustentar gasto o costo para
+                                                   efecto tributario o Póliza emitida por
+                                                   Bolsa de Productos, se seleccionará
+                                                   el Tipo 01.
+
+                                                   Puede ser numérico o alfanumérico
+ Serie de                                          según el tipo de comprobante (ver
+                           04           96-99
+ comprobante (**)                                  tabla del numeral 5.7 del presente
+                                                   documento).
+                                                   Debe ser numérico.
+ Número de
+                           08          100-107     Si el número del comprobante es
+ comprobante (**)
+                                                   mayor a 8 caracteres deberá ingresar
+                                                   los últimos 8 dígitos de dicho número.
+
+(*) De acuerdo al numeral 19.1 del artículo 19 de la Resolución de Superintendencia N°
+    183-2004/SUNAT, los comprobantes de pago que se emitan por las operaciones
+    sujetas al Sistema:
+     a) No podrán incluir operaciones distintas a éstas.
+     b) Deberán consignar como información no necesariamente impresa la frase:
+         Operación sujeta al Sistema de Pago de Obligaciones Tributarias con el Gobierno
+         Central."
+
+
+                                                                                     14
+(**) La información del comprobante es obligatoria por cuanto el depósito cuando es
+    realizado respecto de una operación de venta, prestación de servicio o contrato de
+    construcción, debe hacerse emitido el respectivo comprobante de pago en
+    concordancia con lo previsto en la Ley del Impuesto General a las Ventas y el
+    Reglamento de Comprobante de Pago.
+
+
+5.3.2. En el Banco de la Nación
+
+Caso 1:
+
+Si es usted un adquiriente que realiza de manera frecuente múltiples
+operaciones sujetas a detracción, y tiene la necesidad de efectuar gran cantidad
+de depósitos en las cuentas de un número significativo de proveedores,
+construya su archivo de la siguiente manera:
+
+
+a) Datos de cabecera del archivo (primera línea):
+
+
+                                      POSICIÓN
+       CAMPO              LONGITUD                          OBSERVACIONES
+                                     EN LA LÍNEA
+ Indicador de maestra        01         01-01      Consignar siempre un asterisco (*)
+
+                                                   Verificar que sea el correcto, en la
+ RUC del adquiriente         11         02-12      Página Web de SUNAT hay una
+                                                   opción para confirmarlo.
+
+                                                   No debe quedar espacio en blanco, si
+                                                   pasa de 35 caracteres se deben
+ Nombre / Razón                                    recortar los sobrantes; si es menor de
+                             35         13-47
+ Social del adquiriente                            35 se completará con espacios en
+                                                   blanco para respetar las posiciones de
+                                                   los demás datos.
+                                                   Debe cumplir el formato AANNNN,
+                                                   donde ‘N’ es el número de secuencia
+                                                   del lote en el año ‘A’. No se podrá
+                                                   repetir un número de lote para una
+                                                   misma        empresa      (adquiriente).
+ N° de lote                  06         48-53
+                                                   Ejemplo 150001, 150002,150003.....
+                                                   (15 es el año y los cuatro dígitos
+                                                   restantes los números correlativos de
+                                                   los lotes o envíos al BN que la
+                                                   empresa debe ir controlando).
+                                                   Los 13 primeros caracteres son para
+                                                   la parte entera de la suma de los
+                                                   importes de los depósitos y los últimos
+ Importe total lote          15         54-68
+                                                   2 para los decimales. No se debe
+                                                   incluir el punto decimal, con respetar
+                                                   la posición basta.
+
+                                                                                        15
+b) Datos de las filas subsiguientes (Registro de los Abonos)
+
+                                    POSICIÓN
+       CAMPO            LONGITUD                          OBSERVACIONES
+                                   EN LA LÍNEA
+                                                 Verificar que sea el correcto, en la
+ RUC del Proveedor         11         01-11      Página. Web de SUNAT hay una
+                                                 opción para confirmarlo.
+                                                 El periodo tributario es un dato
+                                                 obligatorio y viene a ser el año y mes
+                                                 correspondiente a la fecha de emisión
+                                                 del comprobante de pago de la
+                                                 operación sujeta al Sistema de
+                                                 Detracciones.
+
+                                                 La composición del campo será:
+                                                 - Los primeros 6 caracteres estará
+                                                   conformado     por   el    periodo
+                                                   tributario.
+                                                 - Los 3 caracteres siguientes serán
+ Periodo Tributario        09         12-20        ceros.
+
+                                                 El periodo tributario está conformado
+                                                 por seis caracteres numéricos con
+                                                 formato aaaamm donde aaaa es el
+                                                 año y mm es el número de mes.
+                                                 Los cuatro (4) primeros caracteres
+                                                 debe ser mayor o igual a 2004 y los
+                                                 dos siguientes caracteres (mes)
+                                                 corresponde a valores de 01 a 12.
+                                                 El periodo tributario debe comprender
+                                                 desde el periodo 200409 hasta el mes
+                                                 en que se efectúa el pago.
+
+                                                 Debe existir en la tabla de códigos de
+ Código bien o
+                           03         21-23      bien (ver tabla del numeral 5.4 del
+ servicio
+                                                 presente documento )
+                                                 Debe ser una cuenta activa, abierta
+ N° Cuenta Corriente
+                           11         24-34      por los proveedores en el Banco de la
+ Proveedor
+                                                 Nación.
+                                                 Los 13 primeros caracteres son para
+                                                 la parte entera del importe del
+                                                 depósito y los últimos 2 para los
+ Importe del depósito      15         35-49
+                                                 decimales. No se debe incluir el punto
+                                                 decimal, con respetar la posición
+                                                 basta.
+ Código del Tipo de
+                                                 Debe existir en la tabla de Tipo de
+ Operación realizada
+                           02         50-51      Operación (ver tabla del numeral 5.5
+ (venta, retiro,
+                                                 del presente documento).
+ traslado...)
+
+                                                                                   16
+                                                   Debe ser:
+ Tipo de documento
+                            01          52-52
+ del Adquiriente
+                                                   6 RUC
+
+                                                   La composición del campo será:
+
+                                                   - Los primeros 4 caracteres estará
+                                                     conformado por la serie del
+                                                     comprobante. Puede ser numérico
+                                                     o alfanumérico, según el tipo de
+                                                     comprobante (ver tabla del numeral
+ Número de                                           5.7 del presente documento).
+                            12          53-64
+ comprobante (**)
+                                                   - Los    8  caracteres   siguientes
+                                                     corresponderá al número del
+                                                     comprobante. Debe ser numérico.
+
+                                                     Si el número del comprobante es
+                                                     mayor a 8 caracteres deberá
+                                                     ingresar los últimos 8 dígitos de
+                                                     dicho número.
+                                                   Puede ser:
+
+                                                   01 Factura
+                                                   03 Boleta de Venta
+                                                   09 Guía de Remisión
+
+ Tipo de                                           En el caso que el tipo de comprobante
+                            02          65-66      que origina el depósito de detracción
+ comprobante (**)
+                                                   sea Nota de Débito, Ticket o cinta
+                                                   emitida por máquina registradora (*)
+                                                   que permita ejercer el derecho al
+                                                   crédito fiscal, sustentar gasto o costo
+                                                   para efecto tributario o Póliza emitida
+                                                   por    Bolsa     de    Productos,    se
+                                                   seleccionará el Tipo 01.
+(*) De acuerdo al numeral 19.1 del artículo 19 de la Resolución de Superintendencia N°
+    183-2004/SUNAT, los comprobantes de pago que se emitan por las operaciones
+    sujetas al Sistema:
+     a) No podrán incluir operaciones distintas a éstas.
+     b) Deberán consignar como información no necesariamente impresa la frase:
+         Operación sujeta al Sistema de Pago de Obligaciones Tributarias con el Gobierno
+         Central."
+
+(**) La información del comprobante es obligatoria por cuanto el depósito cuando es
+    realizado respecto de una operación de venta, prestación de servicio o contrato de
+    construcción, debe hacerse emitido el respectivo comprobante de pago en
+    concordancia con lo previsto en la Ley del Impuesto General a las Ventas y el
+    Reglamento de Comprobante de Pago.
+
+
+                                                                                      17
+Caso 2:
+
+Si usted es un proveedor que tiene múltiples adquirientes y tiene la necesidad
+de pagar en una sola operación el total de las detracciones, construya su
+archivo de la siguiente manera:
+
+
+a) Datos de cabecera del archivo (primera línea):
+
+
+                                     POSICIÓN
+          CAMPO          LONGITUD                         OBSERVACIONES
+                                    EN LA LÍNEA
+                                                  Consignar siempre la letra P (en
+ Indicador de maestra       01         01-01
+                                                  mayúscula).
+                                                  Verificar que sea el correcto, en la
+ RUC del Proveedor          11         02-12      Página Web de SUNAT hay una
+                                                  opción para confirmarlo.
+
+                                                  No debe quedar en blanco, si pasa
+                                                  de 35 caracteres deben recortarse
+ Nombre / Razón Social                            los sobrantes, si es menor se
+                            35         13-47
+ del Proveedor                                    completará con espacios en blanco
+                                                  para respetar las posiciones de los
+                                                  demás datos.
+
+                                                  Debe cumplir el formato AANNNN,
+                                                  donde ‘N’ es el número de
+                                                  secuencia del lote en el año ‘A’. No
+                                                  se podrá repetir un número de lote
+                                                  para      una    misma     empresa
+ N° de lote                 06         48-53      (adquiriente). Ejemplo 150001,
+                                                  150002, 150003..... (15 es el año y
+                                                  los cuatro dígitos restantes los
+                                                  números correlativos de los lotes o
+                                                  envíos al BN que la empresa debe
+                                                  ir controlando).
+                                                  Los 13 primeros caracteres son
+                                                  para la parte entera de la suma de
+                                                  los importes de los depósitos y los
+ Importe total lote         15         54-68
+                                                  últimos 2 para los decimales. No
+                                                  se debe incluir el punto decimal,
+                                                  con respetar la posición basta.
+
+
+
+
+                                                                                  18
+b) Datos de las filas subsiguientes (Registro de los Abonos)
+
+                                      POSICIÓN
+        CAMPO             LONGITUD                        OBSERVACIONES
+                                     EN LA LÍNEA
+                                                   Si es RUC, en la Página Web de
+                                                   SUNAT hay una opción para
+                                                   confirmar que el número es
+                                                   correcto.
+ Número de Documento                               Si es DNI, la composición del
+                             11         01-11
+ del Adquiriente                                   campo será:
+                                                   - Los primeros 8 caracteres
+                                                      corresponderán al DNI.
+                                                   - Los 3 caracteres siguientes
+                                                      serán ceros.
+                                                   El periodo tributario es un dato
+                                                   obligatorio y viene a ser el año y
+                                                   mes correspondiente a la fecha de
+                                                   emisión del comprobante de pago
+                                                   de la operación sujeta al Sistema
+                                                   de Detracciones.
+
+                                                   La composición del campo será:
+                                                   - Los primeros 6 caracteres estará
+                                                     conformado por el periodo
+                                                     tributario.
+                                                   - Los 3 caracteres siguientes
+                                                     serán ceros.
+
+ Periodo Tributario          09         12-20      El    periodo   tributario está
+                                                   conformado por seis caracteres
+                                                   numéricos con formato aaaamm
+                                                   donde aaaa es el año y mm es el
+                                                   número de mes.
+
+                                                   Los cuatro (4) primeros caracteres
+                                                   debe ser mayor o igual a 2004 y
+                                                   los dos siguientes caracteres (mes)
+                                                   corresponde a valores de 01 a 12.
+
+                                                   El    periodo    tributario debe
+                                                   comprender desde el periodo
+                                                   200409 hasta el mes en que se
+                                                   efectúa el pago.
+                                                   Debe existir en la tabla de códigos
+ Código bien o servicio      03         21-23      de bien (ver tabla del numeral 5.4
+                                                   del presente documento)
+
+
+
+
+                                                                                  19
+N° Cuenta Corriente
+Proveedor
+(En este caso se repite                Debe ser una cuenta activa abierta
+el mismo número para      11   24-34   por el proveedor en el Banco de la
+todos los registros, ya                Nación.
+que es el proveedor
+quien hace el depósito)
+                                       Los 13 primeros caracteres son
+                                       para la parte entera del importe del
+                                       depósito y los últimos 2 para los
+Importe del depósito      15   35-49
+                                       decimales. No se debe incluir el
+                                       punto decimal, con respetar la
+                                       posición basta.
+
+                                       Debe existir en la tabla de Tipo de
+Código Tipo de
+                          02   50-51   Operación (ver tabla del numeral
+Operación
+                                       5.5 del presente documento).
+
+                                       Puede ser:
+Tipo de documento del
+                          01   52-52
+Adquiriente                            1 DNI, o
+                                       6 RUC
+
+                                       La composición del campo será:
+
+                                       - Los primeros 4 caracteres estará
+                                         conformado por la serie del
+                                         comprobante.      Puede       ser
+                                         numérico o alfanumérico, según
+                                         el tipo de comprobante (ver tabla
+                                         del numeral 5.7 del presente
+                                         documento).
+Número de
+                          12   53-64
+comprobante (**)
+                                       - Los 8 caracteres siguientes
+                                         corresponderá al número del
+                                         comprobante.    Debe    ser
+                                         numérico.
+
+                                         Si el número del comprobante
+                                         es mayor a 8 caracteres deberá
+                                         ingresar los últimos 8 dígitos de
+                                         dicho número.
+
+
+
+
+                                                                        20
+                                                      Puede ser:
+
+                                                      01 Factura
+                                                      03 Boleta de Venta
+                                                      09 Guía de Remisión
+
+                                                      En el caso que el tipo de
+ Tipo de comprobante                                  comprobante      que    origina     el
+                              02          65-66
+ (**)                                                 depósito de detracción sea Nota de
+                                                      Débito, Ticket o cinta emitida por
+                                                      máquina registradora (*) que
+                                                      permita ejercer el derecho al
+                                                      crédito fiscal, sustentar gasto o
+                                                      costo para efecto tributario o Póliza
+                                                      emitida por Bolsa de Productos, se
+                                                      seleccionará el Tipo 01.
+
+(*) De acuerdo al numeral 19.1 del artículo 19 de la Resolución de Superintendencia N°
+    183-2004/SUNAT, los comprobantes de pago que se emitan por las operaciones
+    sujetas al Sistema:
+     a) No podrán incluir operaciones distintas a éstas.
+     b) Deberán consignar como información no necesariamente impresa la frase:
+         Operación sujeta al Sistema de Pago de Obligaciones Tributarias con el Gobierno
+         Central."
+
+(**) La información del comprobante es obligatoria por cuanto el depósito cuando es
+    realizado respecto de una operación de venta, prestación de servicio o contrato de
+    construcción, debe hacerse emitido el respectivo comprobante de pago en
+    concordancia con lo previsto en la Ley del Impuesto General a las Ventas y el
+    Reglamento de Comprobante de Pago.
+
+
+
+
+                                                                                        21
+5.4 Tabla de códigos de bienes o servicios sujetos de detracción.
+
+
+      Código        Descripción del Bien o Servicio           Vigencia
+
+       001     AZÚCAR                                    Hasta el 31/12/2014
+
+       003     ALCOHOL ETÍLICO                           Hasta el 31/12/2014
+
+       004     RECURSOS HIDROBIOLÓGICOS                        Vigente
+
+       005     MAÍZ AMARILLO DURO                              Vigente
+
+       006     ALGODÓN                                   Hasta el 31/12/2014
+
+       007     CAÑA DE AZÚCAR                            Hasta el 31/12/2014
+
+       008     MADERA                                          Vigente
+
+       009     ARENA Y PIEDRA                                  Vigente
+
+               RESIDUOS, SUBPRODUCTOS, DESECHOS,
+       010     RECORTES, DESPERDICIOS Y FORMAS                 Vigente
+               PRIMARIAS DERIVADAS DE LOS MISMOS
+
+               BIENES GRAVADOS CON EL IGV, POR
+       011                                               Hasta el 31/12/2014
+               RENUNCIA A LA EXONERACIÓN
+
+               INTERMEDIACIÓN LABORAL Y
+       012                                                     Vigente
+               TERCERIZACIÓN
+
+       013     ANIMALES VIVOS                            Hasta el 08/01/2005
+
+       014     CARNES Y DESPOJOS COMESTIBLES                   Vigente
+
+               ABONOS, CUEROS Y PIELES DE ORIGEN
+       015                                               Hasta el 08/01/2005
+               ANIMAL
+
+       016     ACEITE DE PESCADO                         Hasta el 31/12/2014
+
+               HARINA, POLVO Y "PELLETS" DE PESCADO,
+       017     CRUSTÁCEOS, MOLUSCOS Y DEMÁS                    Vigente
+               INVERTEBRADOS ACUÁTICOS
+
+       018     EMBARCACIONES PESQUERAS                   Hasta el 31/12/2014
+
+       019     ARRENDAMIENTO DE BIENES                         Vigente
+
+                                                                           22
+              MANTENIMIENTO Y REPARACIÓN DE BIENES
+       020                                                    Vigente
+              MUEBLES
+
+       021    MOVIMIENTO DE CARGA                             Vigente
+
+       022    OTROS SERVICIOS EMPRESARIALES                   Vigente
+
+       023    LECHE                                     Hasta el 31/12/2014
+
+       024    COMISIÓN MERCANTIL                              Vigente
+
+       025    FABRICACIÓN DE BIENES POR ENCARGO               Vigente
+
+       026    SERVICIO DE TRANSPORTE DE PERSONAS              Vigente
+
+              SERVICIO DE TRANSPORTE DE BIENES POR
+       027                                                    Vigente
+              VIA TERRESTRE
+
+       029    ALGODÓN EN RAMA SIN DESMOTAR              Hasta el 31/12/2014
+
+       030    CONTRATOS DE CONSTRUCCIÓN                       Vigente
+
+       031    ORO GRAVADO CON EL IGV                          Vigente
+
+              PÁPRIKA Y OTROS FRUTOS DE LOS GÉNEROS
+       032                                              Hasta el 31/12/2014
+              CAPSICUM O PIMIENTA
+
+       033    ESPÁRRAGOS                                Hasta el 31/12/2014
+
+       034    MINERALES METÁLICOS NO AURÍFEROS                Vigente
+
+       035    BIENES EXONERADOS DEL IGV                       Vigente
+
+              ORO Y DEMÁS MINERALES METÁLICOS
+       036                                                    Vigente
+              EXONERADOS DEL IGV
+
+       037    DEMÁS SERVICIOS GRAVADOS CON EL IGV             Vigente
+
+       038    ESPECTÁCULOS PÚBLICOS NO DEPORTIVOS       Hasta el 31/12/2014
+
+       039    MINERALES NO METÁLICOS                          Vigente
+
+       040    BIEN INMUEBLE GRAVADO CON EL IGV                Vigente
+
+       041    PLOMO                                     Hasta el 31/12/2014
+
+
+
+
+5.5. Tabla de Tipo de Operaciones Sujetas al Sistema.
+                                                                          23
+     Código                          Tipo de Operación
+
+              Venta de bienes muebles o inmuebles, prestación de servicios o
+       01
+              contratos de construcción gravados con el IGV.
+
+       02     Retiro de bienes gravados con el IGV.
+
+              Traslado de bienes fuera del centro de producción, así como
+              desde cualquier zona geográfica que goce de beneficios tributarios
+       03
+              hacia el resto del país, cuando dicho traslado no se origine en una
+              operación de venta.
+
+              Venta de bienes gravada con el IGV realizada a través de la Bolsa
+       04
+              de Productos.
+
+       05     Venta de bienes exonerada del IGV
+
+
+
+
+5.6 Tabla de Tipo de Comprobante
+
+       Tipo de
+                          Tipo de Operación             Tipo de Bien o Servicio
+     Comprobante
+                      Operación 01 – Venta de
+                                                      Todos los bienes o servicios.
+                      bienes o prestación de
+                      servicios
+                      Operación 02 – Retiro de
+                      bienes
+                                                      Sólo bienes.
+                      Operación 04 – Venta bolsa
+     01 FACTURA
+                      de productos
+                                                       Bien    035     -   Bienes
+                                                        exonerados del IGV, o
+                      Operación 05 – Venta de
+                                                       Bien 036 - Oro y demás
+                      Bienes exonerados del IGV
+                                                        minerales         metálicos
+                                                        exonerados del IGV.
+                                                       Bienes del anexo 1 de la
+                      Operación 01 – Venta de
+     03 BOLETA DE                                       R.S. N° 183-2004-SUNAT,o
+                      bienes o prestación de
+       VENTA                                           Bien 040 - Bien Inmueble
+                      servicios
+                                                        Gravado con IGV.
+
+     09 GUÍA DE       Sólo la operación 03 –          Sólo bienes del anexo 1 de la
+        REMISIÓN      Traslados que no son venta      R.S. N° 183-2004-SUNAT.
+
+
+
+5.7 Tabla de Serie del comprobante
+
+                                                                                    24
+         Tipo de
+                                                            Serie
+       Comprobante
+                              Numérico, si el comprobante es físico.
+                              Alfanumérico, si el comprobante es electrónico, debiendo
+     01 FACTURA (*)           ser:
+                              - E001, o
+                              - FXXX (Donde XXX es alfanumérico).
+                              Numérico, si el comprobante es físico.
+     03 BOLETA DE
+       VENTA                  Alfanumérico, si el comprobante es electrónico, debiendo
+                              ser BXXX (Donde XXX es alfanumérico).
+                              Numérico, si el comprobante es físico.
+     09 GUÍA DE
+         REMISIÓN             Alfanumérico, si el comprobante es electrónico, debiendo
+                              ser G001.
+
+   (*) En los otros tipos de comprobante se deberá tomar en cuenta lo siguiente:
+
+      - En el caso de Nota de débito, la serie es un dato numérico.
+
+      - En el caso que el tipo de comprobante sea un Ticket o cinta emitida por máquina
+        registradora (*) que permita ejercer el derecho al crédito fiscal, sustentar gasto o costo
+        para efecto tributario, se deberá consignar los 4 últimos dígitos del número de serie de
+        fabricación de la máquina registradora.
+
+      - En el caso que el tipo de comprobante sea una Póliza emitida por Bolsa de Productos,
+        se deberá consignar 4 nueves (9999).
+
+
+5.8 Tipo de documento del adquiriente.
+
+
+     Código (*)        Tipo de documento del adquiriente
+
+           1         Documento Nacional de Identidad
+
+           4         Carnet de Extranjería
+
+           6         RUC
+
+           7         Pasaporte
+
+          A          Cédula Diplomática de Identidad
+
+   (*) Los depósitos de detracciones, cuando el tipo de documento del adquiriente es distinto
+       del RUC o DNI, deberán ser realizados a través del formato individual en las agencias del
+       Banco de la Nación.
+
+5.9 Nombre o rótulo del archivo.
+                                                                                               25
+          En ambos      casos   los   archivos   deben   rotularse   respetando   la   siguiente
+          estructura:
+
+             Primer caracter: poner la letra “D” (de detracciones)
+             11 caracteres siguientes: RUC del contribuyente que hace el pago. Este
+              número debe coincidir con el RUC que figura en la primera línea del archivo
+              (Datos de Cabecera)
+             06 caracteres siguientes: Número del lote de envío en formato AANNNN,
+              donde AA es el indicativo del año (05 para el presente) y NNNN es el número
+              secuencial o sucesivo de los envíos que usted mismo debe controlar.
+              IMPORTANTE: Estos 6 caracteres deben coincidir con el número de lote
+              consignado en los Datos de Cabecera del archivo.
+             Finalmente viene la extensión (.txt) que no debe ser puesta manualmente,
+              sino por el propio procesador de texto al momento de grabar el archivo con la
+              opción “Guardar”. Es importante que se respete este requisito.
+
+      Ejemplo: D10000000065050002.TXT
+
+6.- ¿Por qué motivos el sistema rechaza un archivo?
+
+   A fin de evitar contratiempos, es necesario que el archivo que usted elabore con el
+   detalle de los depósitos a realizar respete fielmente la estructura propuesta, pues el
+   sistema valida la información grabada en los disquetes y emite reportes de rechazo por
+   los siguientes motivos (para mayores detalles ver artículo 17° de la R.S. N° 183-
+   2004/SUNAT):
+
+         Cuando el monto total a pagar consignado en el archivo de texto NO coincide con
+          la suma total de los montos parciales colocados en los registros (líneas) del
+          archivo.
+         Cuando existe error en el número de RUC de usted como Adquiriente.
+         Cuando existe error en el número de RUC de los Proveedores.
+         Cuando existe error en los números de cuenta consignados.
+         Cuando no se respeta la dimensión (ancho) solicitado para los datos
+         Cuando no se respeta la posición de los datos en cada línea o registro.
+         Cuando los seis dígitos del número de lote del archivo no coinciden con el número
+          de lote incorporado en el nombre o rótulo del archivo, deben ser iguales.
+         Cuando al menos uno de los registros contiene un periodo no válido.
+
+
+7.- ¿En qué Sucursales u Oficinas del Banco de la Nación está implementado este
+    servicio?
+
+   Si usted opta por realizar este tipo de operaciones mediante el Banco de la Nación,
+   puede realizarlo en cualquiera de las Sucursales y Agencias de la Red Nacional.
+
+
+
+                                          EJEMPLOS
+                                                                                             26
+A) POR INTERNET
+
+    CASO1: ADQUIRIENTE CON MULTIPLES PROVEEDORES
+
+
+Nombre del Archivo: D10000000065150002.TXT                                El número de lote
+                                                                          coincide tanto en el
+                                                                          contenido        del
+En la primera línea va los Datos del Adquiriente, N° Lote y Monto         archivo como en el
+Total a depositar, empieza con asterisco (*)                              rótulo o nombre.
+
+*10000000065HECTOR ZEVALLOS ROJAS       150002000000007000000 (68 bytes)
+610304241824                000000000017003310069980000000010000000120141201000500097846
+620352666157                000000000010002340093380000000010000000120141201000100345678
+610074281306                000000000014002340093460000000020000000120141201000100005678
+610277111859                000000000004002910071710000000030000000120141201000300072813
+
+
+
+                     Todas las líneas deben totalizar 107 bytes
+                                                                       No se debe incluir ni
+                                                                       comas ni puntos
+                                                                       como separadores de
+ Datos de los Proveedores.                                             decimales en los
+                                                                       importes.
+
+
+
+    CASO2: PROVEEDOR CON MULTIPLES ADQUIERIENTES
+
+
+    Nombre del Archivo: D10000009863150011.TXT
+                                                                        El número de lote
+                                                                        coincide tanto en el
+                                                                        contenido        del
+  En la primera línea: Datos del Proveedor, N° Lote y Monto             archivo como en el
+ Total a depositar, empieza con “P”                                     rótulo o nombre.
+
+ P10000009863MATERIALES DEL PERU SAC       150011000000014500000 (68 bytes)
+ 610304241213                  000000000017002310065550000000020000000120051101000300014578
+ 617352666605                  000000000010002310065550000000030000000120051101000100036985
+ 104281807    RUIZ CARLOS     000000000040002310065550000000040000000120051103000500000452
+ 107111058    LOPEZ MARIA     000000000040002310065550000000055000000120051103000300005698
+
+
+
+               Todas las líneas deben totalizar 107 bytes
+                                                                       No se debe incluir
+                                                                       ni comas ni puntos
+                                                                       como separadores
+  Datos de los Adquirientes.
+                                                                       de decimales en
+                                                                       los importes.
+
+                                                                                               27
+  B) EN BANCO DE LA NACIÓN
+
+
+  CASO1: ADQUIRIENTE CON MULTIPLES PROVEEDORES
+
+
+Nombre del Archivo: D10000000065140002.TXT                             El número de lote
+                                                                       coincide tanto en el
+                                                                       contenido        del
+ En la primera línea: Datos del Adquiriente, N° Lote y Monto           archivo como en el
+Total a depositar, empieza con asterisco (*)                           rótulo o nombre.
+
+*10000000065HECTOR ZEVALLOS ROJAS      150002000000007000040 (68 bytes)
+103042418242004100000070033100699800000000100000001600010045268901
+173526661572004100000100023400933800000000100002001600010004127501
+101742813062004100000020023400934600000000200000001600030000523501
+102771118592004100000020029100717100000000300002001600050051234601
+
+
+
+              Todas las líneas deben totalizar 66 bytes
+                                                                           No se debe incluir
+                                                                           ni comas ni puntos
+                                                                           como separadores
+ Datos de los Proveedores.
+                                                                           de decimales en los
+                                                                           importes.
+
+
+
+  CASO2: PROVEEDOR CON MULTIPLES ADQUIERIENTES
+
+
+  Nombre del Archivo: D10000009863150011.TXT                           El número de lote
+                                                                       coincide tanto en el
+                                                                       contenido        del
+En la primera línea: Datos del Proveedor, N° Lote y Monto              archivo como en el
+  Total a depositar, empieza con “P”                                   rótulo o nombre.
+
+P10000009863MATERIALES DEL PERU SAC    150011000000014500050 (68 bytes)
+103042412132005110000070023100655500000000200000001600010065871201
+173526666052005110000100023100655500000000300002001600010045963201
+042818070002005110000400023100655500000000400000001100050000052603
+071110580002005110000400023100655500000000550003001100040000123803
+
+
+
+           Todas las líneas deben totalizar 66 bytes
+                                                                           No se debe incluir
+                                                                           ni comas ni puntos
+  Datos de los Adquirientes.                                               como separadores
+                                                                           de decimales en los
+                                                                           importes.
+
+
+
+                                                                                           28
+

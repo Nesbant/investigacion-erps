@@ -1,0 +1,24 @@
+ESTRUCTURA 11: "Datos de períodos"
+Para importar en el T-Registro los datos que registran periodicidad., elabore un archivo texto con el siguiente nombre:
+Nombre del archivo : RP_###########.per
+########## = Es el RUC del empleador que realiza la inscripción en el T-Registro.
+Estructura del archivo de texto
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento	Texto	2	Ver tabla 3. Solo tipo 01 - DNI; 04 – Carné de Extranjería; 07 - Pasaporte; 09 - Carné de Solicit. de Refugio; 22 - Carné de Ident.-RR EE; 23 - Carné PTP y 24 - Documento de identidad extranjero.
+2	N.° de documento	Texto	15
+3	País emisor del documento	Texto	3	Observación: Ver tabla 26. Obligatorio para los tipos de documento 07 -  Pasaporte y 24 - Documento de identidad extranjero.
+4	Categoría	Texto	1	Categoría: 1: Trabajador; 2: Pensionista;  4:Personal de Terceros y 5:Personal en Formación-modalidad formativa laboral.
+5	Tipo de registro	Texto	1	Tipo de registro:
+				1: Período: De vínculo (trabajador), de pensionista, de formación (Personal en Formación modalidad formativa laboral y otros) y de destaque/desplace (Personal de Terceros).
+				2: Tipo de trabajador.
+				3: Régimen de Aseguramiento de Salud.
+				4: Régimen pensionario.
+				5: SCTR Salud.
+6	Fecha de inicio o reinicio	Fecha	-	En formato dd/mm/aaaa.
+7	Fecha de fin	Fecha	-	En formato dd/mm/aaaa.
+8	Indicador del tipo de registro a dar de alta o baja.	Texto	2	Motivo de fin de período: ver tabla 17.
+				Tipo de trabajador: ver tabla 8.
+				Régimen de Aseguramiento de Salud: ver tabla 32.
+				Régimen Pensionario: ver tabla 11.
+				SCTR Salud: 1 EsSalud y 2: EPS.
+9	EPS/Servicios Propios	Texto	1	Se registrará la EPS cuando se seleccione el Régimen de aseguramiento de salud del tipo 01 y 03.  Ver tabla 14.

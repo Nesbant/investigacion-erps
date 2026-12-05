@@ -1,0 +1,19 @@
+ESTRUCTURA 15: Trabajador - Días subsidiados y otros no laborados.
+Para importar en el PLAME información de días subsidiados y otros días no laborados por tipo de suspensión de labores, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo: ffffaaaamm###########.snl
+Donde:
+ffff = Es el código del formulario (0601)
+aaaa = Es el año del período que se está importando.
+mm = Es el mes del periodo que se está importando.
+########### = Es el RUC de la empresa a la que pertenece el trabajador.
+Estructura del archivo de texto:
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del trabajador	Texto	2	Ver tabla 3. Solo tipo 01 - DNI; 04 – Carné de Extranjería; 07 - Pasaporte; 09 - Carné de Solicit. de Refugio; 22 - Carné de Ident.-RR EE; 23 - PTP , 24 - Documento de identidad extranjero y 26 - Carné CPP.
+2	Número de documento del trabajador	Texto	15
+3	Tipo de suspensión de la relación laboral	Texto	2	Ver tabla 21.                                                                      Los Días subsidiados por EsSalud deben registrarse con los tipo 21 y 22.   Los demás tipos de suspensión son Días no laborados y no subsidiados.
+4	Número de días de suspensión de labores	Numérico	2	Mínimo 0,  Máximo 31, según el período.
+Importante:
+- Los campos deben estar separados por el carácter "|"
+- Los datos numéricos deben registrarse sin comas.
+-  Sólo se registran los tipos 21 y 22 cuando el Régimen de Aseguramiento de Salud corresponde a 00, 01, 02, 03 ó 04 de la Tabla 32.
+-  No aplica para los tipos 66, 88 y 98 de la Tabla 8.

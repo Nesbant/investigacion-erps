@@ -1,0 +1,21 @@
+ESTRUCTURA 2: "Empleadores a quienes destaco o desplazo personal"
+Para importar en el T-Registro el nombre o razón social de los empleadores a quienes destaco/desplazo personal y el servicio prestado, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo :  RP_###########.edd
+########### = Es el RUC del empleador que efectúa el registro.
+Estructura del archivo de texto
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	RUC del empleador a quien destaco o desplazo personal	Texto	11	Solo si el empleador a quien destaco o desplazo es domiciliado.
+2	Servicio prestado al empleador al que destaco o desplazo personal	Texto	6	Ver tabla 1.
+3	Fecha de inicio de la prestación del servicio	Fecha	-	En formato dd/mm/aaaa.
+4	Fecha de fin de la prestación del servicio	Fecha	-	En formato dd/mm/aaaa.
+Para importar información del establecimiento a donde destaca o desplaza personal y el indicador si dicho personal desarrollará actividad de riesgo SCTR, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo : RP_###########.ldd
+Estructura del archivo de texto
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	RUC del empleador a quien destaco o desplazo personal	Texto	11	Solo empleador domiciliado.
+2	Código del establecimiento del empleador a donde destaco o desplazo personal.	Texto	4	Obtenga los códigos del establecimiento del empleador a quien destaca/desplaza personal ingresando a la "Consulta RUC" existente en SUNAT Virtual. Si el código no existe en el RUC no se carga.
+3	Indicador si personal desarrollará actividad de riesgo SCTR.	Texto	1	0 = No realizará actividad de riesgo 1 = Realizará actividad  de riesgo.
+Importante:
+- Este archivo de importación podrá ser importado desde  la opción de Registro del Empleador  del T-REGISTRO.
+- Primero se debe importar el archivo de empleadores a quienes destaco/desplazo y el servicio prestado (RUC y servicio prestado).
+- Los campos deben estar separados por el carácter "|"

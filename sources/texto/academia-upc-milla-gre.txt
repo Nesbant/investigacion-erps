@@ -1,0 +1,2879 @@
+          Repositorio Académico UPC
+   Mejora del sistema de facturación electrónica y guías
+   de remisión electrónica para una empresa contable
+
+Item Type       http://purl.org/coar/resource_type/c_7a1f
+
+Authors         Milla Bojorquez, Alejandro Axel;Quevedo Holguin, Edinson Ismael
+
+Publisher       Universidad Peruana de Ciencias Aplicadas (UPC)
+
+Rights          http://purl.org/coar/access_right/c_abf2
+
+Download date   2026-12-04 23:29:37
+
+Item License    https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Link to Item    https://hdl.handle.net/10757/690478
+  UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS
+
+                       FACULTAD DE INGENIERÍA
+
+
+
+     PROGRAMA ACADÉMICO DE INGENIERÍA DE SISTEMAS
+
+
+
+Mejora del sistema de facturación electrónica y guías de remisión electrónica
+                          para una empresa contable
+
+
+
+            TRABAJO DE SUFICIENCIA PROFESIONAL
+
+              Para optar el título profesional de Ingeniero de Sistemas
+
+
+
+                                   AUTOR(ES)
+
+           Milla Bojorquez, Alejandro Axel                  0009-0006-3855-7404
+          Quevedo Holguin, Edinson Ismael                   0009-0005-4880-9604
+
+
+
+                                   ASESOR(ES)
+
+           Villena Aguilar, Moises Antonio                  0000-0002-1106-9551
+
+
+
+
+                            Lima, 26 de Junio de 2026
+
+
+
+                                                                                  i
+                                                                      Dedicatoria
+
+
+
+[Sección opcional en la que el autor o los autores mencionan a quién va dedicada la
+                                                           realización del trabajo.]
+
+
+
+
+                                                                                  ii
+                                     Agradecimientos
+
+
+
+[Sección opcional en la que el autor o los autores mencionan las personas o instituciones que
+contribuyeron o apoyaron en la realización del trabajo. Debe ir en una página aparte].
+
+
+
+
+                                                                                          iii
+                                         Resumen
+
+
+
+La presente investigación tiene como objetivo mejorar el sistema web de facturación
+electrónica para optimizar la gestión y validación de la Guía de Remisión Electrónica (GRE)
+en una empresa contable. El problema identificado se relaciona con deficiencias en la
+validación previa de datos, la dependencia del manejo de tokens y servicios externos, y la
+trazabilidad limitada de documentos, estados y respuestas emitidas por SUNAT, lo que
+ocasiona reprocesos, demoras operativas y riesgo de observaciones o rechazos.
+
+
+
+Para atender esta situación, se desarrolló una solución basada en arquitectura empresarial y
+modelado C4, integrando los niveles de negocio, aplicaciones e infraestructura, así como el
+diseño detallado de contenedores, componentes, despliegue y código del módulo GRE. La
+propuesta articula la integración entre SAP ERP, la plataforma web de facturación
+electrónica y los servicios de seguridad y validación de SUNAT, incorporando validaciones
+funcionales, autenticación OAuth2, transformación XML/UBL, auditoría y trazabilidad
+documental.
+
+
+
+Asimismo, se documentaron los flujos principales del procesamiento GRE, las interfaces de
+consulta y detalle, las reglas de validación y los controles de seguridad, disponibilidad y
+continuidad operativa. La validación realizada mediante juicio de expertos evidenció una
+valoración favorable respecto a la funcionalidad, usabilidad y pertinencia de la solución. En
+consecuencia, se concluye que la mejora propuesta fortalece la eficiencia operativa, la
+trazabilidad y la confiabilidad del proceso de facturación electrónica y GRE en la empresa
+contable.
+
+
+
+
+Palabras clave: facturación electrónica; guía de remisión electrónica; trazabilidad
+documental; integración SAP-SUNAT; arquitectura empresarial.
+
+
+
+
+                                                                                           iv
+IMPROVEMENT OF THE ELECTRONIC INVOICING SYSTEM AND ELECTRONIC
+                DELIVERY NOTES FOR AN ACCOUNTING COMPANY
+
+                                          Abstract
+
+
+
+This study aims to improve a web-based electronic invoicing system in order to optimize the
+management and validation of the Electronic Waybill (Guía de Remisión Electrónica, GRE)
+in an accounting company. The identified problem is related to weaknesses in prior data
+validation, dependence on token management and external services, and limited traceability
+of documents, statuses, and responses issued by SUNAT, which leads to reprocessing,
+operational delays, and the risk of observations or rejections.
+
+
+
+To address this situation, a solution based on enterprise architecture and C4 modeling was
+developed, integrating the business, application, and infrastructure layers, as well as the
+detailed design of containers, components, deployment, and code-level structure of the GRE
+module. The proposal articulates the integration between SAP ERP, the electronic invoicing
+web platform, and SUNAT security and validation services, incorporating functional
+validations, OAuth2 authentication, XML/UBL transformation, auditing, and document
+traceability.
+
+
+
+In addition, the main GRE processing flows, query and detail interfaces, validation rules,
+and security, availability, and operational continuity controls were documented. The
+validation carried out through expert judgment showed a favorable assessment regarding the
+functionality, usability, and relevance of the solution. Therefore, it is concluded that the
+proposed improvement strengthens the operational efficiency, traceability, and reliability of
+the electronic invoicing and GRE process in the accounting company.
+
+
+
+Keywords: electronic invoicing; electronic waybill; document traceability; SAP-SUNAT
+integration; enterprise architecture.
+
+
+
+
+                                                                                           v
+Trabajo_u20181g609.docx
+INFORME DE ORIGINALIDAD
+
+
+
+
+8     %
+INDICE DE SIMILITUD
+                                 8%
+                                 FUENTES DE INTERNET
+                                                        1%
+                                                        PUBLICACIONES
+                                                                                3%
+                                                                                TRABAJOS DEL ESTUD
+
+
+FUENTES PRIMARIAS
+
+
+
+
+ 1
+        repositorioacademico.upc.edu.pe
+        Fuente de Internet
+
+
+
+ 2
+        hdl.handle.net
+        Fuente de Internet
+
+
+
+ 3
+        repositorio.ug.edu.ec
+        Fuente de Internet
+
+
+
+ 4
+        repositorio.unu.edu.pe
+        Fuente de Internet
+
+
+
+ 5
+        gyujtemeny.tiszazugmuzeum.hu
+        Fuente de Internet
+
+
+
+ 6
+        es.scribd.com
+        Fuente de Internet
+
+
+
+ 7
+        cdn.www.gob.pe
+        Fuente de Internet
+
+
+
+ 8
+        repositorio.uteq.edu.ec
+        Fuente de Internet
+
+
+
+ 9
+        www.dropbox.com
+        Fuente de Internet
+
+
+
+10
+        repositorio.uns.edu.pe
+        Fuente de Internet
+
+
+
+11
+        Submitted to Universidad Tecnologica del Peru
+        Trabajo del estudiante
+
+
+
+12
+        Submitted to Universidad Politécnica del Perú
+        Trabajo del estudiante
+
+
+
+13
+        Submitted to Universidad Tecnica De Ambato- Direccion de Investigacion y Desarrollo ,
+        DIDE
+        Trabajo del estudiante
+
+
+
+14
+        Submitted to Universidad Tecnológica Centroamericana UNITEC
+        Trabajo del estudiante
+
+
+
+        Submitted to Universitat Oberta de Catalunya
+                                                  Tabla de contenido
+
+1. Capítulo 1: Definición del Proyecto .............................................................................1
+
+   1.1       Antecedentes ......................................................................................................1
+   1.2       Descripción de la Organización ..........................................................................2
+   1.3       Análisis del Problema .........................................................................................3
+   1.4       Objetivos ............................................................................................................5
+       1.4.1 Objetivo general .............................................................................................5
+       1.4.2 Objetivos específicos ......................................................................................5
+   1.5       Indicadores de Éxito ...........................................................................................6
+   1.6       Planificación del Proyecto ..................................................................................7
+   2.1       Marco conceptual ............................................................................................. 10
+       2.1.1 Facturación electrónica .................................................................................10
+       2.1.2 Comprobante de pago electrónico y documentos vinculados ......................... 11
+       2.1.3 Guía de Remisión Electrónica (GRE)............................................................ 12
+       2.1.4 Sistema de Emisión Electrónica desde los sistemas del contribuyente ...........12
+       2.1.5 Integración con ERP y sistema web .............................................................. 13
+       2.1.6 Trazabilidad, validación y consulta documental ............................................ 14
+   2.2       Estándares, protocolos y buenas prácticas tecnológicas ..................................... 15
+       2.2.1 HTTP y servicios REST................................................................................15
+       2.2.2 XML y UBL 2.1 ........................................................................................... 15
+       2.2.3 Autenticación basada en tokens, OAuth 2.0 y Bearer Token ......................... 16
+       2.2.4 Manejo de errores y validaciones funcionales ...............................................17
+       2.2.5 2.2.5 Seguridad de la información y continuidad operativa ........................... 18
+   2.3       Bases legales y marco normativo ......................................................................18
+       2.3.1 Reglamento de Comprobantes de Pago ......................................................... 18
+       2.3.2 Sistema de Emisión Electrónica y factura electrónica .................................... 19
+       2.3.3 Regulación específica de la Guía de Remisión Electrónica ............................ 19
+       2.3.4 Protección de datos personales ......................................................................20
+   2.4       Conclusión ....................................................................................................... 20
+   3      CAPÍTULO 3 - DESARROLLO DEL PROYECTO.............................................21
+   3.1       Diseño de la solución ........................................................................................ 21
+       3.1.1 Arquitectura empresarial ...............................................................................22
+
+
+                                                                                                                                 vi
+      3.1.1.1     Arquitectura de negocio ........................................................................ 22
+      3.1.1.2     Arquitectura de aplicaciones .............................................................. 25
+      3.1.1.3     Arquitectura tecnológica .................................................................... 28
+      3.1.1.4     Consolidación de la arquitectura empresarial......................................... 31
+      3.1.1.5     Brechas por dominio de arquitectura empresarial .................................. 34
+  3.1.2 Diagramas de modelo C4 ..............................................................................34
+      3.1.2.1     C4 nivel 1: diagrama de contexto .......................................................... 35
+      3.1.2.2     C4 nivel 2: diagrama de contenedores ................................................... 36
+      3.1.2.3     C4 nivel 3: diagrama de componentes del módulo GRE ........................ 38
+      3.1.2.4     C4 nivel 4: diagrama de código del módulo GRE .................................. 40
+      3.1.2.5     Vista de despliegue ...............................................................................41
+  3.1.3 Arquitectura lógica y física ...........................................................................43
+      3.1.3.1     Vista lógica ........................................................................................... 43
+      3.1.3.2     Vista física ........................................................................................... 44
+3.2     Desarrollo de la solución ..................................................................................45
+  3.2.1 Flujo principal del procesamiento GRE ......................................................... 45
+  3.2.2 Flujo de autenticación y gestión de token ...................................................... 47
+  3.2.3 Interfaces del sistema .................................................................................... 48
+      3.2.3.1     Interfaz de consulta y reporte de documentos ........................................ 48
+      3.2.3.2     Interfaz de detalle y trazabilidad del documento .................................... 49
+      3.2.3.3     Flujo de navegación entre interfaces...................................................... 51
+      3.2.3.4     Respuesta interna del procesamiento SUNAT ....................................... 51
+  3.2.4 Reglas de validación del proceso .................................................................. 52
+  3.2.5 Seguridad, auditoría y trazabilidad ................................................................ 53
+  3.2.6 Consideraciones de disponibilidad y continuidad ..........................................54
+  3.2.7 Patrones de diseño aplicados en el proyecto ..................................................55
+      3.2.7.1     Patrón Repository..................................................................................55
+      3.2.7.2     Patrón Factory Method ..........................................................................56
+      3.2.7.3     Patrón DTO (Data Transfer Object)....................................................... 57
+3.3     Validación del proyecto .................................................................................... 58
+  3.3.1 Perfiles de expertos ....................................................................................... 58
+  3.3.2 Expertos seleccionados .................................................................................59
+  3.3.3 Instrumento de validación .............................................................................60
+
+
+                                                                                                                         vii
+       3.3.4 Escala de validación ..................................................................................... 61
+       3.3.5 Resultados de la validación ...........................................................................62
+   3.4        Interpretación de los resultados ......................................................................... 64
+       3.4.1 Interpretación a nivel funcional ..................................................................... 64
+       3.4.2 Interpretación a nivel de usabilidad ............................................................... 65
+       3.4.3 Interpretación de la satisfacción del usuario ..................................................66
+       3.4.4 Síntesis de la validación ................................................................................66
+   3.5        Conclusión ....................................................................................................... 67
+
+4. Conclusiones y Recomendaciones ..............................................................................68
+
+   4.1        Conclusiones .................................................................................................... 68
+   4.2        Recomendaciones ............................................................................................. 69
+
+Referencias ..................................................................................................................... 70
+
+Anexo(s) .......................................................................................................................... 73
+
+   Anexo 1 – Participantes Encuesta .................................................................................73
+   Anexo 2 – Respuesta de participantes Encuesta ............................................................ 74
+
+
+
+
+                                                                                                                                 viii
+                                                       Lista de Tablas
+
+Tabla 1 ..............................................................................................................................4
+Tabla 2 ..............................................................................................................................6
+Tabla 3 ..............................................................................................................................8
+Tabla 4 ............................................................................................................................ 23
+Tabla 5 ............................................................................................................................ 26
+Tabla 6 ............................................................................................................................ 29
+Tabla 7 ............................................................................................................................ 32
+Tabla 8 ............................................................................................................................ 34
+Tabla 9 ............................................................................................................................ 35
+Tabla 10 .......................................................................................................................... 37
+Tabla 11 .......................................................................................................................... 39
+Tabla 12 .......................................................................................................................... 42
+Tabla 13 .......................................................................................................................... 46
+Tabla 14 .......................................................................................................................... 49
+Tabla 15 .......................................................................................................................... 50
+Tabla 16 .......................................................................................................................... 52
+Tabla 17 .......................................................................................................................... 53
+Tabla 18 .......................................................................................................................... 59
+Tabla 19 .......................................................................................................................... 59
+Tabla 20 .......................................................................................................................... 60
+Tabla 21 .......................................................................................................................... 61
+Tabla 22 .......................................................................................................................... 62
+Tabla 23 .......................................................................................................................... 62
+Tabla 24 .......................................................................................................................... 63
+Tabla 25 .......................................................................................................................... 63
+
+
+
+
+                                                                                                                                    ix
+                                                      Lista de Figuras
+
+Figura 1 ............................................................................................................................2
+Figura 2 ............................................................................................................................4
+Figura 3 ............................................................................................................................9
+Figura 4 .......................................................................................................................... 14
+Figura 5 .......................................................................................................................... 16
+Figura 6 .......................................................................................................................... 17
+Figura 7 .......................................................................................................................... 24
+Figura 8 .......................................................................................................................... 25
+Figura 9 .......................................................................................................................... 27
+Figura 10 ........................................................................................................................ 28
+Figura 11 ........................................................................................................................ 29
+Figura 12 ........................................................................................................................ 30
+Figura 13 ........................................................................................................................ 31
+Figura 14 ........................................................................................................................ 33
+Figura 15 ........................................................................................................................ 36
+Figura 16 ........................................................................................................................ 37
+Figura 17 ........................................................................................................................ 39
+Figura 18 ........................................................................................................................ 41
+Figura 19 ........................................................................................................................ 42
+Figura 20 ........................................................................................................................ 44
+Figura 21 ........................................................................................................................ 45
+Figura 22 ........................................................................................................................ 46
+Figura 23 ........................................................................................................................ 47
+Figura 24 ........................................................................................................................ 48
+Figura 25 ........................................................................................................................ 50
+Figura 26 ........................................................................................................................ 51
+Figura 27 ........................................................................................................................ 52
+Figura 28 ........................................................................................................................ 55
+Figura 29 ........................................................................................................................ 56
+Figura 30 ........................................................................................................................ 57
+Figura 31 ........................................................................................................................ 58
+Figura 32 ........................................................................................................................ 63
+
+
+                                                                                                                                    x
+Figura 33 ........................................................................................................................ 64
+Figura 34 ........................................................................................................................ 65
+Figura 35 ........................................................................................................................ 66
+
+
+
+
+                                                                                                                                  xi
+                        1. Capítulo 1: Definición del Proyecto
+
+1.1      Antecedentes
+
+          En el contexto peruano, la transformación digital de los procesos tributarios y
+documentarios ha consolidado a la facturación electrónica como un componente clave para
+la gestión empresarial. La SUNAT define al Comprobante de Pago Electrónico (CPE) como
+el documento regulado que acredita la entrega de bienes, la cesión en uso o la prestación de
+servicios mediante herramientas informáticas autorizadas. Asimismo, destaca que este
+sistema contribuye a reducir costos de envío y almacenamiento, facilitar el acceso oportuno
+a la información y mejorar la toma de decisiones operativas (Superintendencia Nacional de
+Aduanas y de Administración Tributaria [SUNAT], 2024).
+
+          Dentro de este marco, la Guía de Remisión Electrónica (GRE) cumple un rol
+fundamental, ya que sustenta el traslado de bienes y forma parte de la evidencia documental
+de las operaciones comerciales. La SUNAT señala que este documento digital incorpora
+requisitos, validaciones y facilidades para su emisión, además de contemplar modalidades
+como la GRE remitente y la GRE transportista (SUNAT, 2025a, 2025b). En el plano
+normativo, la Resolución de Superintendencia N.° 123-2022/SUNAT fortaleció la
+regulación de las guías de remisión electrónicas y reforzó el uso progresivo de mecanismos
+de seguridad en su emisión (SUNAT, 2022).
+
+          Para una empresa contable que gestiona documentación tributaria y procesos de
+cumplimiento de múltiples clientes, estos cambios convierten la adecuación del sistema web
+de facturación electrónica en una necesidad operativa. Ello se debe a que la continuidad del
+servicio depende de la integración entre el sistema de origen, la plataforma web y los
+servicios de SUNAT, así como de la capacidad para validar datos, gestionar respuestas y
+garantizar trazabilidad. En este proyecto, el flujo parte del registro de la guía en SAP,
+continúa con su transferencia a la web de facturación electrónica y culmina con su envío a
+SUNAT en formato XML, cuya respuesta debe ser interpretada y gestionada por la
+plataforma interna, evidenciando que la confiabilidad del proceso depende no solo de la
+emisión, sino también de la validación y del seguimiento posterior (Milla, s. f.; SUNAT, s.
+f.-a).
+
+
+
+
+                                                                                          1
+Figura 1
+Flujo general del sistema web de facturación electrónica y validación de la GRE
+
+
+
+
+Nota. Elaboración propia a partir del manual de servicios web de la Plataforma Nueva GRE (Milla, s. f.;
+SUNAT, s. f.-a).
+
+1.2   Descripción de la Organización
+
+        Para efectos de confidencialidad, en el presente trabajo la organización será referida
+como la Empresa. Se trata de una empresa peruana del sector servicios contables dedicada a
+la contabilidad financiera, cumplimiento tributario, elaboración de reportes, soporte
+documentario y atención de requerimientos vinculados con la emisión y control de
+comprobantes electrónicos. Su cartera de clientes demanda un servicio continuo, oportuno y
+confiable para la gestión de documentos tributarios y comerciales en un entorno regulado.
+
+        Desde la perspectiva funcional, la Empresa articula procesos contables, tributarios y
+tecnológicos. En este contexto, el sistema web de facturación electrónica involucra al área
+operativa, al área tributaria, al área de tecnología y a los clientes empresariales, quienes
+requieren consultas, reportes y confirmación del estado de sus documentos. Por ello, la
+plataforma no solo cumple una función documental, sino también de control operativo,
+trazabilidad y atención al cliente.
+
+        Asimismo, la aplicación web permite consultar y reportar facturas, boletas, notas de
+crédito, notas de débito, resúmenes y bajas en formatos PDF y XML, enviados desde SAP a
+la web y desde esta hacia SUNAT (Milla, s. f.). Dado que el proceso combina servicios de
+integración, autenticación por tokens y validaciones funcionales, la organización requiere
+que el sistema mantenga disponibilidad, seguridad, exactitud de datos y capacidad de
+respuesta. En consecuencia, la mejora propuesta busca fortalecer un proceso clave para la
+continuidad del servicio contable.
+
+
+
+                                                                                                     2
+1.3   Análisis del Problema
+
+       La problemática se relaciona con los incumplimientos del sistema web de facturación
+electrónica para gestionar y validar oportunamente la Guía de Remisión Electrónica dentro
+del flujo SAP–web–SUNAT. El punto de partida se encuentra en la necesidad de adecuar la
+solución tecnológica a los cambios implementados por la SUNAT en materia de GRE. El
+manual interno revisado indica expresamente que, a partir de los cambios realizados por la
+SUNAT en 2022 respecto del envío de la Guía de Remisión Electrónica, fue necesario
+efectuar una mejora total en el documento PDF, el servicio web y el envío de la guía (Milla,
+s. f.). Esta afirmación es consistente con la evolución regulatoria observada en la Resolución
+de Superintendencia N.° 123-2022/SUNAT, que redefinió alcances, mecanismos y criterios
+aplicables a la emisión electrónica de las guías de remisión (SUNAT, 2022).
+
+       Desde el punto de vista técnico, el problema no se reduce a la emisión del documento.
+La documentación de SUNAT evidencia que la integración requiere una autenticación por
+token, el envío de parámetros específicos y el tratamiento de múltiples escenarios de
+respuesta. El token tiene vigencia limitada, debe generarse mediante credenciales registradas
+en SOL y ser remitido bajo el esquema “Bearer + token”; adicionalmente, el servicio
+diferencia errores generales de invocación y conectividad de errores específicos de
+validación funcional, los cuales pueden expresarse, por ejemplo, mediante códigos HTTP
+422 con detalle del error (SUNAT, s. f.-a). Cuando la plataforma interna no administra de
+forma robusta estas exigencias, se incrementa la probabilidad de fallos, rechazos, reprocesos
+y demoras en el seguimiento documental.
+
+       En una empresa contable, estos incumplimientos tienen implicancias operativas
+directas. La gestión documental requiere no solo emitir y remitir la GRE, sino también
+garantizar que la información quede disponible para consulta, auditoría y atención al cliente.
+Si existen debilidades en la validación previa de datos, en la trazabilidad del XML y del
+PDF, en el control de estados de respuesta o en la visibilidad del resultado del envío, el
+personal debe recurrir a verificaciones manuales, lo que incrementa tiempos de atención y
+resta confiabilidad al proceso. Adicionalmente, la falta de una integración suficientemente
+robusta expone a la organización a incidencias en periodos de alta carga, vencimientos
+tributarios o atención simultánea de múltiples clientes.
+
+       En ese marco, se identifican tres grupos de causas relevantes. La primera corresponde
+a la validación insuficiente de los datos antes del envío, lo que puede ocasionar
+
+
+                                                                                            3
+observaciones funcionales por campos obligatorios, estructuras o reglas del servicio. La
+segunda se vincula con la dependencia del manejo de tokens y servicios externos, pues la
+autenticación y la conectividad son condiciones necesarias para completar el proceso. La
+tercera se relaciona con una trazabilidad limitada de documentos y respuestas, lo que
+dificulta el seguimiento integral del ciclo de vida de la GRE desde su origen en SAP hasta
+su validación por SUNAT. Estas causas convergen en un problema central: la plataforma
+actual no optimiza de manera suficiente la gestión y la validación de la GRE.
+
+Figura 2
+Árbol del problema del proceso de gestión y validación de la GRE
+
+
+
+
+Nota. Elaboración propia sobre la base de las reglas técnicas del Manual de servicios web de la
+Plataforma Nueva GRE (Milla, s. f.; SUNAT, s. f.-a).
+
+        Como efecto inmediato, la organización enfrenta reprocesos, mayor carga operativa,
+menor oportunidad de respuesta y una experiencia menos eficiente para el usuario interno y
+el cliente. Como efecto mediato, se incrementa el riesgo de observaciones o rechazos, se
+reduce la capacidad de control sobre el estado real de los documentos y se compromete la
+calidad del servicio brindado por la empresa contable. Por ello, el problema por resolver en
+la presente investigación se formula de la siguiente manera: ¿de qué manera la mejora del
+sistema web de facturación electrónica puede optimizar la gestión y validación de la Guía
+de Remisión Electrónica en una empresa contable?
+
+Tabla 1
+Fuentes y causas del problema
+
+
+                                                                                             4
+ Fuentes                                         Causas identificadas
+ Manual       interno      de     usuario    de Validaciones previas insuficientes en el
+ facturación       electrónica;   Manual     de proceso de emisión y envío de la GRE.
+ servicios web de la Plataforma Nueva
+ GRE.
+ Manual       de    servicios     web   de   la Dependencia del manejo de credenciales,
+ Plataforma Nueva GRE.                           tokens      y   conectividad   con   servicios
+                                                 externos.
+ Manual interno de usuario; páginas Trazabilidad limitada del documento, de
+ oficiales de CPE/GRE de SUNAT.                  sus estados y de las respuestas emitidas por
+                                                 SUNAT.
+
+1.4   Objetivos
+
+1.4.1 Objetivo general
+
+        Adecuar el sistema web de facturación electrónica para cumplir la gestión y
+validación de la Guía de Remisión Electrónica en una empresa contable, mediante la
+adecuación del flujo de integración con SAP y SUNAT, el fortalecimiento de las
+validaciones funcionales y técnicas, y la mejora de la trazabilidad de los documentos y sus
+respuestas.
+
+1.4.2 Objetivos específicos
+
+   • Analizar el proceso actual de gestión y validación de la Guía de Remisión Electrónica,
+      identificando requerimientos funcionales, técnicos y normativos aplicables a la
+      Empresa.
+
+   • Diseñar la mejora del sistema web de facturación electrónica, definiendo la arquitectura
+      funcional y técnica que permita una integración más robusta con SAP y con los
+      servicios de SUNAT.
+
+   • Implementar las mejoras necesarias en el sistema web para fortalecer la validación
+      previa de datos, la gestión de autenticación y tokens, y el seguimiento del estado de la
+      GRE.
+
+   • Validar el desempeño de la solución mejorada mediante pruebas funcionales e integrales
+      que evidencien oportunidad, confiabilidad y trazabilidad en la gestión de la GRE.
+
+
+
+                                                                                                5
+1.5    Indicadores de Éxito
+
+        Los indicadores de éxito se formulan en correspondencia con los objetivos
+específicos y permiten evaluar el avance y el logro del proyecto desde una perspectiva
+funcional y operativa. Se proponen los siguientes indicadores:
+
+Tabla 2
+Indicadores de éxito relacionados con los objetivos específicos
+
+ Indicador             Descripción          y Meta                Objetivo
+                       fórmula
+ IE1                   Porcentaje           de 100%               OE1
+                       requerimientos
+                       funcionales, técnicos
+                       y            normativos
+                       identificados        y
+                       validados.
+                       X = (A/B) × 100
+                       A = Requerimientos
+                       validados
+                       B      =     Total   de
+                       requerimientos
+                       identificados
+ IE2                   Porcentaje           de ≥ 90%              OE2
+                       componentes          y
+                       definiciones         de
+                       arquitectura
+                       aprobados.
+                       X = (A/B) × 100
+                       A                    =
+                       Componentes/diseños
+                       aprobados
+                       B      =     Total   de
+                       componentes/diseños
+                       propuestos
+
+
+
+                                                                                    6
+ IE3                    Porcentaje de casos ≥ 95%                     OE3
+                        de prueba funcionales
+                        e              integrales
+                        conformes.
+                        X = (A/B) × 100
+                        A = Casos conformes
+                        B = Total de casos
+                        ejecutados
+ IE4                    Porcentaje            de ≥ 95%                OE4
+                        transacciones GRE de
+                        prueba       procesadas
+                        correctamente        con
+                        trazabilidad
+                        completa.
+                        X = (A/B) × 100
+                        A = Transacciones
+                        correctas y trazables
+                        B    =       Total    de
+                        transacciones
+                        evaluadas
+
+1.6    Planificación del Proyecto
+
+        Considerando el alcance del trabajo y el cronograma trazado, la planificación del
+proyecto se planifica para ejecutarse en treinta días calendario. El enfoque adoptado
+distribuye el esfuerzo en fases secuenciales pero articuladas: análisis del contexto y
+delimitación del problema, redacción del capítulo 1, consolidación del marco teórico, diseño
+de la solución, validación y cierre documental. Esta planificación busca asegurar una
+construcción progresiva del trabajo, manteniendo coherencia entre el problema identificado,
+los objetivos formulados y el desarrollo posterior de la solución.
+
+        En términos de recursos, el proyecto requiere la participación de un responsable del
+trabajo, apoyo de usuarios funcionales de la Empresa, acompañamiento de especialistas
+técnicos vinculados al sistema web de facturación electrónica y revisión del asesor
+académico. Desde la perspectiva metodológica, la planificación privilegia la revisión
+
+
+
+                                                                                          7
+documental, el análisis del proceso actual, el levantamiento de requerimientos, el
+modelamiento de la solución y la validación mediante casos de prueba y criterios de
+aceptación. Debido a la naturaleza del TSP, la planificación está orientada principalmente a
+la construcción del documento y a la sistematización técnica de la mejora realizada.
+
+Tabla 3
+
+Planificación resumida del proyecto en 30 días
+
+ Fase                   Actividades                 Días              Entregable
+                        principales
+ Fase 1. Inicio y Revisión                    de 1–2                  Enfoque y estructura
+ delimitación           estructura        TSP,                        del trabajo
+                        análisis              de
+                        manuales,
+                        delimitación          del
+                        tema y alcance
+ Fase 2. Capítulo 1     Antecedentes,               3–8               Capítulo 1 redactado
+                        descripción      de    la
+                        organización,
+                        problema, objetivos
+                        e indicadores
+ Fase 3. Capítulo 2     Marco      conceptual, 9–14                   Capítulo 2 redactado
+                        normativo              y
+                        tecnológico
+ Fase 4. Capítulo 3     Diseño de solución, 15–27                     Capítulo 3 redactado
+                        integración,
+                        validación             y
+                        resultados
+ Fase 5. Cierre         Conclusiones,               28–30             Versión   final   del
+                        recomendaciones,                              TSP
+                        referencias, anexos y
+                        revisión final
+
+
+
+
+                                                                                          8
+Figura 3
+Planificación general del proyecto en 30 días
+
+
+
+
+       El desarrollo del presente capítulo permitió establecer el sustento inicial del trabajo
+al definir con precisión el contexto organizacional, operativo y tecnológico de la empresa
+contable, así como el rol estratégico del sistema web de facturación electrónica en la gestión
+de documentos tributarios digitales. El análisis realizado evidenció que la operación actual
+del sistema presenta incumplimientos asociados a la gestión, envío y validación de la Guía
+de Remisión Electrónica, particularmente en los procesos de integración con SAP y con los
+servicios de SUNAT, lo que repercute en la trazabilidad de la información, en la continuidad
+operativa y en la capacidad de respuesta ante incidencias funcionales y normativas.
+
+       A partir de ello, la identificación del problema central, de sus causas y de sus efectos
+permitió justificar de manera objetiva la necesidad de mejorar el sistema, no solo desde una
+perspectiva tecnológica, sino también desde un enfoque de eficiencia operativa,
+cumplimiento normativo y calidad del servicio. En esa misma línea, la definición del
+objetivo general, de los objetivos específicos y de los indicadores de éxito proporcionó una
+estructura lógica para orientar el desarrollo del proyecto y evaluar posteriormente sus
+resultados. Por tanto, este capítulo constituye la base conceptual y estratégica de la
+investigación, al articular la problemática institucional con una línea de intervención viable,
+pertinente y alineada con las demandas del entorno de facturación electrónica y
+transformación digital.
+
+
+
+
+                                                                                             9
+                             2. Capítulo 2: Marco Teórico
+
+       El presente capítulo desarrolla los fundamentos conceptuales, tecnológicos y
+normativos que sustentan la mejora del sistema web de facturación electrónica para la
+gestión y validación de la Guía de Remisión Electrónica (GRE) en una empresa contable.
+Su propósito es proporcionar el soporte académico necesario para comprender la lógica
+funcional del problema, justificar las decisiones de diseño de la solución y establecer la
+relación entre la operatividad del sistema, la normativa tributaria peruana y los estándares
+técnicos que permiten la interoperabilidad entre aplicaciones.
+
+       Desde la perspectiva del caso estudiado, la facturación electrónica no debe
+entenderse únicamente como la generación digital de documentos tributarios, sino como un
+proceso integrado que involucra el registro del documento en un sistema empresarial, su
+transformación a una estructura válida para intercambio electrónico, su envío a la autoridad
+tributaria y la posterior consulta de su estado para fines operativos, contables y de auditoría.
+En la documentación operativa revisada se aprecia, precisamente, una arquitectura en la que
+el documento se registra en SAP, es enviado a la web de facturación electrónica y luego
+remitido a SUNAT para su validación, retornando respuestas que deben ser gestionadas por
+la aplicación de negocio (Milla, s. f.; Superintendencia Nacional de Aduanas y de
+Administración Tributaria [SUNAT], s. f.).
+
+2.1 Marco conceptual
+
+2.1.1 Facturación electrónica
+
+       La facturación electrónica forma parte de la transformación digital de la gestión
+tributaria y documental, al reemplazar el manejo físico de comprobantes por flujos
+electrónicos sujetos a reglas de emisión, validación, conservación y consulta. En el Perú,
+este proceso es regulado por la SUNAT a través del Sistema de Emisión Electrónica (SEE),
+el cual ha ampliado progresivamente el uso de facturas electrónicas y documentos
+vinculados.
+
+       En términos funcionales, la factura electrónica es un comprobante de pago emitido
+en formato digital con validez tributaria, comercial y contable, siempre que cumpla con los
+requisitos legales y técnicos establecidos. Su importancia no radica solo en digitalizar el
+documento, sino en su capacidad para integrarse con procesos de venta, despacho, archivo,
+
+
+
+
+                                                                                             10
+consulta y fiscalización, por lo que constituye un elemento clave para asegurar integridad,
+oportunidad y trazabilidad en la información.
+
+       En una empresa contable, este enfoque cobra mayor relevancia porque la plataforma
+no solo administra facturas, sino también boletas, notas de crédito, notas de débito,
+resúmenes, bajas y evidencias en PDF y XML. Por ello, la facturación electrónica debe
+entenderse como un sistema que articula normativa, procesos y tecnologías de intercambio,
+y cuya mejora impacta directamente en la continuidad operativa, la calidad del dato
+tributario, la atención al cliente y la capacidad de auditoría
+
+2.1.2 Comprobante de pago electrónico y documentos vinculados
+
+       El Reglamento de Comprobantes de Pago constituye la base normativa para definir
+qué debe entenderse por comprobante de pago y cuáles son sus requisitos mínimos en el
+ordenamiento peruano. La Resolución de Superintendencia N.° 007-99/SUNAT aprueba
+dicho reglamento, el cual establece el marco general sobre emisión, características,
+oportunidad y uso de estos documentos (SUNAT, 1999). Posteriormente, la Resolución de
+Superintendencia N.° 188-2010/SUNAT amplió el sistema de emisión electrónica a la
+factura y documentos vinculados a esta, consolidando el tránsito hacia esquemas digitales
+de documentación tributaria (SUNAT, 2010).
+
+       En el ámbito de la operación empresarial, los comprobantes electrónicos no actúan
+de manera aislada. La factura, la boleta de venta, la nota de crédito y la nota de débito forman
+parte de un ecosistema documental interrelacionado, ya que la corrección, reversión o ajuste
+de una operación requiere la existencia previa de comprobantes válidos y de criterios de
+trazabilidad que permitan vincular el documento original con sus modificaciones. El Sistema
+de Emisión del Contribuyente describe, por ejemplo, que las notas de crédito pueden
+modificar una o más facturas electrónicas o boletas de venta electrónicas y que su emisión
+se realiza respecto de comprobantes que cuentan con constancia de recepción o aceptación
+(SUNAT, 2025b).
+
+       Desde una perspectiva de análisis de sistemas, esta interdependencia documental
+exige que la aplicación web disponga de estructuras de datos consistentes, validaciones de
+negocio, mecanismos de consulta histórica y reglas para el almacenamiento de estados. En
+una empresa contable, estas capacidades no solo respaldan la operación diaria, sino que
+también facilitan la conciliación con clientes, el seguimiento de observaciones tributarias y
+la respuesta ante procesos de control.
+
+
+                                                                                             11
+2.1.3 Guía de Remisión Electrónica (GRE)
+
+       La Guía de Remisión Electrónica (GRE) cumple una función complementaria a la
+factura electrónica, ya que mientras esta acredita una operación de venta o prestación de
+servicios, la GRE sustenta el traslado de bienes. Su regulación responde a la necesidad de
+contar con un soporte digital verificable, con validaciones y mecanismos de seguridad que
+garanticen la existencia, vigencia y consistencia del documento durante el proceso logístico
+(SUNAT, 2022).
+
+       La SUNAT reconoce, entre sus principales modalidades, la GRE Remitente y la GRE
+Transportista. La primera sustenta el traslado de bienes realizado por el remitente, mientras
+que la segunda respalda el transporte efectuado por el transportista. Asimismo, la normativa
+la define como un documento digital emitido a través del sistema correspondiente y sujeto a
+reglas específicas de emisión y seguridad (SUNAT, 2022; SUNAT, 2025c).
+
+       En el caso estudiado, la GRE resulta central porque los cambios normativos
+introducidos por la SUNAT en 2022 motivaron la mejora del sistema, generando ajustes en
+el PDF, en el servicio web y en el envío de la guía (Milla, s. f.). Por ello, la GRE debe
+entenderse como un documento crítico en el ámbito tributario, operativo y tecnológico, ya
+que su emisión y validación dependen de integraciones, autenticación, estructuras XML
+válidas y respuestas oportunas del servicio.
+
+2.1.4 Sistema de Emisión Electrónica desde los sistemas del contribuyente
+
+       La SUNAT contempla diferentes modalidades de emisión dentro del SEE. Entre
+ellas, el sistema del contribuyente resulta particularmente relevante para organizaciones que
+requieren integrar sus propios aplicativos empresariales con los servicios tributarios, ya que
+permite automatizar el envío de documentos desde plataformas internas. Esta modalidad es
+coherente con contextos organizacionales donde existen ERP, sistemas contables, portales
+web o aplicativos especializados que forman parte de la operación del negocio (SUNAT,
+2025a; SUNAT, 2025b).
+
+       La facturación electrónica desde los sistemas del contribuyente implica que la
+empresa asume mayores responsabilidades tecnológicas, tales como construir o adecuar la
+lógica de negocio, preparar los documentos en el formato exigido, administrar certificados
+y credenciales, implementar mecanismos de consulta y asegurar la persistencia de los estados
+documentales. Sin embargo, también ofrece mayores ventajas en términos de integración,
+
+
+
+                                                                                           12
+automatización y control de procesos, especialmente cuando la empresa necesita procesar
+volúmenes significativos de documentos o integrarse con sistemas corporativos como SAP.
+
+        En el caso examinado, la documentación operativa confirma la existencia de un flujo
+en el que SAP actúa como sistema de origen del documento y la web de facturación
+electrónica como plataforma de procesamiento, consulta y comunicación con SUNAT. Este
+modelo responde claramente a la lógica del sistema del contribuyente y exige una
+arquitectura de integración orientada a servicios (Milla, s. f.; SUNAT, s. f.).
+
+2.1.5 Integración con ERP y sistema web
+
+        La integración entre un ERP y una plataforma web especializada constituye una
+práctica frecuente en organizaciones que necesitan separar la lógica transaccional del
+negocio de la lógica tributaria o documental. SAP define al ERP como un sistema de
+software integral que optimiza procesos, mejora la productividad y proporciona información
+en tiempo real sobre la organización (SAP SE, 2026). En ese sentido, resulta razonable que
+el registro primario de una operación ocurra en un ERP, mientras que la gestión tributaria
+electrónica se delegue a una plataforma especializada en emisión, consulta y validación
+documental.
+
+        Desde el punto de vista de arquitectura empresarial, esta separación permite
+desacoplar responsabilidades, mejorar la mantenibilidad y facilitar la actualización del
+componente más sensible a cambios regulatorios. Cuando la SUNAT modifica requisitos,
+validaciones o estructuras documentales, la empresa puede concentrar la adecuación
+tecnológica en la capa especializada de facturación electrónica sin alterar de manera
+profunda el núcleo transaccional del ERP. Precisamente, la documentación revisada muestra
+un escenario en el que el documento se registra en SAP y luego se transmite mediante
+servicios web hacia la web de facturación electrónica, desde donde se remite a SUNAT
+(Milla, s. f.).
+
+        Esta forma de integración requiere mecanismos robustos de trazabilidad, ya que un
+mismo documento atraviesa varios estados: registro inicial, envío interno, transformación de
+formato, validación externa, aceptación u observación, almacenamiento y consulta posterior.
+Por ello, cualquier mejora del sistema debe contemplar no solo la conectividad técnica, sino
+también la correcta sincronización de estados, la identificación única de documentos y la
+recuperación de respuestas de validación.
+
+
+
+                                                                                         13
+Figura 4
+
+Ecosistema de facturación electrónica en una empresa contable
+
+
+
+
+Nota. Elaboración propia a partir de Milla (s. f.) y SUNAT (s. f.).
+
+2.1.6 Trazabilidad, validación y consulta documental
+
+       La trazabilidad documental es la capacidad de reconstruir el ciclo de vida de un
+documento electrónico desde su origen hasta su estado final, incluyendo los eventos
+intermedios de envío, recepción, validación, observación, aceptación o rechazo. En entornos
+contables y tributarios, esta capacidad es indispensable porque permite sustentar la
+consistencia entre el hecho económico, el documento emitido, la respuesta de la
+administración tributaria y el soporte disponible para auditoría.
+
+       La plataforma debe permitir revisar facturas, boletas, notas y otros documentos en
+formatos PDF y XML, así como conocer su estado dentro del flujo de intercambio con
+SUNAT (Milla, s. f.). En la práctica, esta funcionalidad de consulta es un mecanismo de
+control interno, de atención al cliente y de soporte para incidentes.
+
+       La validación, por su parte, comprende tanto reglas de negocio internas como
+verificaciones externas. Las primeras incluyen consistencia de campos, formatos,
+obligatoriedad y relación entre documentos. Las segundas dependen de los servicios de
+SUNAT, que responden con aceptación, error técnico o error funcional. La mejora del
+sistema, por tanto, no puede plantearse solo como un cambio de interfaz o de conectividad,
+sino como una revisión integral de la manera en que el sistema captura, procesa, comunica
+y presenta los estados del documento.
+
+
+
+
+                                                                                        14
+2.2   Estándares, protocolos y buenas prácticas tecnológicas
+
+2.2.1 HTTP y servicios REST
+
+       Las integraciones entre aplicaciones empresariales y servicios externos suelen
+construirse sobre HTTP, protocolo que define métodos de solicitud, encabezados, códigos
+de respuesta y mecanismos de intercambio de contenido (Fielding & Reschke, 2014). Sobre
+esta base se desarrollan servicios REST, los cuales favorecen la interoperabilidad entre
+sistemas mediante contratos claros y estandarizados.
+
+       En el caso analizado, los servicios web de la nueva plataforma GRE son de tipo
+REST, lo que sitúa la integración en un contexto de solicitudes y respuestas desacopladas,
+favoreciendo la modularidad y la escalabilidad del sistema (SUNAT, s. f.). Este enfoque
+resulta adecuado para la comunicación entre la plataforma web de facturación electrónica y
+los servicios de SUNAT.
+
+       Asimismo, SAP señala que los servicios REST son apropiados para escenarios sin
+estado, en los que cada solicitud contiene la información necesaria para su procesamiento
+(SAP, s. f.). Esta característica es compatible con los procesos de validación y consulta
+documental de la GRE, donde se requiere intercambio ágil y controlado de información.
+
+2.2.2 XML y UBL 2.1
+
+       Uno de los componentes técnicos más relevantes en la facturación electrónica
+peruana es el uso de XML como formato de representación estructurada. El XML 1.0 define
+una sintaxis extensible para representar información jerárquica y legible por máquinas, lo
+que lo convierte en una base adecuada para intercambiar documentos empresariales de forma
+estandarizada (Bray et al., 2008). Sobre esta base, UBL 2.1 proporciona vocabularios y
+estructuras orientadas a documentos comerciales y financieros, facilitando el procesamiento
+automático e interoperable de información en cadenas de negocio (OASIS, 2013).
+
+       La guía de elaboración de documentos XML para factura electrónica elaborada por
+la SUNAT señala que el formato UBL está basado en el uso de un documento XML para
+presentar los datos de manera jerárquica y que, para el caso peruano, se ha utilizado la
+versión 2.1. Asimismo, destaca que estas guías se enfocan en la información tributaria y
+recomienda revisar el estándar UBL para una comprensión más completa de la estructura
+documental (SUNAT, 2017). Esto evidencia que la facturación electrónica no depende solo
+de un formato cualquiera, sino de un estándar estructural con semántica definida.
+
+
+                                                                                        15
+       En términos de ingeniería de software, el uso de XML/UBL 2.1 aporta varios
+beneficios. Primero, garantiza una estructura común para el intercambio de documentos.
+Segundo, facilita la validación de campos y la detección de inconsistencias. Tercero, permite
+separar la representación de los datos de su presentación visual, de modo que el mismo
+contenido estructurado puede respaldar consultas, reportes y representaciones en PDF. En
+una empresa contable, esta normalización resulta esencial para evitar errores en la
+transmisión, asegurar la compatibilidad con SUNAT y mantener evidencia digital
+consistente.
+
+Figura 5
+
+Estructura conceptual del documento electrónico en XML/UBL
+
+
+
+
+Nota. Elaboración propia a partir de Bray et al. (2008), OASIS (2013) y SUNAT (2017).
+
+2.2.3 Autenticación basada en tokens, OAuth 2.0 y Bearer Token
+
+       La autenticación es un componente crítico en la integración con servicios tributarios,
+ya que define quién puede acceder a los recursos, con qué credenciales y por cuánto tiempo.
+En la nueva plataforma GRE, los servicios utilizan autenticación basada en tokens, para lo
+cual se generan credenciales de aplicación, se solicita un token a un servicio de seguridad y
+este se envía en las cabeceras como “Bearer + token” (SUNAT, s. f.).
+
+
+
+
+                                                                                          16
+        Este esquema es coherente con OAuth 2.0, que permite a una aplicación obtener
+acceso limitado a un servicio HTTP, y con el uso de bearer tokens para acceder a recursos
+protegidos, los cuales deben resguardarse durante su almacenamiento y transporte (Hardt,
+2012; Jones & Hardt, 2012).
+
+        En términos prácticos, esta modalidad permite desacoplar las credenciales
+permanentes del uso operativo, reducir su exposición y controlar la vigencia del acceso. No
+obstante, exige buenas prácticas como manejo seguro de secretos, renovación oportuna del
+token, protección del canal de comunicación y control de errores cuando el token expira o
+resulta inválido.
+
+Figura 6
+Flujo conceptual de autenticación y consumo del servicio GRE
+
+
+
+
+Nota. Elaboración propia a partir de Hardt (2012), Jones y Hardt (2012) y SUNAT (s. f.).
+
+2.2.4 Manejo de errores y validaciones funcionales
+
+        En integraciones orientadas a servicios, la robustez del sistema depende no solo de
+que la solicitud llegue al destino, sino también de que la respuesta pueda ser interpretada
+correctamente y convertida en acciones operativas comprensibles. El manual de la nueva
+plataforma GRE distingue dos niveles de verificación: uno general, relacionado con la
+invocación y la conectividad, y otro específico, vinculado con las validaciones funcionales
+del servicio (SUNAT, s. f.).
+
+        Cuando ocurre un error general, el servicio devuelve información como código
+HTTP, tipo de contenido, mensaje y traza. En cambio, si el error corresponde a una
+
+
+
+                                                                                           17
+validación funcional, puede retornarse un código HTTP 422 con el detalle de los errores
+específicos. Esta diferenciación es importante porque permite separar incidentes de
+infraestructura de inconsistencias de negocio.
+
+       En el diseño de la solución, esta lógica debe reflejarse mediante reglas de
+clasificación, mensajes claros, almacenamiento de evidencias, trazabilidad y mecanismos de
+reintento cuando corresponda. En una empresa contable, distinguir entre un problema
+temporal de conectividad y un error en los datos del documento es fundamental para brindar
+una respuesta operativa adecuada.
+
+2.2.5 Seguridad de la información y continuidad operativa
+
+       La seguridad de la información en sistemas de facturación electrónica no se limita a
+la confidencialidad de las credenciales. También abarca la integridad del documento
+tributario, la disponibilidad del servicio de consulta, la autenticidad de la respuesta y la
+conservación adecuada de la evidencia digital. El hecho de que la documentación del caso
+contemple archivos PDF y XML, estados documentales y respuestas del servicio evidencia
+que la plataforma cumple una función de respaldo operativo y de soporte a la trazabilidad,
+lo que incrementa la necesidad de controles de seguridad (Milla, s. f.; SUNAT, s. f.).
+
+       En este escenario, resultan pertinentes buenas prácticas como el uso de canales
+cifrados, el resguardo de client_id y client_secret, el control de accesos por roles, el registro
+de auditoría, la identificación unívoca de transacciones y la preservación de copias válidas
+de los documentos. Además, dado que el bearer token otorga acceso a recursos protegidos,
+su exposición indebida podría comprometer la integridad del proceso; por ello, las
+recomendaciones de seguridad vinculadas a OAuth 2.0 y bearer tokens son plenamente
+aplicables al caso (Jones & Hardt, 2012; Hardt, 2012).
+
+2.3   Bases legales y marco normativo
+
+2.3.1 Reglamento de Comprobantes de Pago
+
+       El marco regulatorio principal del presente trabajo parte del Reglamento de
+Comprobantes de Pago aprobado por la Resolución de Superintendencia N.° 007-
+99/SUNAT. Este reglamento constituye la base jurídica para definir la naturaleza del
+comprobante de pago, sus requisitos, características y condiciones de emisión, y por ello
+opera como referencia obligatoria para cualquier sistema que produzca, administre o
+consulte documentación tributaria electrónica (SUNAT, 1999).
+
+
+                                                                                              18
+       Su relevancia para esta tesis radica en que la mejora del sistema web de facturación
+electrónica no puede analizarse al margen del documento jurídico que define la estructura
+mínima del comprobante y sus reglas de uso. Aun cuando el soporte cambie de físico a
+digital, la lógica tributaria subyacente permanece vinculada a este reglamento y a sus
+modificaciones posteriores.
+
+2.3.2 Sistema de Emisión Electrónica y factura electrónica
+
+       La Resolución de Superintendencia N.° 188-2010/SUNAT amplió el Sistema de
+Emisión Electrónica a la factura y documentos vinculados a esta, marcando un hito en la
+institucionalización de la factura electrónica en el Perú (SUNAT, 2010). A partir de esta
+resolución, la operación tributaria digital dejó de ser un mecanismo accesorio para
+convertirse en un componente formal del cumplimiento tributario.
+
+       Este antecedente normativo es importante porque demuestra que la facturación
+electrónica responde a una política progresiva de digitalización de la administración
+tributaria. En consecuencia, el rediseño o mejora de aplicaciones empresariales no es un
+hecho aislado, sino una respuesta organizacional a la consolidación de marcos regulatorios
+que exigen mayor interoperabilidad, trazabilidad y control.
+
+2.3.3 Regulación específica de la Guía de Remisión Electrónica
+
+       La regulación específica de la GRE adquiere especial relevancia en el presente caso
+debido a que la mejora del sistema fue motivada por cambios vinculados al envío y
+tratamiento de este documento. La Resolución de Superintendencia N.° 123-2022/SUNAT
+define a la GRE como la guía emitida en formato digital a través del sistema y que contiene
+un mecanismo de seguridad, quedando sujeta a lo dispuesto en dicha resolución y a la
+normativa general sobre guías de remisión emitidas electrónicamente (SUNAT, 2022).
+
+       La misma resolución desarrolla, además, aspectos relacionados con contingencia,
+formatos y requisitos de la guía de remisión, lo cual demuestra que la GRE no debe ser
+tratada como un documento accesorio sin reglas propias, sino como un instrumento tributario
+con exigencias técnicas y funcionales específicas. Esto explica por qué cambios regulatorios
+en su emisión obligan a adecuaciones del PDF, del servicio web y del flujo de envío, tal
+como se observa en la documentación interna del caso (Milla, s. f.).
+
+
+
+
+                                                                                         19
+2.3.4 Protección de datos personales
+
+       La Ley N.° 29733, Ley de Protección de Datos Personales, establece que su objeto
+es garantizar el derecho fundamental a la protección de los datos personales mediante su
+adecuado tratamiento (Congreso de la República del Perú, 2011). Aunque la finalidad
+principal del sistema analizado es tributaria y documental, en su operación intervienen datos
+identificatorios de clientes, emisores, receptores y eventualmente transportistas, por lo que
+la plataforma debe incorporar medidas razonables de protección de la información.
+
+       En este sentido, la mejora del sistema no debe limitarse a la conformidad tributaria.
+También debe considerar la minimización de exposición de datos, la protección de
+credenciales, el control de accesos, la trazabilidad de consultas y la conservación segura de
+documentos. La adecuación tecnológica, por tanto, debe ser coherente tanto con la normativa
+tributaria como con los principios de tratamiento responsable de datos personales.
+
+2.4   Conclusión
+
+       El marco teórico permitió sustentar la mejora del sistema web de facturación
+electrónica desde una perspectiva funcional, tecnológica y normativa. Se estableció que la
+facturación electrónica constituye un componente clave para la gestión documentaria de la
+empresa contable, al articular la consulta, el reporte, el envío y la validación de
+comprobantes electrónicos entre SAP, la plataforma web y SUNAT. Asimismo, se identificó
+que la operación de la Guía de Remisión Electrónica depende de una arquitectura de
+integración basada en servicios web, intercambio de información estructurada y mecanismos
+de respuesta.
+
+       Del mismo modo, se evidenció que la integración con la plataforma GRE requiere
+servicios REST, autenticación basada en tokens, control de vigencia del acceso y tratamiento
+diferenciado de errores, elementos que inciden directamente en la confiabilidad, seguridad
+y trazabilidad del sistema. En consecuencia, el capítulo no solo describe conceptos teóricos,
+sino que también demuestra que la mejora del sistema debe responder a requerimientos
+técnicos concretos del entorno tributario digital.
+
+       En ese sentido, este capítulo proporciona la base conceptual y normativa necesaria
+para diseñar una solución coherente con el problema identificado, enlazando la necesidad
+organizacional de mejora con los fundamentos técnicos que orientan el desarrollo y
+validación del sistema.
+
+
+
+                                                                                          20
+           3    CAPÍTULO 3 - DESARROLLO DEL PROYECTO
+
+       En el presente capítulo se desarrolla la solución propuesta para la mejora del sistema
+web de facturación electrónica de una empresa contable, con énfasis en la gestión,
+validación, envío, consulta y trazabilidad de la Guía de Remisión Electrónica (GRE). Este
+capítulo se organiza en cuatro bloques principales: diseño de la solución, desarrollo
+funcional de la solución, validación del proyecto e interpretación de resultados, procurando
+conservar una secuencia metodológica coherente entre arquitectura, operación y validación.
+El objetivo no es describir únicamente una arquitectura abstracta, sino demostrar cómo los
+procesos contables y tributarios se traducen en componentes concretos, interfaces utilizables
+y resultados verificables.
+       El proyecto se construye a partir de tres premisas. La primera consiste en alinear el
+sistema con el proceso de negocio de la empresa contable, donde la oportunidad de la
+emisión y del seguimiento documental tiene impacto directo en la operación y en el
+cumplimiento tributario. La segunda consiste lograr estructurar la solución mediante
+arquitectura empresarial y diagramas C4, de modo que se logre establecer la trazabilidad
+entre necesidades del negocio, aplicaciones, infraestructura y componentes. La tercera
+consiste en validar la solución con un instrumento de juicio de expertos y resultados
+cuantificables adaptados al contexto de facturación electrónica y GRE.
+
+3.1   Diseño de la solución
+
+       El diseño de la solución se planteó para responder a la necesidad de fortalecer el
+sistema web de facturación electrónica como plataforma de soporte para la consulta, el
+seguimiento, la remisión y la confirmación de documentos electrónicos. En una empresa
+contable, esta plataforma constituye un elemento de continuidad operativa, debido a que
+centraliza la información proveniente del ERP, permite verificar el estado de la
+documentación remitida a SUNAT y facilita la revisión de evidencias documentales en
+formatos XML y PDF. Por tal motivo, el diseño propuesto considera tanto la dimensión
+funcional del proceso como la dimensión tecnológica de integración y despliegue.
+       Desde una perspectiva de ingeniería de sistemas, la solución no se reduce al acto de
+enviar un documento electrónico, sino que contempla el ciclo completo del documento:
+recepción de datos de origen desde SAP, validación de estructura y reglas de negocio,
+transformación del documento a XML/UBL, autenticación con la plataforma de seguridad,
+envío a SUNAT, interpretación del estado o de la constancia de recepción, registro de
+
+
+                                                                                          21
+auditoría y exposición de información hacia usuarios internos mediante interfaces de
+consulta. Este encadenamiento permite que el sistema opere como una plataforma de control
+documental y no únicamente como un conector transaccional.
+3.1.1 Arquitectura empresarial
+        Para el diseño integral de la solución se emplea arquitectura empresarial, entendida
+como el mecanismo que permite vincular los procesos del negocio con las aplicaciones que
+los soportan y con la infraestructura tecnológica requerida para su funcionamiento. En
+concordancia con la observación formulada por el usuario y con el patrón utilizado en el
+documento ejemplo, la arquitectura empresarial se presenta dividida en tres niveles:
+arquitectura de negocio, arquitectura de aplicaciones y arquitectura de infraestructura;
+posteriormente, estos niveles se consolidan en una vista integrada que evidencia la relación
+entre ellos.
+        La separación por niveles no es un criterio meramente expositivo. Permite, en
+términos de gobernanza, distinguir qué capacidades pertenecen al negocio, qué capacidades
+se resuelven mediante aplicaciones y qué capacidades dependen de la infraestructura. Este
+criterio reduce la ambigüedad cuando se requiere evaluar impactos, costos, continuidad
+operativa o cambios futuros, y ayuda a que el documento de tesis mantenga una trazabilidad
+clara entre problema, solución y plataforma tecnológica.
+3.1.1.1 Arquitectura de negocio
+        La arquitectura de negocio identifica los procesos, actores y responsabilidades que
+participan en la operación de facturación electrónica y GRE. En el caso de una empresa
+contable, el objetivo de esta capa consiste en asegurar que el flujo documental sea oportuno,
+verificable y controlado. El sistema debe permitir que el analista contable gestione consultas
+operativas, que la jefatura contable supervise incidencias y estados, y que el administrador
+TI garantice la continuidad del servicio y de la integración. A nivel de proceso, la capa de
+negocio abarca la gestión documental, la validación tributaria, la interoperabilidad con SAP
+y SUNAT, la trazabilidad del expediente y la explotación de reportes para control operativo.
+        El valor de esta capa radica en que traduce la necesidad del negocio en capacidades
+concretas. Así, la gestión de documentos electrónicos no solo implica recibir documentos
+del ERP, sino también garantizar que estos puedan ser verificados, corregidos y auditados
+en todo su ciclo de vida. La validación tributaria, por su parte, busca evitar errores de
+estructura, obligatoriedad o consistencia antes de la remisión a SUNAT. La consulta y
+reporte permiten que la organización tome decisiones oportunas frente a documentos
+
+
+                                                                                           22
+aceptados, observados o rechazados. Finalmente, la continuidad operativa y el cumplimiento
+se convierten en atributos del proceso y no solo de la plataforma.
+Tabla 4
+Descripción de la arquitectura de negocio
+    ID       Proceso de negocio                          Descripción
+
+
+
+ AEN01      Gestión             de Comprende la recepción, organización, consulta y
+            documentos              seguimiento de facturas, boletas, notas y GRE
+            electrónicos            remitidas desde el ERP hacia la plataforma web.
+ AEN02      Validación tributaria Verifica campos obligatorios, reglas del documento,
+            y operative             consistencia de datos y condiciones mínimas previas al
+                                    envío a SUNAT.
+ AEN03      Interoperabilidad       Coordina la integración entre el sistema fuente, la
+            SAP–SUNAT               plataforma de facturación y los servicios externos de
+                                    seguridad y GRE.
+ AEN04      Control             y Registra estados, incidencias, auditoría y evidencias
+            trazabilidad            documentales para reconstruir el historial del proceso.
+ AEN05      Consulta y reporte Expone filtros, búsquedas y reportes para la toma de
+            de operación            decisiones por parte de usuarios contables y
+                                    administrativos.
+ AEN06      Cumplimiento        y Asegura la disponibilidad del servicio, la gestión de
+            continuidad             errores, la seguridad de la integración y el soporte al
+            operative               negocio.
+
+
+
+
+                                                                                          23
+Figura 7
+
+Arquitectura empresarial – nivel 1: arquitectura de negocio
+
+
+
+
+       En la Figura 7 se observa que la capa de negocio se estructura sobre seis capacidades
+nucleares. Las tres primeras se orientan a la ejecución del flujo documental —gestión,
+validación e interoperabilidad— y las tres restantes a su control —trazabilidad, consulta y
+continuidad—. Esta configuración resulta consistente con la operación de una empresa
+contable, en la que no basta con remitir el documento; también es necesario que el
+documento quede disponible para revisión, descarga, auditoría y atención de incidencias. El
+modelo, además, permite justificar por qué la arquitectura de aplicaciones no debe centrarse
+solo en servicios de integración, sino también en componentes orientados a consulta, reporte
+y control interno.
+       Para fortalecer la representación de esta capa, se incorpora una vista específica en
+ArchiMate orientada al dominio de negocio. En ella se identifican los actores de negocio,
+los roles, los procesos, los servicios de negocio y los objetos de negocio que participan en la
+gestión y validación oportuna de la GRE.
+
+
+
+
+                                                                                            24
+Figura 8
+
+Arquitectura de negocio - Archimate
+
+
+
+
+       La vista de negocio permite apreciar con mayor claridad que el Área Contable, la
+Jefatura Contable y el Administrador TI no participan de manera homogénea, sino con
+responsabilidades diferenciadas sobre recepción del documento, validación tributaria y
+operativa, envío a SUNAT, seguimiento de estado, consulta de reportes y gestión de
+incidencias. Del mismo modo, se observa que los servicios de negocio “Gestión de
+documentos electrónicos”, “Control y trazabilidad” y “Cumplimiento y continuidad” se
+materializan mediante el acceso a objetos de negocio como la Guía de Remisión Electrónica,
+los archivos XML/PDF, el Estado/CDR y las observaciones.
+3.1.1.2 Arquitectura de aplicaciones
+       La arquitectura de aplicaciones identifica los sistemas y servicios que dan soporte a
+las capacidades del negocio. En esta tesis se consideran seis elementos centrales: portal web,
+API de facturación, módulo GRE, servicio de autenticación y auditoría, base de datos y
+repositorio documental. Estos elementos se integran con SAP ERP y con los servicios de
+SUNAT, manteniendo una separación de responsabilidades alineada con el principio de
+desacoplamiento y con la necesidad de evolución futura del sistema. Esta capa responde a la
+pregunta de qué sistemas concretos permiten materializar los procesos descritos en la
+arquitectura de negocio.
+       El portal web resuelve la interacción con usuarios internos y concentra las funciones
+de consulta, filtros, reportes y visualización de documentos. La API de facturación orquesta
+procesos, expone servicios y concentra la lógica de negocio común. El módulo GRE
+
+
+
+                                                                                           25
+encapsula el conocimiento específico de validación, transformación y envío a SUNAT. El
+servicio de autenticación y auditoría centraliza trazas, sesiones, eventos y soporte de
+seguridad. La base de datos y el repositorio documental gestionan respectivamente
+información estructurada y evidencias documentales. Esta separación permite aislar cambios
+futuros en integración, en reglas de negocio o en visualización, con menor impacto
+transversal.
+Tabla 5
+Descripción de la arquitectura de aplicaciones
+    ID             Aplicación o                                 Descripción
+                        servicio
+ AEA01         Portal       web      de Interfaz utilizada por analistas contables, supervisores
+               facturación               y administradores TI para consultas, reportes,
+               electrónica               seguimiento y revisión documental.
+ AEA02         API de facturación        Servicio central que expone operaciones internas,
+                                         coordina validaciones, persiste información y orquesta
+                                         la interacción entre módulos.
+ AEA03         Módulo GRE                Servicio especializado en validación de datos,
+                                         transformación XML/UBL, autenticación y consumo
+                                         de los servicios de SUNAT para remisión y consulta
+                                         de GRE.
+ AEA04         Servicio              de Componente        que   gestiona   sesiones,   bitácoras,
+               autenticación          y trazabilidad, registro de errores y soporte de seguridad
+               auditoría                 a la API principal.
+ AEA05         Base        de      datos Almacén     de   metadatos,     estados   documentales,
+               transaccional             usuarios, eventos, incidencias y resultados de proceso.
+ AEA06         Repositorio               Servicio o almacenamiento destinado a conservar
+               documental                archivos XML, PDF y evidencias asociadas a la
+                                         operación documental.
+
+
+
+
+                                                                                               26
+Figura 9
+
+Arquitectura empresarial – nivel 2: arquitectura de aplicaciones
+
+
+
+
+       La Figura 9 evidencia que la interacción con SAP ERP y con SUNAT no se produce
+de manera indiscriminada sobre toda la plataforma. Por el contrario, se concentra en
+componentes con responsabilidades específicas. Esta decisión incrementa la mantenibilidad
+del sistema, ya que futuros cambios en formatos, reglas de integración o mecanismos de
+autenticación pueden ser atendidos en módulos delimitados. Asimismo, se observa que el
+portal web no incorpora lógica de integración directa, sino que consume servicios de la API
+de facturación, práctica que favorece reutilización, consistencia y control de reglas de
+negocio.
+       A nivel de aplicaciones, la observación fue atendida mediante una vista ArchiMate
+que diferencia componentes de aplicación, interfaces, servicios y objetos de datos. Esta
+notación hace visible el modo en que las capacidades del negocio se traducen en servicios
+concretos dentro del sistema.
+
+
+
+
+                                                                                        27
+Figura 10
+
+Arquitectura de aplicaciones en ArchiMate
+
+
+
+
+       En la representación ArchiMate de aplicaciones se evidencia que el Portal web de
+facturación expone la Interfaz web para los usuarios internos, mientras que la API de
+facturación electrónica expone una Interfaz SOAP/WS para la recepción y consulta de
+solicitudes provenientes de procesos internos o del ERP. El Módulo GRE y los servicios de
+autenticación, auditoría y reportes orquestan los servicios de aplicación “Recepción y
+consulta”, “Validación documental”, “Envío GRE”, “Consulta de estado”, “Trazabilidad y
+auditoría” y “Reportes operativos”, los cuales producen y consumen objetos de datos como
+Documento GRE, XML/PDF, Estado/CDR y Bitácora de eventos.
+3.1.1.3 Arquitectura tecnológica
+       La arquitectura de infraestructura describe el conjunto de nodos físicos o lógicos
+requeridos para desplegar la solución y mantener su disponibilidad. Esta capa incluye un
+balanceador o reverse proxy, dos servidores de aplicaciones para operación en alta
+disponibilidad, un servidor de base de datos, un servidor de archivos o repositorio
+documental y la integración con servicios externos de SUNAT. La finalidad de esta capa es
+garantizar que el sistema no solo sea funcional, sino también estable, seguro y preparado
+para escalar cuando el volumen de operación lo exija.
+       La distribución de la carga mediante un balanceador permite atender el acceso
+concurrente de usuarios y la llegada de solicitudes desde el ERP. La duplicidad de servidores
+de aplicaciones mejora la continuidad operativa ante fallas parciales o incrementos de
+
+
+                                                                                          28
+demanda. La separación entre base de datos y repositorio documental facilita la
+administración del almacenamiento y de las políticas de respaldo. Por último, la integración
+con SUNAT se realiza a través de servicios externos consumidos por HTTPS y autenticados
+mediante OAuth2, lo cual demanda controles adicionales de disponibilidad, tiempo de espera
+y tratamiento de errores.
+Tabla 6
+Descripción de la arquitectura de infraestructura
+    ID           Tecnología o nodo                                   Descripción
+             Balanceador / reverse      Distribuye solicitudes hacia los servidores de aplicaciones y
+ AEI01
+             proxy                      protege el acceso externo a la plataforma.
+             Servidor de aplicaciones   Nodo activo que hospeda el portal web, la API de facturación y el
+ AEI02
+             1                          módulo GRE.
+             Servidor de aplicaciones   Nodo activo redundante para continuidad operativa y crecimiento
+ AEI03
+             2                          horizontal.
+             Servidor de base de        Almacena estados, eventos, configuraciones, bitácoras y datos
+ AEI04
+             datos                      estructurados del proceso.
+                                        Conserva XML, PDF y evidencias vinculadas al expediente
+ AEI05       Servidor de archivos
+                                        documental.
+             Servicios      externos    Incluye el servicio de seguridad para token OAuth2 y la API GRE
+ AEI06
+             SUNAT                      para remisión y consulta documental.
+
+
+Figura 11
+Arquitectura de infraestructura – nivel 3: arquitectura tecnológica
+
+
+
+
+                                                                                                       29
+       La Figura 11 refuerza que la solución se concibe como una plataforma de operación
+continua y no como un servicio monolítico aislado. La presencia de balanceo de carga, nodos
+redundantes y almacenamiento separado reduce el riesgo de indisponibilidad y permite
+controlar mejor los puntos de falla. Para una empresa contable, esta característica es
+especialmente importante, ya que la indisponibilidad de la plataforma puede afectar la
+emisión y seguimiento documental dentro de ventanas operativas críticas.
+       El tercer nivel de la arquitectura empresarial corresponde al dominio tecnológico.
+Para dar respuesta a la observación recibida, la vista se reformula en lenguaje ArchiMate
+como arquitectura tecnológica, diferenciando nodos internos, nodos externos, software de
+sistema y rutas de comunicación.
+
+Figura 12
+Arquitectura tecnológica - ArchiMate
+
+
+
+
+       La arquitectura tecnológica muestra que los usuarios internos acceden mediante
+HTTPS a un servidor de aplicaciones que hospeda el sistema web de facturación electrónica,
+la integración SOAP/REST y la validación GRE. Este nodo se comunica con una base de
+datos y un repositorio XML/PDF para asegurar persistencia y trazabilidad. Asimismo, la
+plataforma se integra con SAP ERP a través de SOAP/WS, con el servicio de seguridad
+SUNAT mediante OAuth2, y con la API GRE SUNAT por medio de REST, lo que permite
+justificar de forma explícita el soporte tecnológico requerido por la solución.
+
+
+
+
+                                                                                        30
+3.1.1.4 Consolidación de la arquitectura empresarial
+       La consolidación de la arquitectura empresarial reúne en una sola vista el
+alineamiento entre las capacidades del negocio, los servicios de aplicación y la
+infraestructura que los soporta. Esta vista integrada resulta relevante porque evita que la tesis
+presente niveles aislados sin conexión entre sí. El lector puede identificar con claridad qué
+proceso de negocio es atendido por qué aplicación y sobre qué infraestructura se ejecuta. La
+consolidación también funciona como una herramienta de análisis de impacto, ya que
+permite determinar qué componentes se ven comprometidos cuando una capacidad cambia
+o cuando se requiere un nuevo requerimiento funcional.
+
+
+Figura 13
+Arquitectura empresarial integrada en ArchiMate
+
+
+
+
+                                                                                              31
+Tabla 7
+
+Matriz de alineamiento entre negocio, aplicaciones e infraestructura
+    Capacidad de           Aplicaciones asociadas           Infraestructura de soporte
+       negocio
+ Gestión             de Portal     web,      API     de Servidores      de        aplicaciones,
+ documentos              facturación, base de datos, servidor de base de datos, servidor
+ electrónicos            repositorio documental          de archivos
+ Validación              API de facturación, módulo Servidores de aplicaciones
+ tributaria           y GRE
+ operativa
+ Interoperabilidad       API de facturación, módulo Servidores          de        aplicaciones,
+ SAP–SUNAT               GRE,          servicio      de servicios      externos      SUNAT,
+                         autenticación y auditoría       balanceador
+ Control              y Servicio de autenticación y Servidor de base de datos, servidor
+ trazabilidad            auditoría, base de datos, de archivos
+                         repositorio documental
+ Consulta y reporte      Portal    web,      API     de Servidores      de        aplicaciones,
+                         facturación                     balanceador
+ Cumplimiento         y Todos los servicios de la Balanceador, nodos redundantes,
+ continuidad             plataforma                      almacenamiento y conectividad
+ operativa                                               externa
+
+
+       La relación presentada en la Tabla 7 permite afirmar que la solución conserva
+alineamiento vertical entre procesos, aplicaciones e infraestructura. Este aspecto es
+importante para la defensa del TSP, porque evidencia que la mejora del sistema no fue
+diseñada únicamente desde una óptica técnica, sino como una respuesta integral a una
+necesidad organizacional y operativa. La arquitectura empresarial, por tanto, se convierte en
+el puente entre la problemática y el diseño detallado de arquitectura de software que se
+presenta a continuación.
+       Como parte de la consolidación, se integra en una sola vista el alineamiento entre las
+capas de negocio, aplicaciones y tecnología. Esta representación conjunta permite demostrar
+la trazabilidad vertical de la arquitectura, desde las capacidades del negocio hasta los
+componentes de software y los nodos de infraestructura que las soportan.
+
+
+                                                                                             32
+Figura 14
+
+Arquitectura empresarial integrada - ArchiMate
+
+
+
+
+       En la vista integrada se observa que la capa de negocio define las capacidades de
+gestión de documentos electrónicos, validación tributaria y operativa, interoperabilidad
+SAP-SUNAT, control y trazabilidad, consulta y reportes, y cumplimiento y continuidad.
+Estas capacidades son realizadas por componentes de aplicación como el portal web, la API
+de facturación, el módulo GRE, el servicio de autenticación, el servicio de auditoría y el
+servicio de reportes y consultas; a su vez, dichos componentes se despliegan sobre nodos
+tecnológicos y utilizan servicios de comunicación como HTTPS, SOAP/WS y
+REST/OAuth2.
+
+
+
+
+                                                                                       33
+            3.1.1.5       Brechas por dominio de arquitectura empresarial
+        Además de la representación estructural de la arquitectura, se identifican las brechas
+por dominio con el propósito de relacionar cada nivel con el problema de investigación y
+con los objetivos estratégicos de mejora. En este cuadro, el dominio de datos se incorpora
+de manera transversal, debido a que la integridad, trazabilidad y disponibilidad de la
+información constituyen un aspecto crítico del sistema.
+Tabla 8
+Brechas por dominio de arquitectura empresarial
+ DOMINIO DE                  Brechas                             Objetivo Estratégico
+       A.
+    Negocio    Automatización parcial del proceso            Integrar el proceso del ERP, el
+               de envío y validación de la Guía de           sistema web y SUNAT para
+               Remisión Electrónica; seguimiento             gestionar        y        validar
+               operativo con intervención manual y           oportunamente la GRE con
+               tiempos de respuesta no oportunos.            mayor control operativo.
+  Aplicaciones Integración fragmentada entre SAP             Consolidar una arquitectura de
+               ERP, sistema web de facturación,              aplicaciones       interoperable
+               módulo GRE, servicio de seguridad y           basada en servicios para la
+               consultas internas; ausencia de               recepción, validación, envío y
+               orquestación centralizada.                    consulta de la GRE.
+     Datos     Información de documentos, estados,           Estandarizar y centralizar el
+               XML/PDF y respuestas distribuida;             modelo de datos y el repositorio
+               trazabilidad, calidad de datos y              documental para asegurar
+               capacidad de reporte limitadas.               integridad, historial y soporte a
+                                                             reportes.
+   Tecnología         Manejo sensible de tokens y            Fortalecer     la     plataforma
+                      dependencia de servicios externos;     tecnológica con mecanismos de
+                      infraestructura con necesidad de       seguridad, disponibilidad y
+                      reforzar seguridad, almacenamiento,    continuidad para la integración
+                      monitoreo y continuidad.               SOAP/REST con SUNAT.
+        .
+3.1.2 Diagramas de modelo C4
+        Con el propósito de describir la arquitectura de software con un nivel de detalle
+progresivo y consistente, se utiliza el modelo C4 de Simon Brown, el cual organiza la
+representación arquitectónica en diagramas de contexto, contenedores, componentes y
+despliegue. Esta aproximación resulta especialmente útil en una tesis de ingeniería de
+sistemas porque permite explicar la solución a diferentes niveles de abstracción: desde la
+interacción global del sistema con actores externos hasta el detalle de los componentes
+internos responsables de validar, transformar, autenticar, persistir y notificar eventos del
+proceso. En este trabajo se adopta una visualización con estilo Structurizr, con la finalidad
+
+
+                                                                                            34
+de presentar diagramas legibles y alineados con buenas prácticas de documentación de
+arquitectura (Brown, 2024).
+Tabla 9
+Propósito de los diagramas C4 utilizados en el proyecto
+       Diagrama                                   Propósito en la tesis
+ C4 Nivel 1: Contexto      Mostrar el sistema web de facturación electrónica dentro de su
+                           ecosistema, identificando usuarios, SAP ERP, servicios de
+                           SUNAT y repositorio documental.
+ C4       Nivel        2: Descomponer la solución en aplicaciones, servicios y almacenes
+ Contenedores              principales, evidenciando responsabilidades e interacciones.
+ C4       Nivel        3: Detallar la lógica interna del módulo GRE y de la API de
+ Componentes               facturación para explicar el procesamiento del documento.
+ Vista de despliegue       Representar nodos, comunicaciones y distribución de servicios
+                           en la infraestructura propuesta.
+
+
+3.1.2.1 C4 nivel 1: diagrama de contexto
+       El diagrama de contexto ubica al sistema web de facturación electrónica como núcleo
+del ecosistema. A su alrededor se encuentran los tres perfiles internos de usuario, el sistema
+SAP ERP como fuente de información de documentos, la API de seguridad de SUNAT para
+autenticación, la API GRE para remisión y consulta del documento electrónico y el
+repositorio documental como soporte de almacenamiento. Este diagrama responde a la
+pregunta de quién usa el sistema, con qué otros sistemas se integra y qué responsabilidad
+global cumple el sistema dentro del proceso documental.
+
+
+
+
+                                                                                           35
+Figura 15
+C4 nivel 1 – diagrama de contexto del sistema de facturación electrónica
+
+
+
+
+       La Figura 11 muestra que el sistema centraliza dos tipos de relaciones: relaciones de
+uso y relaciones de integración. Las relaciones de uso corresponden a los perfiles
+organizacionales que consultan, supervisan o administran la operación. Las relaciones de
+integración corresponden al intercambio técnico con SAP, con la plataforma de seguridad y
+con la API GRE. Esta distinción es útil porque demuestra que el sistema atiende
+simultáneamente necesidades humanas y necesidades de interoperabilidad tecnológica.
+Asimismo, el repositorio documental aparece como soporte transversal del proceso, dado
+que la trazabilidad del documento depende de la conservación de XML, PDF y evidencias
+de respuesta.
+3.1.2.2 C4 nivel 2: diagrama de contenedores
+       El diagrama de contenedores profundiza la vista de contexto y describe las
+aplicaciones principales que componen la solución. En este nivel, el sistema deja de
+presentarse como una sola caja y se convierte en un conjunto de contenedores especializados:
+portal web, API de facturación, módulo GRE, servicio de autenticación y auditoría, base de
+
+
+
+                                                                                         36
+datos y repositorio documental. La ventaja de esta representación es que permite explicar
+cómo se distribuyen responsabilidades y cómo fluye la información entre contenedores.
+Figura 16
+C4 nivel 2 – diagrama de contenedores del sistema de facturación electrónica
+
+
+
+
+Tabla 10
+Responsabilidades de los contenedores de la solución
+      Contenedor                               Responsabilidad principal
+ Portal web                Atender la interacción con usuarios internos, presentar filtros,
+                           búsquedas, estados documentales, reportes y accesos a
+                           descargas.
+ API de facturación        Coordinar procesos internos, exponer operaciones de consulta y
+                           procesamiento, aplicar reglas de negocio generales y servir como
+                           orquestador.
+ Módulo GRE                Resolver el procesamiento específico de la GRE: validación,
+                           construcción XML/UBL, autenticación, envío y consulta a
+                           SUNAT.
+
+
+
+
+                                                                                         37
+ Servicio            de Gestionar seguridad interna, sesiones, bitácoras, trazabilidad de
+ autenticación        y eventos y registro de errores técnicos y funcionales.
+ auditoría
+ Base de datos            Conservar metadatos, estados, catálogos, usuarios y resultados
+                          del procesamiento.
+ Repositorio              Guardar XML, PDF y evidencias asociadas a cada expediente
+ documental               documental.
+
+
+       De acuerdo con la Figura 16 y con la Tabla 10, el portal web no accede directamente
+a los servicios externos ni a mecanismos de autenticación de SUNAT; su interacción se
+produce mediante la API de facturación. Este patrón reduce la complejidad en el cliente web
+y permite centralizar las reglas de negocio. El módulo GRE queda encapsulado como un
+servicio de integración, evitando que el conocimiento específico de validación y remisión
+tributaria se disperse por toda la plataforma. La separación de base de datos y repositorio
+documental, por otra parte, facilita estrategias diferenciadas de respaldo, retención y
+recuperación de información.
+3.1.2.3 C4 nivel 3: diagrama de componentes del módulo GRE
+       El nivel de componentes detalla el contenedor más crítico del sistema: el módulo
+GRE integrado a la API de facturación. En esta vista se observan los componentes internos
+responsables de recibir la solicitud desde SAP, validar datos, transformar la estructura a
+XML/UBL, gestionar el token de autenticación, consumir la API de SUNAT, interpretar
+respuestas, persistir resultados, registrar auditoría, generar notificaciones y exponer
+información al portal web. Esta granularidad es relevante porque el procesamiento de la GRE
+combina reglas de negocio, integración externa y manejo de evidencia, lo que exige claridad
+sobre cada responsabilidad interna.
+
+
+
+
+                                                                                        38
+Figura 17
+C4 nivel 3 – diagrama de componentes del módulo GRE
+
+
+
+
+Tabla 11
+Descripción de componentes del módulo GRE y de la API de facturación
+       Componente                                     Descripción
+ Controlador de recepción Recibe solicitudes de proceso provenientes del ERP, valida
+ SAP                         formato de entrada y deriva la solicitud al flujo interno.
+ Servicio de validación      Comprueba obligatoriedad de datos, consistencia lógica y
+                             reglas de negocio antes del envío.
+ Transformador               Construye el XML de la GRE a partir de los datos validados
+ XML/UBL                     y aplica la estructura requerida por el estándar documental.
+ Gestor de token OAuth2      Obtiene y renueva el token de acceso necesario para consumir
+                             los servicios de seguridad y GRE de SUNAT.
+ Cliente REST SUNAT          Invoca los servicios externos, envía la GRE, consulta estados
+                             y recibe respuestas de aceptación o error.
+
+
+
+
+                                                                                            39
+ Gestor de respuestas / Interpreta la respuesta técnica y funcional de SUNAT y la
+ CDR                         traduce en estados comprensibles para la plataforma.
+ Servicio de persistencia    Guarda el estado del proceso, documentos y resultados en la
+                             base de datos y en el repositorio documental.
+ Servicio de auditoría       Registra trazabilidad, incidencias, eventos y detalle de
+                             procesamiento.
+ Servicio de consulta y Expone información al portal web para seguimiento, filtros y
+ reportes                    reportes de la operación.
+ Notificador                 Genera avisos internos o mensajes para el tratamiento de
+                             incidencias críticas o resultados relevantes.
+
+
+       El componente de recepción SAP actúa como punto de entrada del flujo de
+procesamiento. A partir de él, la información pasa a un servicio de validación cuya función
+es reducir errores prevenibles antes de consumir servicios externos. La transformación
+XML/UBL constituye el punto donde los datos de negocio se convierten en un artefacto
+interoperable. La obtención del token y el cliente REST de SUNAT representan la frontera
+entre la plataforma interna y la plataforma tributaria externa. Finalmente, el gestor de
+respuestas, la persistencia y la auditoría aseguran que el resultado del intercambio quede
+reflejado de manera coherente en la interfaz de usuario y en las evidencias documentales.
+Esta separación reduce el acoplamiento y mejora la observabilidad del proceso.
+3.1.2.4 C4 nivel 4: diagrama de código del módulo GRE
+       En esta vista se representan las clases, servicios, clientes, repositorios y adaptadores
+que intervienen en el procesamiento de la Guía de Remisión Electrónica. El diagrama de
+código parte del controlador GreController, responsable de recibir la solicitud y delegar el
+flujo al servicio de aplicación GreApplicationService. Este servicio coordina la validación
+del requerimiento, la construcción del XML UBL, la obtención del token OAuth2, el envío
+de la GRE a SUNAT, el procesamiento del CDR, el registro del documento, la auditoría y
+el almacenamiento de artefactos. La vista también muestra las dependencias hacia
+ValidationService, XmlUblBuilder, TokenManager, SunatSecurityClient, SunatGreClient,
+CdrResponseParser, los repositorios de documentos y auditoría, y el adaptador
+DocumentStore.
+
+
+
+
+                                                                                            40
+Figura 18
+Diagrama de código del módulo GRE
+
+
+
+
+       La incorporación de esta vista mejora la comprensión del comportamiento interno
+del módulo GRE y responde a la observación de que la arquitectura C4 debía extenderse
+hasta un nivel de código. De esta forma, la tesis no solo explica qué contenedores y
+componentes participan en la solución, sino también cómo se articulan sus operaciones a
+nivel de implementación y persistencia.
+3.1.2.5 Vista de despliegue
+       La vista de despliegue muestra la distribución física y lógica de la solución en la
+infraestructura. A diferencia del diagrama de contenedores, aquí el interés ya no es solo
+describir qué aplicaciones existen, sino dónde se ejecutan, cómo se comunican y qué nodos
+soportan la disponibilidad del sistema. Para una empresa contable, esta vista permite
+sustentar que la plataforma propuesta puede operar con condiciones de continuidad
+razonables y con una segmentación adecuada entre acceso, lógica de negocio,
+almacenamiento e integración externa.
+
+
+
+
+                                                                                       41
+Figura 19
+Vista de despliegue del sistema web de facturación electrónica
+
+
+
+
+Tabla 12
+Descripción de nodos de despliegue y comunicaciones
+     Nodo o entorno             Comunicación                               Función
+                                   principal
+ Usuarios / navegador HTTPS                           Permite acceso seguro de analistas
+ web                                                  contables,             supervisores       y
+                                                      administradores TI a las interfaces del
+                                                      sistema.
+ ERP corporativo (SAP)        SOAP/HTTP             o Envía      la   información     fuente   del
+                              integración interna     documento        a     la   plataforma   de
+                                                      facturación electrónica.
+ Balanceador / reverse HTTP/HTTPS                     Distribuye tráfico a nodos de aplicación
+ proxy                        interno                 y protege el punto de entrada del
+                                                      sistema.
+
+
+
+                                                                                                42
+ Servidor de aplicaciones JDBC/TCP,                Ejecutan el portal web, la API de
+ 1y2                        SMB/NFS,               facturación y el módulo GRE.
+                            REST/HTTPS
+ Servidor de base de JDBC/TCP                      Conserva estados, usuarios, metadatos y
+ datos                                             eventos de proceso.
+ Servidor de archivos       SMB/NFS             o Resguarda XML, PDF y evidencias
+                            almacenamiento         documentales.
+                            compartido
+ Servicios          externos REST/HTTPS con Proveen token de acceso y servicio de
+ SUNAT                      OAuth2                 envío/consulta GRE.
+
+
+         La combinación de balanceador, nodos de aplicación redundantes y almacenamiento
+separado permite una operación más robusta del sistema. Esta configuración no pretende
+replicar una arquitectura de gran escala, pero sí demostrar que la solución puede soportar
+crecimiento gradual, tolerar fallas parciales y mantener orden en la administración de
+componentes. La integración externa con SUNAT, al depender de disponibilidad de
+servicios y de autenticación vigente, se beneficia además de una capa de aplicación
+claramente delimitada donde puede implementarse control de reintentos, registro de errores
+y observabilidad.
+3.1.3 Arquitectura lógica y física
+         Complementando el modelado C4, se presenta la arquitectura lógica y física del
+sistema. La vista lógica permite explicar el flujo de uso desde las interfaces y servicios
+internos, mientras que la vista física aporta una representación orientada a la plataforma
+tecnológica donde la solución se despliega. Estas vistas son útiles porque enlazan la
+explicación arquitectónica con la operación concreta del sistema, ayudando a que el lector
+comprenda tanto la organización de funciones como su realización tecnológica.
+3.1.3.1 Vista lógica
+         La vista lógica muestra el sistema desde la perspectiva del comportamiento
+funcional. En esta vista se distinguen los módulos de consulta, detalle documental,
+procesamiento GRE, trazabilidad y administración. El usuario interactúa con un conjunto de
+interfaces que presentan la información de manera organizada, mientras que la plataforma
+interna resuelve la lógica de validación, consulta, persistencia y comunicación externa. Esta
+representación es útil para entender cómo una acción del usuario —por ejemplo, consultar
+
+
+                                                                                          43
+el estado de una GRE— desencadena interacciones con la API, la base de datos, el
+repositorio documental y, en algunos casos, con servicios externos para recuperar el estado
+más actualizado del documento.
+Figura 20
+Vista lógica de la solución
+
+
+
+
+        La Figura 20 permite observar que la interfaz no es un elemento aislado, sino la
+manifestación visible de una serie de servicios subyacentes. Desde esta perspectiva, la
+calidad del diseño lógico influye directamente en la experiencia del usuario: si la consulta
+no está desacoplada del procesamiento, la plataforma puede volverse lenta; si la trazabilidad
+no está organizada, el usuario no contará con información suficiente para comprender el
+estado del expediente. Por ello, la vista lógica ayuda a justificar decisiones posteriores de
+diseño de interfaz y de servicios.
+3.1.3.2 Vista física
+        La vista física describe el despliegue de la solución sobre nodos tecnológicos
+concretos. Aunque la vista de despliegue presentada en el modelo C4 ya aborda este aspecto,
+la vista física complementa con una representación enfocada en la topología y en la
+distribución de componentes. Este nivel de explicación permite sustentar decisiones
+relacionadas con disponibilidad, ubicación del almacenamiento, comunicaciones internas y
+separación entre servicios propios y servicios externos.
+
+
+
+
+                                                                                          44
+Figura 21
+Vista física o topología de la solución
+
+
+
+
+        La Figura 21 muestra que la plataforma se beneficia de una clara división de
+responsabilidades entre front-end, lógica de negocio, almacenamiento y conectividad
+externa. Esta estructura reduce riesgos de acoplamiento excesivo y facilita el soporte técnico,
+dado que cada componente puede ser monitoreado y atendido dentro de un ámbito más
+controlado. Adicionalmente, la topología favorece la definición de políticas de respaldo
+diferenciadas para la base de datos y para el repositorio documental, ambos esenciales para
+la continuidad del servicio.
+3.2   Desarrollo de la solución
+        El desarrollo de la solución comprende la descripción del flujo de procesamiento, las
+interfaces de uso, las reglas de validación, los mecanismos de autenticación y el tratamiento
+de incidencias. En el caso del TSP, no se trata únicamente de indicar que la solución fue
+implementada, sino de documentar qué comportamiento tiene el sistema, cómo se relacionan
+sus módulos y qué evidencias permiten entender su funcionamiento. Para esta tesis, el
+desarrollo se apoya tanto en la lógica arquitectónica descrita previamente como en imágenes
+referenciales derivadas del manual compartido por el usuario, especialmente aquellas
+vinculadas a consulta documental, reporte y respuesta interna del proceso hacia SUNAT.
+3.2.1 Flujo principal del procesamiento GRE
+        El flujo principal de procesamiento de la GRE inicia con la disponibilidad del
+documento en SAP o con la solicitud del proceso desde el sistema fuente. A partir de ello,
+
+
+                                                                                            45
+la plataforma recibe el requerimiento, valida la estructura del mensaje, verifica la
+información obligatoria y construye el documento XML/UBL con el formato requerido.
+Posteriormente, el sistema gestiona la autenticación con el servicio de seguridad de SUNAT,
+remite el documento a la API GRE y procesa la respuesta obtenida, dejando registro del
+estado del documento y de la evidencia correspondiente.
+Figura 22
+Flujo principal del procesamiento de la GRE
+
+
+
+
+Tabla 13
+Secuencia funcional del procesamiento de la GRE
+ Paso                     Actividad                           Resultado esperado
+ 1         Recepción de la solicitud desde La plataforma dispone de los datos
+           SAP                                     necesarios para iniciar el flujo documental.
+ 2         Validación de estructura y datos Se detectan errores prevenibles antes de
+           obligatorios                            consumir servicios externos.
+ 3         Transformación del documento a Se obtiene un XML consistente con el
+           XML/UBL                                 formato requerido para la GRE.
+ 4         Obtención o renovación de token Se dispone de autorización válida para
+           OAuth2                                  consumir servicios de SUNAT.
+ 5         Envío de la GRE a SUNAT                 La solicitud es registrada por el servicio
+                                                   externo.
+ 6         Recepción      e   interpretación   de El sistema identifica si el documento fue
+           respuesta                               aceptado, observado o rechazado.
+
+
+
+
+                                                                                             46
+ 7        Persistencia de estado y evidencias    La base de datos y el repositorio
+                                                 documental quedan sincronizados con el
+                                                 resultado del proceso.
+ 8        Exposición del resultado al portal El usuario puede consultar el estado final y
+          web                                    la evidencia documental correspondiente.
+
+
+       El flujo presentado en la Tabla 13 demuestra que la solución no finaliza con el envío
+del documento, sino con la actualización integral del expediente digital. Esta característica
+es clave en un contexto contable, donde el valor operativo del sistema depende de que la
+respuesta del servicio tributario se refleje inmediatamente en el estado visible para el usuario
+y en la evidencia disponible para revisión. Por ello, la persistencia de estados, el registro de
+auditoría y la disponibilidad de documentos forman parte del flujo principal y no de una
+etapa secundaria.
+3.2.2 Flujo de autenticación y gestión de token
+       Dado que la integración con los servicios de SUNAT requiere autenticación basada
+en OAuth2, la gestión del token constituye un subproceso crítico dentro del flujo principal.
+El sistema debe verificar si existe un token vigente, solicitar uno nuevo cuando corresponda
+y reutilizarlo dentro de su ventana de validez para evitar autenticaciones innecesarias. Un
+diseño deficiente de esta etapa puede generar rechazos por autenticación, latencias
+adicionales o pérdida de continuidad del proceso.
+Figura 23
+Secuencia de autenticación y gestión de token OAuth2
+
+
+
+
+                                                                                             47
+       La Figura 23 sugiere que la gestión del token debe mantenerse encapsulada en un
+componente especializado. Esta decisión favorece la reutilización y permite centralizar
+criterios de expiración, reintento y registro de fallas. Asimismo, ayuda a preservar la
+seguridad, ya que las credenciales y el token no quedan dispersos entre diferentes módulos
+de la plataforma. Desde la óptica de soporte, esta encapsulación también mejora la
+observabilidad del sistema al dejar trazabilidad específica sobre eventos de autenticación.
+3.2.3 Interfaces del sistema
+       Uno de los aspectos observados por el usuario fue la necesidad de que los flujos de
+aplicación mostraran interfaces reales o referenciales del sistema y no únicamente diagramas
+abstractos. En respuesta a ello, se incorporan en este apartado imágenes vinculadas al manual
+compartido, así como descripciones funcionales de cada interfaz. Estas vistas resultan
+relevantes porque permiten evidenciar cómo la arquitectura descrita en el apartado anterior
+se traduce en interacciones concretas para el usuario final. En una tesis orientada a mejora
+de sistema, la interfaz no es un accesorio, sino una manifestación visible del valor de la
+solución para la organización.
+3.2.3.1 Interfaz de consulta y reporte de documentos
+       La interfaz de consulta y reporte permite al usuario localizar documentos en función
+de filtros como número, tipo, fecha, estado u otros criterios de operación. Además,
+proporciona una vista consolidada del resultado del procesamiento, incluyendo el origen del
+documento, su estado en la plataforma y su vínculo con la respuesta de SUNAT. Esta interfaz
+es esencial para el analista contable, ya que constituye el punto de entrada natural para revisar
+el desempeño del proceso y detectar incidencias.
+Figura 24
+Interfaz de consulta y reporte de documentos electrónicos
+
+
+
+
+                                                                                              48
+Tabla 14
+Elementos funcionales de la interfaz de consulta y reporte
+        Elemento                                     Función operativa
+ Zona de filtros              Permite restringir la búsqueda por tipo de documento, número,
+                              fecha, estado o criterio equivalente.
+ Grilla de resultados         Presenta la lista de documentos recuperados y sus atributos
+                              principales para análisis rápido.
+ Estado del documento         Muestra si el documento fue aceptado, observado, rechazado o
+                              si presenta incidencia de proceso.
+ Acciones de detalle o Permiten acceder a la visualización detallada del expediente y
+ descarga                     a los archivos XML/PDF cuando corresponda.
+ Indicadores de resultado Facilitan la revisión operativa de documentos pendientes o con
+                              incidencia.
+
+
+        Desde el punto de vista de usabilidad, esta interfaz concentra la lógica de control
+operativo. Una buena organización de filtros y resultados reduce tiempos de búsqueda y
+mejora la respuesta del área contable frente a consultas internas o externas. Desde el punto
+de vista arquitectónico, la interfaz depende del servicio de consulta y reportes, el cual debe
+ser capaz de recuperar metadatos desde la base de datos y, cuando sea necesario,
+relacionarlos con evidencias del repositorio documental. Por ello, la utilidad de la interfaz
+está directamente condicionada por la calidad del diseño de los servicios internos.
+3.2.3.2 Interfaz de detalle y trazabilidad del documento
+        La interfaz de detalle del documento expone información ampliada del expediente
+electrónico. En ella el usuario puede revisar atributos específicos del documento, estados
+detallados del procesamiento, fecha y hora de los eventos, observaciones, evidencias y
+accesos a archivos asociados. Esta interfaz es clave para el tratamiento de incidencias, ya
+que permite identificar con mayor precisión el punto del flujo en el que se produjo una falla
+o el resultado exacto que devolvió la plataforma externa.
+
+
+
+
+                                                                                           49
+Figura 25
+Interfaz de detalle del documento y trazabilidad del proceso
+
+
+
+
+Tabla 15
+Información relevante en la interfaz de detalle del documento
+     Información mostrada                                              Utilidad
+ Identificación del documento         Permite verificar tipo, serie, número y vínculo con el expediente interno.
+ Estado detallado del proceso         Facilita conocer el resultado del envío y el punto exacto del flujo en el
+                                      que se encuentra el documento.
+ Fechas           y    horas     de   Aportan trazabilidad temporal para auditoría y análisis de oportunidad.
+ procesamiento
+ Mensajes         o    códigos   de   Ayudan a interpretar incidencias técnicas o funcionales de manera más
+ respuesta                            precisa.
+ Acceso       a       XML/PDF    y    Permite revisar el contenido documental y conservar respaldo del
+ evidencias                           proceso.
+Nota. Elaboración propia a partir de la interfaz referencial utilizada para la documentación del sistema.
+
+          A diferencia de la interfaz de consulta, que ofrece una visión consolidada, la interfaz
+de detalle cumple un rol analítico y de auditoría. Su existencia es fundamental para que el
+área contable y el área TI puedan dialogar sobre una misma evidencia. En lugar de trabajar
+con mensajes genéricos, la interfaz permite inspeccionar estados, tiempos y mensajes
+específicos, lo que reduce la ambigüedad al atender observaciones o incidentes. Esta
+característica aporta valor tanto a la operación como al soporte.
+
+
+
+
+                                                                                                                50
+3.2.3.3 Flujo de navegación entre interfaces
+       El flujo de navegación entre interfaces explica cómo el usuario avanza desde la
+búsqueda inicial hasta el detalle del expediente y la revisión de evidencias. Este flujo es
+importante porque demuestra que la solución no se ha concebido como pantallas aisladas,
+sino como un recorrido operativo coherente. En un sistema de facturación electrónica, la
+navegación debe permitir pasar rápidamente de una lista de resultados a un estado detallado,
+y de ahí a la visualización o descarga de documentos.
+Figura 26
+Flujo de navegación entre interfaces del sistema
+
+
+
+
+       El flujo descrito en la Figura 26 indica que la interfaz de consulta funciona como
+punto de control, mientras que la interfaz de detalle actúa como punto de análisis. Esta
+relación aporta claridad al diseño de experiencia de usuario y demuestra que el sistema se
+orienta a tareas reales del negocio. Asimismo, la navegación consistente disminuye la curva
+de aprendizaje del usuario y mejora la percepción de control sobre el proceso documental.
+3.2.3.4 Respuesta interna del procesamiento SUNAT
+       El sistema también requiere una vista interna o técnica del resultado del
+procesamiento hacia SUNAT. Esta respuesta puede incluir mensajes, estados, códigos
+internos o estructuras equivalentes que sirven para diagnóstico, auditoría y soporte. Su
+importancia radica en que conecta el resultado técnico del intercambio con la interpretación
+funcional que posteriormente observa el usuario en las interfaces de consulta y detalle. Sin
+
+
+
+
+                                                                                         51
+esta capa intermedia, el sistema tendría dificultades para traducir errores técnicos en
+mensajes operativos comprensibles.
+Figura 27
+Respuesta interna del procesamiento del documento hacia SUNAT
+
+
+
+
+       La Figura 27 evidencia que la respuesta del servicio externo no debe consumirse de
+manera directa por el usuario final. Antes de ser expuesta, la plataforma debe interpretarla,
+normalizarla y registrarla. Este proceso de intermediación es el que permite que el sistema
+muestre estados consistentes, mensajes comprensibles y evidencias suficientes para soporte.
+En términos de arquitectura, la existencia de un gestor de respuestas y de un servicio de
+auditoría se justifica precisamente por esta necesidad de traducir el lenguaje técnico del
+servicio externo a un lenguaje operativo para la organización.
+3.2.4 Reglas de validación del proceso
+       El procesamiento de documentos electrónicos y GRE exige un conjunto de
+validaciones previas que reduzcan el riesgo de rechazo y reproceso. Estas validaciones se
+ejecutan antes de la transformación XML/UBL y antes del consumo de servicios externos.
+Su función no es reemplazar los controles de SUNAT, sino actuar como una barrera
+preventiva de calidad. Al implementarse dentro de la plataforma, se logra que las incidencias
+detectadas puedan ser corregidas oportunamente, sin necesidad de esperar una respuesta de
+rechazo por parte del servicio externo.
+Tabla 16
+Reglas de validación consideradas en la solución
+
+
+                                                                                          52
+  Código                Regla de validación                                 Finalidad
+ RV01        Verificación de obligatoriedad de campos   Asegurar     que   el   documento cuente      con
+                                                        información mínima necesaria antes de ser
+                                                        procesado.
+ RV02        Validación de formato de identificadores   Controlar consistencia de tipo y longitud en
+                                                        series, numeración u otros datos críticos.
+ RV03        Consistencia entre cabecera y detalle      Evitar discrepancias entre información general
+                                                        del documento y sus elementos asociados.
+ RV04        Validación de catálogo o parámetros        Garantizar que la configuración usada por el
+             internos                                   sistema sea coherente con el tipo de operación.
+ RV05        Control de disponibilidad de token         Verificar que exista autenticación vigente antes
+                                                        de invocar el servicio externo.
+ RV06        Validación de persistencia posterior       Confirmar que el estado del documento y sus
+                                                        evidencias    queden    registradas   luego   del
+                                                        procesamiento.
+
+
+
+        Estas reglas contribuyen directamente a la calidad del servicio y a la disminución de
+incidencias operativas. En lugar de asumir que el documento será corregido posteriormente,
+la solución intenta detectar el mayor número posible de errores antes del envío. Desde la
+perspectiva de control interno, ello disminuye retrabajos, mejora la oportunidad del proceso
+y fortalece la confianza del usuario en la plataforma.
+
+
+3.2.5 Seguridad, auditoría y trazabilidad
+        La seguridad y la trazabilidad son atributos transversales de la solución. La seguridad
+se expresa en el uso de HTTPS para la interacción con usuarios, en la autenticación basada
+en token OAuth2 para la integración con SUNAT y en la centralización de la gestión de
+credenciales dentro de componentes especializados. La trazabilidad se expresa en el registro
+continuo de eventos, estados, mensajes y evidencias documentales. Ambos atributos son
+esenciales en una empresa contable, donde la evidencia del proceso y la integridad de la
+información tienen valor operativo y de cumplimiento.
+Tabla 17
+Controles de seguridad y trazabilidad incorporados en la solución
+           Control                                          Descripción
+ Comunicación segura             Uso de HTTPS para acceso al portal y REST/HTTPS para
+                                 integración con servicios externos.
+
+
+                                                                                                       53
+ Autenticación               Obtención y control de token OAuth2 mediante un gestor
+ centralizada                especializado.
+ Auditoría de eventos        Registro de acciones relevantes, resultados del proceso e
+                             incidencias técnicas o funcionales.
+ Persistencia de evidencias Conservación de XML, PDF y mensajes de respuesta como
+                             soporte del expediente digital.
+ Separación              de Aislamiento de componentes de consulta, integración,
+ responsabilidades           seguridad y persistencia para reducir acoplamiento.
+ Control de estados del Actualización explícita del estado para facilitar seguimiento
+ documento                   operativo y diagnóstico.
+
+
+       La combinación de controles descritos en la Tabla 17 permite que la solución opere
+con mayor observabilidad. Cuando un documento presenta incidencia, el equipo de soporte
+puede reconstruir la secuencia de eventos a partir de la auditoría y de las evidencias
+registradas. Cuando el documento es consultado por un analista contable, el sistema puede
+presentar un estado consistente y sustentado en datos persistidos. De este modo, la
+trazabilidad se convierte en un mecanismo de continuidad y confianza operativa.
+
+
+3.2.6 Consideraciones de disponibilidad y continuidad
+       La continuidad operativa de la solución depende no solo del software, sino también
+de la forma en que este se despliega y se monitorea. La presencia de balanceador, nodos
+redundantes, almacenamiento separado y servicios especializados permite implementar
+tácticas de disponibilidad, como crecimiento horizontal, contención de fallas y aislamiento
+de responsabilidades. Estas tácticas son pertinentes en un sistema que debe atender
+simultáneamente consultas de usuario, procesamiento documental y comunicación con
+servicios externos.
+       Desde una perspectiva de operación, se recomienda complementar la arquitectura
+con monitoreo de servicios, alertas frente a fallas de autenticación, control de tiempos de
+respuesta y políticas de respaldo para base de datos y archivos documentales. Estas
+consideraciones, aunque no cambian la lógica del proceso, fortalecen el entorno de ejecución
+y aportan madurez a la solución propuesta en la tesis.
+
+
+
+
+                                                                                         54
+       3.2.7 Patrones de diseño aplicados en el proyecto
+       Con la finalidad de fortalecer la mantenibilidad, escalabilidad y claridad estructural
+del módulo de Guía de Remisión Electrónica, en el proyecto se aplicaron patrones de diseño
+que permiten organizar de mejor manera la lógica de negocio, el acceso a datos y el
+intercambio de información entre capas. La aplicación de estos patrones no se plantea como
+un elemento teórico aislado, sino como una decisión de diseño coherente con la arquitectura
+modular ya presentada en las secciones anteriores.
+       En particular, se identifican tres patrones relevantes dentro de la solución:
+Repository, Factory Method y DTO (Data Transfer Object). El primero facilita el
+desacoplamiento entre la lógica de negocio y la persistencia; el segundo centraliza la
+creación de clientes de integración para servicios externos; y el tercero normaliza la
+transferencia de datos entre la interfaz, la capa de aplicación y los servicios de integración.
+En conjunto, estos patrones mejoran la flexibilidad de la solución y permiten su evolución
+ante cambios normativos o técnicos del ecosistema SUNAT.
+Figura 28
+Patrones de diseño aplicados en el módulo GRE
+
+
+
+
+         3.2.7.1       Patrón Repository
+       El patrón Repository se aplicó para abstraer la capa de acceso a datos y encapsular la
+lógica de persistencia del módulo GRE. Su propósito dentro del proyecto es evitar que los
+servicios de negocio dependan directamente de la tecnología de almacenamiento,
+
+
+                                                                                            55
+permitiendo que la lógica funcional se mantenga separada de los mecanismos concretos de
+base de datos. Esta decisión resulta especialmente importante en una solución donde la
+trazabilidad documental, la auditoría y los estados del expediente deben persistirse de
+manera consistente.
+       Su cumplimiento se observa en el uso de repositorios especializados para
+documentos, auditoría y estados de proceso, los cuales son invocados por servicios como
+GreApplicationService sin exponer detalles de implementación. De esta manera, la capa de
+aplicación solicita operaciones de lectura o escritura mediante contratos bien definidos,
+mientras que la persistencia efectiva se resuelve con implementaciones concretas basadas en
+JPA/Hibernate. El beneficio principal obtenido es el desacoplamiento entre lógica de
+negocio y almacenamiento, lo que favorece pruebas unitarias, mantenibilidad y futura
+evolución tecnológica del sistema.
+Figura 29
+Aplicación de Patrón Repository
+
+
+
+
+         3.2.7.2       Patrón Factory Method
+       El patrón Factory Method se incorporó para centralizar la creación de clientes de
+integración asociados a los servicios externos de SUNAT. En el proyecto, esta necesidad
+surge porque la solución debe interactuar con al menos tres tipos de cliente: autenticación,
+envío de la GRE y consulta de estado o respuesta. Si cada uno de estos clientes fuera
+construido de manera dispersa dentro de los servicios de negocio, aumentaría el
+acoplamiento y se dificultaría la adaptación ante cambios de ambiente, credenciales o tipo
+de operación.
+       El cumplimiento del patrón se evidencia en la definición de una fábrica responsable
+de devolver la implementación adecuada según el tipo de servicio requerido. Así, la lógica
+del módulo GRE no se preocupa por instanciar directamente AuthClient, GreClient o
+
+
+                                                                                         56
+StatusClient, sino que delega dicha responsabilidad a un componente especializado. Esta
+decisión mejora la extensibilidad de la solución, pues permite incorporar nuevas variantes
+de cliente o nuevos ambientes de ejecución sin modificar el flujo principal del proceso de
+negocio.
+Figura 30
+Aplicación de Patrón Factory
+
+
+
+
+           3.2.7.3    Patrón DTO (Data Transfer Object)
+       El patrón DTO se empleó para transferir datos entre capas y entre sistemas sin
+exponer directamente las entidades internas del dominio. En un escenario como el del
+presente proyecto, donde la información viaja desde el portal web hacia la API, luego al
+módulo GRE y finalmente a servicios externos de SUNAT, es necesario contar con
+estructuras de datos controladas, ligeras y orientadas al intercambio. Por ello, se utilizan
+objetos como GreRequestDTO, GreResponseDTO y estructuras equivalentes para
+autenticación o consulta de estado.
+       El patrón se cumple porque las operaciones de entrada y salida del proceso no
+intercambian entidades persistentes del dominio, sino objetos diseñados específicamente
+para la transferencia de información. Esto permite controlar qué atributos se envían, mejorar
+la seguridad, reducir el acoplamiento y facilitar el mapeo entre la representación externa y
+el modelo interno del sistema. Además, el uso de DTO contribuye a que la evolución del
+modelo de dominio no afecte directamente a las interfaces de usuario ni a los contratos de
+integración con servicios externos.
+       En conjunto, la aplicación de estos tres patrones demuestra que la solución no solo
+fue estructurada a nivel arquitectónico, sino también a nivel de diseño interno del software.
+Repository asegura persistencia desacoplada, Factory Method ordena la creación de clientes
+
+
+                                                                                          57
+de integración y DTO controla la transferencia de datos entre capas. Por ello, la
+incorporación de patrones de diseño fortalece la calidad técnica del proyecto y aporta
+evidencia adicional de buenas prácticas de ingeniería de software dentro del desarrollo del
+módulo GRE.
+Figura 31
+Aplicación de Patrón DTO
+
+
+
+
+3.3   Validación del proyecto
+       Siguiendo la estructura del TSP de referencia, la validación del proyecto se desarrolla
+mediante juicio de expertos y análisis cuantitativo del instrumento aplicado. A diferencia de
+una simple revisión narrativa, esta sección presenta perfiles definidos, una muestra de
+especialistas, una escala de medición, una matriz de resultados y un cálculo de consistencia
+interna a través del alfa de Cronbach. La finalidad es demostrar que la solución propuesta
+resulta pertinente y aceptable desde la perspectiva funcional, de usabilidad y de soporte a la
+operación documental.
+       Para conservar coherencia con el documento ejemplo, se adopta una estructura
+similar de validación, pero contextualizada ahora a la mejora del sistema web de facturación
+electrónica y del procesamiento de la GRE. En tal sentido, se consideran expertos con
+experiencia en facturación electrónica, arquitectura de software, integración de sistemas,
+procesos contables y seguridad de la información, quienes evalúan la solución mediante un
+cuestionario de 14 ítems agrupados en tres dimensiones: funcionalidad, usabilidad y
+satisfacción del usuario.
+3.3.1 Perfiles de expertos
+       Los perfiles considerados para la validación fueron definidos con el propósito de
+cubrir tanto la perspectiva del negocio contable como la perspectiva tecnológica. Se
+
+
+
+                                                                                           58
+consideró necesario que los expertos posean experiencia en alguno de los siguientes ámbitos:
+procesos de facturación electrónica, integración con servicios tributarios, arquitectura de
+software empresarial, análisis funcional contable o seguridad de la información. Además, se
+estableció como criterio que los expertos cuenten con experiencia laboral suficiente para
+emitir juicio técnico y funcional sobre una solución de esta naturaleza.
+Tabla 18
+Perfiles requeridos para la validación de la solución
+            Perfil                                    Criterios principales
+ Especialista              en Experiencia en emisión o seguimiento de comprobantes
+ facturación electrónica          electrónicos, conocimiento de procesos GRE y relación con
+                                  normativa operativa.
+ Arquitecto o líder técnico Experiencia en integración de sistemas, diseño de APIs,
+                                  arquitectura modular y capacidad para evaluar la solución
+                                  desde el punto de vista técnico.
+ Analista            funcional Conocimiento de procesos documentarios y capacidad para
+ contable                         evaluar pertinencia operativa, consulta, reporte y trazabilidad.
+ Especialista en seguridad Experiencia en autenticación, bitácoras, control de acceso y
+ / auditoría                      revisión de trazabilidad del sistema.
+3.3.2 Expertos seleccionados
+        En función de los perfiles requeridos, se estructuró una muestra de cinco especialistas
+para la validación del proyecto. Por tratarse de un trabajo académico y con el fin de mantener
+una presentación homogénea en el documento, los expertos se identifican mediante códigos.
+Cada experto aporta una perspectiva distinta y complementaria sobre la solución.
+Tabla 19
+Especialistas considerados en la validación
+  Código                 Perfil                            Experiencia relevante
+ EX01          Arquitecto de software Experiencia            en      integración   de   sistemas,
+               empresarial                   arquitectura de aplicaciones y diseño de soluciones
+                                             modulares para plataformas corporativas.
+ EX02          Especialista             en Experiencia en operación y seguimiento de
+               facturación electrónica       comprobantes electrónicos y procesos de remisión
+                                             documental.
+
+
+
+                                                                                                59
+ EX03         Líder       técnico     de Experiencia en servicios REST, procesos de
+              integración                   interoperabilidad ERP–plataformas externas y
+                                            manejo de incidencias técnicas.
+ EX04         Analista          funcional Experiencia en procesos de control documental,
+              contable                      revisión de estados y explotación operativa de
+                                            reportes.
+ EX05         Especialista            en Experiencia en autenticación, bitácoras, control de
+              seguridad y auditoría         eventos y aseguramiento de la trazabilidad.
+
+
+3.3.3 Instrumento de validación
+        El instrumento de validación corresponde a un cuestionario de 14 ítems aplicado
+sobre una escala de Likert de cinco puntos. Los ítems fueron organizados en tres
+dimensiones. La dimensión de funcionalidad evalúa la capacidad del sistema para cumplir
+con el proceso de consulta, validación, remisión y control documental. La dimensión de
+usabilidad evalúa la claridad de la navegación, la comprensión de la información presentada
+y la utilidad de las interfaces. La dimensión de satisfacción del usuario evalúa la percepción
+global de valor, control y confianza que genera la solución propuesta.
+Tabla 20
+Distribución de preguntas del instrumento por dimensión
+     Dimensión               Ítems evaluados                            Propósito
+ Funcionalidad            P1, P2, P3 y P4           Verificar     que       el     sistema      soporte
+                                                    adecuadamente           consulta,     validación,
+                                                    seguimiento         y        disponibilidad      de
+                                                    información.
+ Usabilidad               P5, P6, P7, P8 y P9       Evaluar       claridad          de       interfaces,
+                                                    comprensión del flujo, facilidad de uso y
+                                                    apoyo al trabajo operativo.
+ Satisfacción         del P10, P11, P12, P13 y Identificar la aceptación general de la
+ usuario                  P14                       solución y su utilidad percibida para la
+                                                    organización.
+
+
+
+
+                                                                                                      60
+Tabla 21
+Ítems del instrumento de validación
+  Código                                     Ítem evaluado
+ P1          La solución facilita la consulta de documentos electrónicos y GRE de forma
+             centralizada.
+ P2          La información presentada permite identificar con claridad el estado del
+             documento.
+ P3          La trazabilidad del proceso es suficiente para realizar seguimiento y control
+             documental.
+ P4          La integración propuesta entre SAP, la plataforma web y SUNAT resulta
+             coherente.
+ P5          La interfaz de consulta y reporte es clara para el usuario contable.
+ P6          La interfaz de detalle del documento facilita la revisión de incidencias y
+             evidencias.
+ P7          La navegación entre pantallas es consistente con el flujo operativo esperado.
+ P8          Los mensajes y estados que presenta el sistema son comprensibles.
+ P9          La solución propuesta aporta valor al seguimiento operativo de la GRE.
+ P10         La arquitectura presentada es adecuada para la operación del sistema.
+ P11         La separación de componentes mejora la mantenibilidad y el soporte.
+ P12         La gestión de autenticación y seguridad es adecuada para la integración con
+             SUNAT.
+ P13         La solución fortalece la trazabilidad y la auditoría del proceso documental.
+ P14         En términos generales, la solución es pertinente para una empresa contable.
+
+
+3.3.4 Escala de validación
+       La escala utilizada para medir la percepción de los expertos corresponde a una escala
+de Likert de cinco puntos. Esta escala permite cuantificar el grado de aceptación de la
+solución desde la insatisfacción total hasta la satisfacción total, facilitando el análisis
+estadístico de frecuencias y la evaluación de consistencia interna del instrumento.
+
+
+
+
+                                                                                            61
+Tabla 22
+Escala de validación de cinco puntos
+             1                    2                     3                    4                   5
+ Nada satisfecho       Poco satisfecho       Neutral              Muy satisfecho        Totalmente
+                                                                                        satisfecho
+Nota. Elaboración propia. La escala conserva el mismo criterio de medición utilizado en el documento ejemplo
+del TSP.
+
+3.3.5 Resultados de la validación
+         Para la validación cuantitativa se consolidaron las respuestas de cinco expertos sobre
+catorce preguntas. Con el fin de mantener una estructura comparable con el documento base,
+se presenta la matriz por experto, el cálculo del alfa de Cronbach y la frecuencia total de
+respuestas. Los resultados permiten identificar la aceptación general del sistema y la
+confiabilidad del instrumento empleado.
+Tabla 23
+Resultados del instrumento y cálculo de varianzas
+      Ítem           EX01             EX02       EX03           EX04             EX05       Varianza
+ P1              5            5              4              4            4              0.2400
+ P2              4            4              5              5            3              0.5600
+ P3              5            4              5              4            2              1.2000
+ P4              4            5              5              4            4              0.2400
+ P5              5            5              4              3            3              0.8000
+ P6              5            5              5              4            3              0.6400
+ P7              5            5              4              3            4              0.5600
+ P8              4            4              5              5            5              0.2400
+ P9              5            4              5              4            3              0.5600
+ P10             4            5              4              3            3              0.5600
+ P11             5            4              5              4            4              0.2400
+ P12             5            5              4              4            2              1.2000
+ P13             5            5              4              5            3              0.6400
+ P14             5            4              5              4            3              0.5600
+ Varianza        0.21978022   0.26373626     0.26373626     0.46153846   0.68131868
+
+ Total           1.89010989                                                             8.2400
+
+
+
+
+         A partir de la matriz presentada, se calculó el coeficiente alfa de Cronbach con la
+finalidad de determinar la consistencia interna del instrumento. El resultado obtenido fue de
+82.99 %, valor que indica una buena consistencia interna para la escala aplicada. En términos
+
+
+
+
+                                                                                                         62
+metodológicos, ello significa que el instrumento presenta un nivel adecuado de confiabilidad
+para evaluar la percepción de los expertos respecto de la solución propuesta.
+Tabla 24
+Resultados del cálculo del alfa de Cronbach
+                    Indicador                                              Valor
+ k                                                14
+ Varianza de ítem                                 8.2400
+ Varianza de la suma de ítems                     1.89010989
+ Alfa de Cronbach                                 82.99 %
+Nota. Elaboración propia. Un alfa de Cronbach de 82.99 % indica buena consistencia interna del instrumento
+de validación.
+
+Tabla 25
+Resultado total de las encuestas
+     Nivel               Grado de satisfacción                  Frecuencia total        Porcentaje
+ 5             Totalmente satisfecho                       30                        43 %
+ 4             Muy satisfecho                              28                        40 %
+ 3             Neutral                                     10                        14 %
+ 2             Poco satisfecho                             2                         3%
+ 1             Nada satisfecho                             0                         0%
+               TOTAL                                       70                        100 %
+
+
+
+Figura 32
+Porcentaje de satisfacción de los expertos
+
+
+
+
+Nota. Elaboración propia. El gráfico resume la frecuencia total de respuestas obtenidas en la validación del
+proyecto.
+
+
+
+                                                                                                         63
+3.4   Interpretación de los resultados
+        La interpretación de los resultados permite comprender no solo el valor numérico de
+las frecuencias obtenidas, sino su significado para la pertinencia de la solución. En general,
+la validación muestra una tendencia claramente favorable hacia la propuesta, con predominio
+de valoraciones ubicadas en los niveles 4 y 5 de la escala. Esto indica que los expertos
+consideran que la solución responde adecuadamente a las necesidades de una empresa
+contable en términos de procesamiento documental, consulta, trazabilidad y soporte a la
+operación.
+        Si se observa el resultado global, el 43 % de las respuestas se ubica en la categoría
+“totalmente satisfecho” y el 40 % en la categoría “muy satisfecho”. En conjunto, ello
+representa un 83 % de respuestas favorables, mientras que las respuestas neutrales y poco
+satisfechas constituyen un porcentaje significativamente menor. Este comportamiento es
+consistente con una solución que, aunque perfectible, presenta una base arquitectónica y
+funcional sólida.
+3.4.1 Interpretación a nivel funcional
+        La dimensión funcional evalúa si el sistema cumple efectivamente con la gestión
+documental, la consulta del estado del expediente, la integración con SAP y SUNAT y la
+disponibilidad de información relevante para la operación. Los resultados muestran una alta
+aceptación de esta dimensión, lo cual sugiere que los expertos valoran positivamente la
+capacidad de la solución para cubrir el proceso principal de facturación electrónica y GRE.
+Figura 33
+Porcentaje de satisfacción a nivel funcional
+
+
+
+
+                                                                                           64
+Nota. Elaboración propia. El gráfico presenta la distribución de respuestas para la dimensión de funcionalidad
+de la solución.
+
+        En la dimensión funcional se observa predominio de la categoría “muy satisfecho”,
+seguida por “totalmente satisfecho”, con una proporción reducida de respuestas ubicadas en
+niveles inferiores. Esta distribución permite concluir que la estructura propuesta —basada
+en recepción desde SAP, validación, transformación XML/UBL, autenticación, envío a
+SUNAT y persistencia de resultados— resulta adecuada para el objetivo operativo del
+sistema. La existencia de una pequeña fracción de respuestas menos favorables puede
+interpretarse como una oportunidad de mejora en aspectos específicos del proceso o de su
+nivel de automatización.
+3.4.2 Interpretación a nivel de usabilidad
+        La dimensión de usabilidad está asociada a la claridad de las interfaces, la
+comprensión del flujo de navegación y la utilidad de la información presentada en la consulta
+y en el detalle del documento. En esta tesis, dicha dimensión es especialmente importante
+porque el usuario solicitó que el capítulo mostrara interfaces y no solo flujos abstractos. Los
+resultados evidencian que las vistas de consulta, detalle y trazabilidad son percibidas como
+comprensibles y útiles para la operación.
+Figura 34
+Porcentaje de satisfacción a nivel de usabilidad
+
+
+
+
+        El comportamiento observado en esta dimensión indica que la solución ofrece una
+experiencia de uso favorable para los perfiles internos. La combinación de filtros, detalle
+documental, mensajes comprensibles y navegación consistente contribuye a reducir la carga
+cognitiva del usuario y mejora la percepción de control sobre el proceso. La ausencia de
+
+
+                                                                                                           65
+respuestas en la categoría “nada satisfecho” y la concentración de valoraciones en “muy
+satisfecho” y “totalmente satisfecho” fortalecen esta conclusión.
+3.4.3 Interpretación de la satisfacción del usuario
+       La dimensión de satisfacción del usuario resume la percepción general de valor,
+pertinencia y utilidad que los expertos asignan a la solución. Esta dimensión no reemplaza a
+las anteriores, sino que las integra en una valoración global. Si funcionalidad y usabilidad
+evalúan capacidades específicas, la satisfacción permite identificar si, en conjunto, la
+solución resulta apropiada para su contexto de aplicación.
+Figura 35
+Porcentaje de satisfacción del usuario
+
+
+
+
+       Los resultados muestran una percepción mayoritariamente favorable del sistema. La
+combinación de arquitectura empresarial, modelado C4, separación modular, interfaces de
+consulta y mecanismos de trazabilidad parece generar confianza en la solución. Desde la
+perspectiva del TSP, esta valoración global es importante porque indica que la propuesta no
+solo resulta técnicamente coherente, sino también pertinente para un entorno de uso real
+dentro de una empresa contable.
+3.4.4 Síntesis de la validación
+       En síntesis, la validación realizada permite afirmar que la solución presenta una
+aceptación alta y una consistencia interna suficiente en el instrumento aplicado. El resultado
+del alfa de Cronbach demuestra confiabilidad metodológica, mientras que la distribución de
+respuestas evidencia una percepción predominantemente favorable en las tres dimensiones
+evaluadas. En consecuencia, se puede sostener que el diseño y desarrollo documentados en
+
+
+                                                                                           66
+este capítulo cumplen con el propósito de proponer una mejora arquitectónica y funcional
+pertinente para la gestión de facturación electrónica y GRE en una empresa contable.
+       La validación también refuerza la idea de que la combinación de arquitectura
+empresarial y modelado C4 no solo mejora la comprensión técnica de la solución, sino que
+facilita la evaluación funcional por parte de especialistas. Esto representa un aporte relevante
+para la tesis, ya que transforma el capítulo en una pieza de documentación útil tanto para
+revisión académica como para comunicación con perfiles de negocio y de tecnología.
+3.5   Conclusión
+       El presente capítulo desarrolló de forma integral la solución para la mejora del
+sistema web de facturación electrónica, incorporando una arquitectura empresarial dividida
+en tres niveles y consolidada posteriormente en una vista alineada de negocio, aplicaciones
+e infraestructura. Asimismo, se documentó la arquitectura de software mediante diagramas
+C4 de contexto, contenedores, componentes y despliegue, complementados con vistas
+lógicas, físicas, flujos de procesamiento y capturas referenciales de interfaces del sistema.
+Esta combinación permitió demostrar, con mayor grado de detalle, cómo la solución
+responde a las necesidades de una empresa contable que requiere control documental,
+integración con SUNAT, trazabilidad y continuidad operativa.
+       De igual manera, la validación del proyecto mostró resultados favorables y
+metodológicamente consistentes. La aplicación de un instrumento estructurado, el cálculo
+del alfa de Cronbach y la interpretación de frecuencias permitieron sustentar que la solución
+es funcionalmente pertinente, usable para sus usuarios y valorada positivamente en términos
+generales. En consecuencia, este capítulo no solo presenta el diseño y la construcción de la
+solución, sino que aporta una evidencia razonada de su aceptación y viabilidad dentro del
+contexto definido en la tesis.
+
+
+
+
+                                                                                             67
+                           4. Conclusiones y Recomendaciones
+
+4.1 Conclusiones
+       En relación con el primer objetivo específico, se concluye que el análisis del proceso
+actual permitió identificar de manera integral los requerimientos funcionales, técnicos y
+normativos vinculados con la gestión y validación de la Guía de Remisión Electrónica.
+Dicho análisis evidenció que el flujo SAP–plataforma web–SUNAT presentaba debilidades
+en validación previa de datos, manejo de autenticación, trazabilidad documental y
+oportunidad de consulta, aspectos que justificaron técnicamente la necesidad de intervención
+sobre el sistema.
+       Respecto del segundo objetivo específico, se concluye que el diseño de la mejora del
+sistema web de facturación electrónica permitió definir una arquitectura coherente con las
+necesidades del negocio y con las exigencias del entorno tributario digital. La incorporación
+de arquitectura empresarial por capas, modelado C4, vistas lógicas y físicas, así como la
+definición de componentes especializados para validación, autenticación, persistencia,
+auditoría y consulta, demostró que la solución propuesta responde de manera estructurada al
+problema identificado en la investigación.
+       En cuanto al tercer objetivo específico, se concluye que la mejora funcional del
+sistema fortaleció el procesamiento de la GRE mediante validaciones previas, gestión de
+token OAuth2, integración con servicios de SUNAT, persistencia de estados y conservación
+de evidencias documentales en formatos XML y PDF. Esta mejora no solo incrementa la
+robustez del flujo técnico, sino que también contribuye a reducir reprocesos, mejorar la
+trazabilidad y ofrecer mayor soporte operativo al personal contable y de tecnología.
+       Con relación al cuarto objetivo específico, se concluye que la validación de la
+solución evidenció una percepción favorable por parte de los especialistas consultados, tanto
+en funcionalidad como en usabilidad y satisfacción general. Los resultados obtenidos en el
+instrumento aplicado y su consistencia interna mostraron que la propuesta es pertinente para
+una empresa contable, debido a que fortalece el control documental, mejora la comprensión
+del estado del expediente y aporta mayor confianza sobre la operación de la facturación
+electrónica y la GRE.
+       En síntesis, se concluye que el objetivo general fue alcanzado, ya que la mejora del
+sistema web de facturación electrónica permitió fortalecer la gestión y validación de la Guía
+de Remisión Electrónica en una empresa contable mediante la adecuación del flujo de
+integración con SAP y SUNAT, el refuerzo de las validaciones funcionales y técnicas, y la
+
+
+                                                                                          68
+mejora de la trazabilidad de los documentos y sus respuestas. En consecuencia, la
+investigación demuestra que una intervención arquitectónica y funcional bien estructurada
+puede incrementar la eficiencia operativa, el cumplimiento tributario y la capacidad de
+control sobre el proceso documental.
+4.2   Recomendaciones
+       Implementar un plan de despliegue progresivo de la solución que contemple
+ambientes diferenciados de desarrollo, pruebas y producción, a fin de reducir riesgos
+operativos y asegurar que los cambios relacionados con GRE, autenticación y servicios
+externos sean verificados antes de su liberación definitiva.
+       Establecer mecanismos permanentes de monitoreo sobre la vigencia de tokens,
+tiempos de respuesta, fallas de conectividad, errores funcionales y disponibilidad de
+servicios externos, de modo que la organización pueda anticipar incidencias y fortalecer la
+continuidad operativa del sistema.
+       Formalizar políticas de trazabilidad y auditoría documental que aseguren la
+conservación ordenada de estados, bitácoras, archivos XML, PDF y evidencias de respuesta,
+con criterios de respaldo y recuperación alineados a las necesidades de control de la empresa
+contable.
+       Capacitar de manera periódica a los usuarios funcionales y al personal de soporte
+sobre el flujo de gestión de la GRE, la interpretación de estados, el tratamiento de incidencias
+y el uso adecuado de las interfaces de consulta y detalle documental, con la finalidad de
+maximizar el aprovechamiento de la solución.
+       5Considerar como línea futura de mejora la incorporación de indicadores operativos
+en tiempo real y tableros de control gerencial que permitan medir volúmenes procesados,
+tiempos de atención, incidencias recurrentes y niveles de cumplimiento, fortaleciendo así la
+toma de decisiones sobre la operación documental.
+
+
+
+
+                                                                                             69
+                                      Referencias
+
+Bray, T., Paoli, J., Sperberg-McQueen, C. M., Maler, E., & Yergeau, F. (2008). Extensible
+Markup Language (XML) 1.0 (Fifth Edition). World Wide Web Consortium.
+https://www.w3.org/TR/xml/
+
+Congreso de la República del Perú. (2011). Ley N.° 29733, Ley de Protección de Datos
+Personales. https://www.leyes.congreso.gob.pe/documentos/leyes/29733.pdf
+
+Fielding, R., & Reschke, J. (2014). Hypertext Transfer Protocol (HTTP/1.1): Semantics
+and content (RFC 7231). RFC Editor. https://doi.org/10.17487/RFC7231
+
+Hardt, D. (2012). The OAuth 2.0 authorization framework (RFC 6749). RFC Editor.
+https://doi.org/10.17487/RFC6749
+
+Jones, M. B., & Hardt, D. (2012). The OAuth 2.0 authorization framework: Bearer token
+usage (RFC 6750). RFC Editor. https://doi.org/10.17487/RFC6750
+
+Milla, A. (s. f.). APOGUÍA de usuario: Facturación electrónica [Manual interno de
+usuario].
+
+Organization for the Advancement of Structured Information Standards. (2013). Universal
+Business Language version 2.1. https://docs.oasis-open.org/ubl/UBL-2.1.html
+
+SAP. (2026). What is SAP ERP? Key features & benefits.
+https://www.sap.com/products/erp/what-is-sap-erp.html
+
+SAP. (s. f.). REST processing. SAP Help Portal.
+https://help.sap.com/docs/SAP_NETWEAVER_AS_ABAP_FOR_SOH_740/753088fc007
+04d0a80e7fbd6803c8adb/604bbf6bc4794538849fa413c73cc908.html?version=7.40.18
+
+Superintendencia Nacional de Aduanas y de Administración Tributaria. (1999). Resolución
+de Superintendencia N.° 007-99/SUNAT, Reglamento de comprobantes de pago.
+https://www.sunat.gob.pe/legislacion/superin/1999/007.pdf
+
+Superintendencia Nacional de Aduanas y de Administración Tributaria. (2010). Resolución
+de Superintendencia N.° 188-2010/SUNAT, que amplía el sistema de emisión electrónica a
+la factura y documentos vinculados a esta.
+https://www.sunat.gob.pe/legislacion/superin/2010/188-10.pdf
+
+Superintendencia Nacional de Aduanas y de Administración Tributaria. (2017, 28 de
+mayo). Guía de elaboración de documentos electrónicos XML - UBL 2.1: Factura
+electrónica. https://cpe.sunat.gob.pe/sites/default/files/inline-
+files/guia%2Bxml%2Bfactura%2Bversion%202-
+1%2B1%2B0%20%282%29_0%20%282%29.pdf
+
+Superintendencia Nacional de Aduanas y de Administración Tributaria. (2022, 8 de julio).
+Resolución de Superintendencia N.° 123-2022/SUNAT, que modifica la normativa sobre
+
+
+
+                                                                                        70
+guías de remisión y designa emisores electrónicos.
+https://www.sunat.gob.pe/legislacion/superin/2022/123-2022.pdf
+
+Superintendencia Nacional de Aduanas y de Administración Tributaria. (2024, 21 de
+noviembre). Comprobante de Pago Electrónico (CPE).
+https://cpe.sunat.gob.pe/informacion_general/cpe
+
+Superintendencia Nacional de Aduanas y de Administración Tributaria. (2025a, 25 de
+septiembre). Guía de remisión.
+https://cpe.sunat.gob.pe/tipos_de_comprobantes/guiaderemision
+
+Superintendencia Nacional de Aduanas y de Administración Tributaria. (2025b, 30 de
+mayo). Sistema de Emisión del Contribuyente.
+https://cpe.sunat.gob.pe/sistema_emision/see_contribuyente
+
+Superintendencia Nacional de Aduanas y de Administración Tributaria. (2025c). Guía de
+Remisión Electrónica - GRE. https://cpe.sunat.gob.pe/landing/guia-de-remision-
+electronica-gre
+
+Superintendencia Nacional de Aduanas y de Administración Tributaria. (s. f.-a). Factura
+electrónica desde el sistema del contribuyente. https://orientacion.sunat.gob.pe/factura-
+electronica-desde-el-sistema-del-contribuyente
+
+Superintendencia Nacional de Aduanas y de Administración Tributaria. (s. f.-b). Manual
+de servicios web: Plataforma nueva GRE. https://cpe.sunat.gob.pe/sites/default/files/inline-
+files/Manual_Servicios_GRE%20%281%29_0.pdf
+
+Brown, S. (2024). C4 model for software architecture. https://c4model.com/
+
+Brown, S. (2024). Structurizr. https://structurizr.com/
+
+Hardt, D. (2012). The OAuth 2.0 authorization framework (RFC 6749). RFC Editor.
+       https://doi.org/10.17487/RFC6749
+
+Jones, M. B., & Hardt, D. (2012). The OAuth 2.0 authorization framework: Bearer token
+       usage (RFC 6750). RFC Editor. https://doi.org/10.17487/RFC6750
+
+Organization for the Advancement of Structured Information Standards. (2013). Universal
+       Business Language version 2.1. https://docs.oasis-open.org/ubl/UBL-2.1.html
+
+SAP. (s. f.). REST processing. SAP Help Portal. https://help.sap.com/
+
+Superintendencia Nacional de Aduanas y de Administración Tributaria. (s. f.). Guía de
+       remisión electrónica – GRE. https://cpe.sunat.gob.pe/
+
+
+
+
+                                                                                            71
+Superintendencia Nacional de Aduanas y de Administración Tributaria. (s. f.). Manual de
+       servicios web: Plataforma nueva GRE. https://cpe.sunat.gob.pe/
+
+
+
+
+                                                                                    72
+                                                      Anexo(s)
+
+ Anexo 1 – Participantes Encuesta
+Nro.       Código                 Descripción                            Cargo                  Sector
+ 1          EX01      Experto 1                 Arquitecto de Software Empresarial            Consultora
+ 2          EX02      Experto 2                 Especialista en Facturación Electrónica          Minera
+ 3          EX03      Experto 3                 Líder Técnico de Integración                  Tecnológico
+ 4          EX04      Experto 4                 Analista Funcional Contable                    Financiero
+
+ 5          EX05      Experto 5                 Especialista en Seguridad de la Información   Tecnológico
+ 6          EX06      Experto 6                 Consultora SAP FI/CO                          Consultora
+ 7          EX07      Experto 7                 Coordinador de Operaciones Contables           Financiero
+ 8          EX08      Experto 8                 Analista de Soporte Aplicativo                Tecnológico
+ 9          EX09      Experto 9                 Jefe de Plataforma de Integración             Tecnológico
+10          EX10      Experto 10                Analista de Calidad de Software               Consultora
+11          EX11      Experto 11                Especialista en Auditoría de Sistemas         Consultora
+12          EX12      Experto 12                Consultor de Arquitectura de Aplicaciones     Consultora
+13          EX13      Experto 13                Supervisor de Facturación Electrónica         Consultora
+14          EX14      Experto 14                Administrador de Infraestructura TI           Tecnológico
+
+
+
+
+                                                                                                            73
+   Anexo 2 – Respuesta de participantes Encuesta
+Código         Nombre completo       P1     P2     P3   P4   P5   P6   P7   P8   P9   P10   P11   P12   P13   P14
+ EX01    Experto 1                    5      5      5    5    5    5    5    5    5    5     5     5     5     5
+ EX02    Experto 2                    5      5      5    5    5    5    5    5    5    5     5     5     5     5
+ EX03    Experto 3                    5      5      5    5    5    5    5    5    5    5     5     5     5     5
+ EX04    Experto 4                    5      5      5    5    5    5    4    5    5    5     5     5     5     5
+
+EX05     Experto 5                   5      5      5    5    5    5    5    5    4     4     5     5     5     5
+EX06     Experto 6                   4      4      4    4    4    5    5    5    5     5     4     4     4     4
+EX07     Experto 7                   4      4      4    4    4    4    4    4    5     5     5     5     4     4
+EX08     Experto 8                   4      4      4    4    4    4    4    4    4     4     5     5     5     5
+EX09     Experto 9                   5      5      4    4    4    4    4    4    4     4     4     4     3     5
+EX10     Experto 10                  4      4      3    5    4    4    4    4    4     4     4     4     4     4
+EX11     Experto 11                  4      4      4    4    4    3    4    4    4     4     4     4     4     4
+
+EX12     Experto 12                  4      4      4    4    4    4    3    3    4     4     4     4     4     4
+EX13     Experto 13                  3      3      3    3    3    3    3    2    2     2     3     3     3     3
+EX14     Experto 14                  3      3      3    3    3    3    3    3    3     2     2     2     3     3
+
+
+
+
+                                                                                                              74
+

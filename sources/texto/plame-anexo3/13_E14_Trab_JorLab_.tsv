@@ -1,0 +1,20 @@
+ESTRUCTURA 14:  Trabajador - Datos de la Jornada Laboral
+Para importar en el PLAME la información de la jornada laboral por trabajador, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo: ffffaaaamm###########.jor
+Donde:
+ffff = Es el código del formulario (0601)
+aaaa = Es el año del período que se está importando.
+mm = Es el mes del periodo que se está importando.
+########## = Es el RUC de la empresa a la que pertenece el trabajador.
+Estructura del archivo de texto:
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del trabajador	Texto	2	Ver tabla 3. Solo tipo 01 - DNI; 04 – Carné de Extranjería; 07 - Pasaporte; 09 - Carné de Solicit. de Refugio; 22 - Carné de Ident.-RR EE; 23 - PTP, 24 - Documento de identidad extranjero y 26 - Carné CPP.
+2	Número de documento del trabajador	Texto	15
+3	Número de horas ordinarias trabajadas	Numérico	3	Máximo 360
+4	Número de minutos ordinarios trabajados	Numérico	2	Máximo 59
+5	Número de horas en sobretiempo trabajadas	Numérico	3	Máximo 360
+6	Número de minutos en sobretiempo trabajados	Numérico	2	Máximo 59
+Importante:
+Los campos deben estar separados por el carácter "|"
+Los datos numéricos deben registrarse sin comas.
+No aplica para los tipo 66, 71, 88, 98 de la Tabla 8.

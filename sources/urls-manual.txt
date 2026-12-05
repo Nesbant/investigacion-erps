@@ -1,0 +1,18 @@
+cpe-manual-consulta-integrada-v2.pdf https://cpe.sunat.gob.pe/sites/default/files/inline-files/Manual-de-Consulta-Integrada-de-Comprobante-de-Pago-por-ServicioWEB_v2_0.pdf
+cpe-manual-servicios-gre.pdf https://cpe.sunat.gob.pe/sites/default/files/inline-files/Manual_Servicios_GRE%20(1).pdf
+sire-manual-api-ventas-v32.pdf https://cpe.sunat.gob.pe/sites/default/files/2026-10/Manual%20de%20servicios%20Web%20Api%20-%20SIRE_Ventas%20v32.pdf
+sire-manual-api-compras-v29.pdf https://cpe.sunat.gob.pe/sites/default/files/2026-10/Manual%20de%20servicios%20Web%20Api%20-%20SIRE_Compras%20v29.pdf
+cpe-excel-reglas-validacion.xlsx https://cpe.sunat.gob.pe/guias-y-manuales
+gre-excel-reglas-validacion.xlsx https://cpe.sunat.gob.pe/guias-y-manuales
+padron-ose-pse.pdf https://cpe.sunat.gob.pe
+rs-237-2023.pdf https://ww3.sunat.gob.pe/legislacion/superin/2023/000237-2023.pdf
+rs-150-2019-anexos.pdf https://ww3.sunat.gob.pe/legislacion/superin/2019/anexos-150-2019.pdf
+ds-189-2025-ef.pdf https://www.gob.pe/institucion/mef (buscar D.S. 189-2025-EF)
+ds-156-2023-ef.pdf https://www.gob.pe/institucion/mef (buscar D.S. 156-2023-EF)
+ds-016-2024-jus.pdf https://www.gob.pe/institucion/anpd/normas-legales/6554453-16-2024-jus
+cpe-estructura-de-archivos.htm https://cpe.sunat.gob.pe/estructura-de-archivos (403 Cloudflare 2026-12-04; estructuras vigentes de nombres RVIE/RCE)
+ple-nomenclatura-libros-electronicos.pdf https://www.gob.pe/institucion/sunat/informes-publicaciones/356705-nomenclatura-de-libros-electronico (418 2026-12-04)
+ple-anexo2-estructuras-vigente.pdf https://www.sunat.gob.pe/legislacion/superin/2009/ (anexos 1-3 de la RS 286-2009 consolidados; ruta no ubicada)
+ple-anexo3-tablas-vigente.pdf https://emprender.sunat.gob.pe/comprobantes-libros/registros-libros-electronicos/programa-libros-electronicos-ple (tablas 5, 6, 10, 12 vigentes)
+inei-ubigeo-vigente.xlsx https://www.inei.gob.pe (catálogo de ubigeos INEI con fecha de corte)
+padron-agentes-percepcion.zip https://www.sunat.gob.pe/descarga/ (ruta oficial no confirmada)

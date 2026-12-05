@@ -1,0 +1,15 @@
+ESTRUCTURA 30: "Datos de cuenta de abono de remuneraciones"
+Para importar información información en el T-Registro de la empresa del sistema financiero y de la cuenta en la que el empleador  abona al trabajador la remuneración, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo :  RP_###########.cta
+########### = Es el RUC del empleador que realizará la inscripción en el T-Registro.
+Estructura del archivo de texto
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del trabajador (TD)	Texto	2	Ver tabla 3.  Aplica para los tipos de documento del trabajador.
+2	N.° de documento del trabajador	Texto	15
+3	País emisor del documento	Texto	3	Observación: Ver tabla 26. Obligatorio para los tipos de documento 07 -  Pasaporte y 24 - Documento de identidad extranjero.
+4	Código de la entidad del sistema financiero	Texto	3	Ver tabla 36.
+5	Número de cuenta donde se abona la remuneración	Texto	20	Debe contener solo dato numérico.
+Importante:
+Información obligatoria cuando el Tipo de pago de la remuneración o ingreso es "Depósito en cuenta"
+No aplica para tipo de trabajador: 23, 66, 71 y 73.
+Los campos deben estar separados por el carácter "|".

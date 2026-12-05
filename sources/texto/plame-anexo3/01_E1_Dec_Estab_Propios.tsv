@@ -1,0 +1,12 @@
+ESTRUCTURA 1: "Establecimientos Propios del Empleador"
+Identificar aquellos en los que se desarrolla actividades de riesgo SCTR. Se elaborará este archivo solo si ha repondido que desarolla actividades de riesgo SCTR.
+Para importar en el T-Registro la información de los establecimientos, indicador de centro de riesgo, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo :  RP_###########.esp
+########### = Es el RUC del empleador que efectúa el registro.
+Estructura del archivo de texto
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Código de establecimiento	Texto	4	De acuerdo a los datos existentes en el RUC. El aplicativo validará que exista el código del establecimiento en el RUC. Para obtener los códigos que usted registra en el RUC ingrese a la "Consulta RUC" existente en SUNAT Virtual.
+2	Centro de riesgo	Texto	1	0 = No es Centro de Riesgo y  1= Es Centro de Riesgo.
+Importante:
+- Este archivo de importación podrá ser importado desde la opción de Registro del Empleador del T-REGISTRO.
+- Los campos deben estar separados por el carácter "|"

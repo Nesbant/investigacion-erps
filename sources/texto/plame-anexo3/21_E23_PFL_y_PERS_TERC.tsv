@@ -1,0 +1,13 @@
+ESTRUCTURA 23: "Lugar de formación de Personal en Formación - modalidad formativa laboral y otros y de destaque del Personal de Terceros".
+Para importar en el T-Registro la información de los establecimientos donde se forma el Personal en Formación - modalidad formativa laboral y otros y  el lugar de destaque/desplace del Personal de Terceros, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo :  RP_###########.lug
+########### = Es el RUC del empleador que realiza el registro.
+Estructura del archivo de texto
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del personal en formación laboral o del personal de teceros.	Texto	2	Ver tabla 3.
+2	Número de documento del personal en formación - modadlidad formativa laboral o del personal de teceros.	Texto	15
+3	País emisor del documento	Texto	3	Observación: Ver tabla 26. Obligatorio para los tipos de documento 07 -  Pasaporte y 24 - Documento de identidad extranjero.
+4	Categoría	Texto	1	4: Personal de Terceros y 5: Personal en Formación - Modalidad Formativa.
+5	Código de establecimiento (solo propios)	Texto	4
+Importante:
+Los campos deben estar separados por el carácter "|"

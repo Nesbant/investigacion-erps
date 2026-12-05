@@ -1,0 +1,16 @@
+ESTRUCTURA 6: "Datos del PENSIONISTA"
+Para importar en el T-Registro la información de los pensionistas, elabore un archivo texto con el siguiente nombre:
+Nombre del archivo : RP_###########.pen
+########### = Es el RUC del empleador que realizará la inscripción en el T-Registro.
+Estructura del archivo de texto
+Nro	Descripción	Tipo	Longitud máxima	Observaciones
+1	Tipo de documento del pensionista (TD)	Texto	2	Ver tabla 3. Solo TD 01:DNI; 04:C.Extranjería y 07:Pasaporte.
+2	N.° de documento del pensionista	Texto	15
+3	País emisor del documento	Texto	3	ver tabla 26. Solo para TD: 07 - Pasaporte.
+4	Tipo de pensionista	Texto	2	Ver tabla 8. Solo tipo 24 y 26.
+5	Régimen pensionario	Texto	2	Ver tabla 11.
+6	CUSPP	Texto	12	Solo pensionistas de la AFP. Dato opcional.
+7	Tipo de pago	Texto	1	Ver tabla 16.
+Importante:
+- Se declara como pensionista a quien recibe pensión y es asegurado regular al Régimen Contributivo de la Seguridad Social en Salud - EsSalud.
+- Los campos deben estar separados por el carácter "|"

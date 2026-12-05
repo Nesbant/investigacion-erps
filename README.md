@@ -6,7 +6,7 @@ Base de conocimiento para diseñar y construir un ERP que cumpla la normativa pe
 
 ## Por dónde empezar
 
-1. [`ruta-erp-peru.md`](ruta-erp-peru.md): la ruta completa en un documento (resumen ejecutivo, glosario, arquitectura, estado por módulo, calendario normativo y fases).
+1. [`ruta-erp-peru.md`](ruta-erp-peru.md): **documento principal para revisión**. La ruta completa (resumen ejecutivo, glosario, arquitectura, estado por módulo, calendario normativo y fases).
 2. [`knowledge/`](knowledge/): 26 fichas normativas, una por tema, con norma exacta, regla, implicancias para el ERP y casos de prueba.
 3. [`regulations/changelog.md`](regulations/changelog.md): vigilancia de cambios normativos.
 

@@ -1,6 +1,6 @@
 # Ruta para construir un ERP en Perú
 
-**Versión 1.1 · 2026-12-04 · borrador para revisión**
+**Versión 1.1 · 2026-12-04 · documento para revisión de la dirección**
 
 Para vender un ERP en Perú hay que cumplir diez exigencias legales que un ERP genérico no trae. Esta ruta explica cuáles son, propone cómo construirlas y en qué orden, y dice qué falta decidir.
 
@@ -88,23 +88,9 @@ Un ERP genérico hace ventas, compras, inventario, contabilidad y planilla. En P
 
 La idea central: **separar un núcleo de cumplimiento peruano del resto del ERP.** El núcleo concentra todo lo que cambia con la norma y puede conectarse a cualquier base (Odoo Community, Odoo Enterprise o un producto propio).
 
-```
-┌────────────────────────── ERP (base elegida) ──────────────────────────┐
-│ Ventas · Compras · Inventario · Tesorería · Contabilidad · Planilla    │
-└───────────────┬────────────────────────────────────────────────────────┘
-                │ eventos de negocio (venta emitida, pago, cierre, planilla)
-┌───────────────▼──────────── Núcleo de cumplimiento Perú ───────────────┐
-│ 1. Parámetros con vigencia (UIT, RMV, IGV, tasas, primas, cronogramas) │
-│ 2. Catálogos y padrones versionados (SUNAT, ubigeo, RUC, agentes)      │
-│ 3. Motor de reglas: tasa por fecha + empresa + línea; régimen          │
-│ 4. Validador local (reglas del Excel SUNAT) antes de enviar            │
-│ 5. Generadores: UBL, SIRE, PLE, TXT detracciones, PLAME, AFPnet, bancos│
-│ 6. Cola de envíos con estados, tickets y reintentos idempotentes       │
-│ 7. Calendario: feriados, plazos, vencimientos por dígito de RUC        │
-└──────┬──────────────┬──────────────┬──────────────┬────────────────────┘
-       │ SOAP         │ REST OAuth2  │ REST         │ archivos
-   OSE / SUNAT     SIRE / GRE      BCRP (TC)    BN · bancos · PLAME · AFPnet
-```
+![Arquitectura de referencia: ERP, núcleo de cumplimiento y destinos externos](assets/arquitectura-nucleo-cumplimiento.svg)
+
+El ERP comunica eventos de negocio al núcleo; el núcleo resuelve tasas, valida y genera lo que piden SUNAT, el BCRP y los bancos. Si cambia la norma, cambia el núcleo, no el ERP.
 
 ### Integraciones por mecanismo
 

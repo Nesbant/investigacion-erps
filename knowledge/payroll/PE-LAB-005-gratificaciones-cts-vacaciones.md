@@ -139,7 +139,7 @@ Se usa la remuneración vigente cuando se pagan. La indemnización no alcanza a 
 
 - El sobretiempo es voluntario (D.S. 007-2002-TR, art. 9). Recargo mínimo de **25 %** por hora las 2 primeras horas y **35 %** desde la tercera, sobre el valor hora de la remuneración (art. 10).
 - El número de horas para aplicar la sobretasa se cuenta por exceso sobre la **jornada diaria** (D.S. 012-2002-TR, art. 2, citado en el compendio del MTPE).
-- Se puede compensar con descanso equivalente por acuerdo (art. 10, segundo párrafo **[NV: texto no transcrito]**).
+- Se puede compensar con descanso equivalente por acuerdo (art. 10, cuarto párrafo).
 - Valor hora = remuneración mensual / 30 / horas de la jornada diaria. **[INFERENCIA, práctica común; la norma no da la fórmula]**
 - **Feriado trabajado sin descanso sustitutorio:** se paga la labor con una sobretasa del **100 %** (D. Leg. 713, art. 9). La remuneración del feriado ya está en el sueldo mensual (art. 8). PLAME 0107.
 - Mínimo nocturno: RMV × 1,35 (D.S. 007-2002-TR, art. 8; [[PE-LAB-001]]).

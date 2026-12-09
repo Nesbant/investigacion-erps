@@ -8,7 +8,7 @@ normas:
   - RS 000143-2026/SUNAT (firmada el 29-07-2026)
 vigente_desde: 2027-01-01
 vigente_hasta: null
-fecha_verificacion: 2026-12-04
+fecha_verificacion: 2026-12-08
 nivel_evidencia: A
 estado: borrador
 validado_por: null
@@ -16,7 +16,8 @@ fuente_local:
   - sources/oficial/rs-000048-2026.pdf
   - sources/oficial/rs-000048-2026-anexo.pdf
   - sources/oficial/rs-000143-2026.pdf
-notas_detalladas: research_notes/CPE 2027 RS 048 y 143/
+  - sources/oficial/cpe-vigente/cpe-ajustes-validaciones-v20261125.xlsx (texto: sources/texto/cpe-ajustes-validaciones-v20261125.tsv)
+notas_detalladas: research/informes/cpe-2027-rs-048-y-143/notas/
 ---
 
 ## Resumen
@@ -73,9 +74,26 @@ Entre el 1-ene y el 31-mar-2027 la regulación ya rige, pero la designación tod
 
 Lado compras: cualquier empresa puede **recibir** un DAE '56' (viajes de empleados) o un DOAE '25' (si es partícipe). Ambos deben aceptarse en recepción de XML y en el Registro de Compras.
 
+## Cambios de validación que entran el 1-1-2027 (Excel de SUNAT, versión 25-11-2026)
+
+Fuente: hoja "Control de Cambios" de `sources/texto/cpe-ajustes-validaciones-v20261125.tsv`. Las fechas del Excel vienen como número de serie: 46136 = 24-4-2026, 46227 = 24-7-2026, 46233 = 30-7-2026, 46351 = 25-11-2026, 46388 = 1-1-2027. Todos los ajustes previstos para el 1-8-2026 se postergaron al 1-1-2027 (filas del 24-7-2026 y del 30-7-2026).
+
+| Código | Qué cambia | Documentos | Impacto en el ERP |
+|---|---|---|---|
+| ERR-3496 | **Código de producto SUNAT**: las observaciones 4332 y 4337 pasan a **error**. Se acepta `00000000`, `99999999` o un código del listado | FAC, BOL, NC, ND; también LC (con ERR-3506) | El maestro de productos debe tener el código SUNAT válido o rechazará la emisión |
+| ERR-3286 (antes OBS-4028) | NC que modifica una **boleta**: su monto no puede superar el del documento modificado; pasa de observación a error | NC | Bloquear antes de enviar |
+| ERR-3503 | NC: los montos no pueden superar los del documento referenciado (01 y 03 con error; DAE 30, 34 y 42 con OBS-4028) | NC | Ídem |
+| ERR-3261 | Una nota solo puede modificar **un** documento, ahora para más tipos de nota | NC | — |
+| ERR-3507 | ND por penalidades (13): solo operaciones inafectas | ND | Coincide con el catálogo 10 de arriba |
+| ERR-2993, ERR-3291, ERR-3279, OBS-4290, OBS-4310, OBS-4439, ERR-3504 | Ajustes por la **tasa de 15 %** (MYPE de restaurantes y hoteles, ver [[PE-TAX-011]]) | FAC, BOL, NC, ND, resumen diario | La tasa sale de la tabla con vigencia, nunca fija |
+| OBS-4019 | Resumen diario: IGV calculado con la tasa declarada y tolerancia reducida a **1 sol** | RC | — |
+| ERR-2022 | Resumen diario: el nombre del adquirente (campo 10.3, nuevo) es observación hasta el 31-12-2026 y error desde el 1-1-2027 | RC | Guardar y enviar el nombre del cliente en boletas |
+| ERR-3497 a 3502 | Datos del contrato de colaboración empresarial | FAC | Solo para clientes con contratos de colaboración |
+| ERR-0151, ERR-0159, ERR-2308 | Nombre de archivo y comunicación de baja aceptan los tipos 25, 28 y 56 | General, RA | — |
+
 ## Lo que el texto no trae
 
-- Rutas XML completas, códigos de error y validaciones: están en las guías UBL y en el Excel de reglas de validación de `cpe.sunat.gob.pe` (descarga manual pendiente).
+- Rutas XML completas: están en las guías UBL de `cpe.sunat.gob.pe` (descarga manual pendiente). Las validaciones y los códigos de error ya están en local (Excel del 25-11-2026).
 - Fechas de publicación en El Peruano: solo constan las de firma.
 
 ## Contradicciones y erratas detectadas

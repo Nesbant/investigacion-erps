@@ -52,9 +52,9 @@ Que un módulo sea Enterprise se infiere de que no está en `odoo/odoo` rama 19.
   - La consolidación multiempresa quedó pendiente.
   - Requisitos peruanos levantados: reportes legales, interfaz con CPE y planilla, pagos masivos a 4 bancos, conciliación automática y pago masivo de detracciones.
 - Costo de referencia (tesis UCSM 2015, C): US$ 38 440, con 440 h de consultoría y 4 meses.
-- Detalle en `research/academic-research/tesis-erp-peru.md` (T09, T13, T15a, T15b, T18).
+- Detalle en `research/academico/tesis-erp-peru.md` (T09, T13, T15a, T15b, T18).
 
-## Lecciones para un equipo que construye ERP
+## Lecciones para TWNSTUDIOS
 
 1. **Lo que hasta Odoo Enterprise deja fuera es donde se puede diferenciar:** retenciones y percepciones, anticipos sin rodeos, SIRE por API, pago masivo de detracciones, planillas y libros 3.x y 7.x.
 2. **El modelo por crédito con reintentos cobrados incentiva validar antes de enviar.** Un ERP propio debe validar localmente con las reglas del Excel de SUNAT (ver [[PE-CPE-001]]) antes de mandar a la OSE.
@@ -64,5 +64,5 @@ Que un módulo sea Enterprise se infiere de que no está en `odoo/odoo` rama 19.
 
 ## Pendiente
 
-- Leer los manifiestos de los módulos Enterprise no es posible sin licencia. Si se consigue una base de prueba de Odoo Enterprise, revisar retenciones, boletas y SIRE en la práctica.
+- Leer los manifiestos de los módulos Enterprise no es posible sin licencia. Si TWNSTUDIOS consigue una base de prueba de Odoo Enterprise, revisar retenciones, boletas y SIRE en la práctica.
 - Directorio de partners SAP en Perú con su cobertura (SIRE, PLE, detracciones): pedir cotizaciones si se necesita comparar.

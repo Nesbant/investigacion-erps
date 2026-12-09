@@ -1,6 +1,6 @@
 # Ruta para construir un ERP en Perú
 
-**Versión 1.1 · 2026-12-04 · documento para revisión de la dirección**
+**TWNSTUDIOS · versión 1.1 · 2026-12-04 · borrador para revisión de Sagar**
 
 Para vender un ERP en Perú hay que cumplir diez exigencias legales que un ERP genérico no trae. Esta ruta explica cuáles son, propone cómo construirlas y en qué orden, y dice qué falta decidir.
 
@@ -9,8 +9,8 @@ Para vender un ERP en Perú hay que cumplir diez exigencias legales que un ERP g
 - **El problema.** En Perú, un sistema de gestión debe emitir comprobantes electrónicos que valida la autoridad tributaria, llevar los registros de compras y ventas en sus plataformas, calcular tres pagos anticipados del impuesto a las ventas, liquidar una planilla con muchos beneficios y adaptarse a cambios legales casi cada mes.
 - **La oportunidad.** Solo 1 de cada 10 empresas formales usa un sistema de este tipo. Los productos más conocidos (Odoo y SAP Business One) dejan sin cubrir parte de lo peruano: retenciones, percepciones, registros automáticos, depósitos masivos y planilla.
 - **La propuesta.** Construir primero un núcleo que concentre todo lo que cambia con la ley (tasas por fecha, catálogos oficiales, validaciones y archivos para el Estado) y conectarlo a la base que se elija.
-- **Lo que ya existe.** 26 fichas documentan la norma con casos de prueba calculados; 7 de 12 módulos tienen lo necesario para programar sus cálculos. Ninguna ficha está validada todavía por un contador.
-- **Lo que se necesita decidir.** Elegir un cliente piloto, la plataforma, un contador aliado y el canal de emisión de comprobantes. Sin esas cuatro decisiones no conviene escribir código.
+- **Lo que ya existe.** 26 fichas documentan la norma con casos de prueba; 5 de 12 módulos tienen lo necesario para programar sus cálculos. Ninguna ficha está validada todavía por un contador.
+- **Lo que se necesita de Sagar.** Elegir un cliente piloto, la plataforma, un contador aliado y el canal de emisión de comprobantes. Sin esas cuatro decisiones no conviene escribir código.
 
 ## Cómo leer este documento
 
@@ -22,9 +22,9 @@ El documento tiene tres partes. Si tienes dos minutos, lee el resumen ejecutivo;
 | II. La solución | 3. Arquitectura · 4. Estado de cada módulo · 5. Calendario de cambios | ¿Cómo se construye y qué tan listo está el conocimiento? |
 | III. El plan | 6. Plataforma · 7. Fases · 8. Riesgos · 9. Pendientes · 10. Decisiones | ¿Qué hacemos, en qué orden y qué se decide? |
 
-**Qué es una ficha.** Cada tema legal está documentado en una ficha con código (por ejemplo, CPE-002 = ficha 002 de facturación electrónica). La ficha cita la norma exacta, explica la regla, dice qué debe hacer el ERP y trae casos de prueba calculados. Hay 26 en `knowledge/`; el índice está al final.
+**Qué es una ficha.** Cada tema legal está documentado en una ficha con código (por ejemplo, CPE-002 = ficha 002 de facturación electrónica). La ficha cita la norma exacta, explica la regla, dice qué debe hacer el ERP y trae casos de prueba calculados. Hay 26 en `knowledge/` y 14 planificadas; el estado de cada una está en `docs/registro-fichas.md` y el índice, al final. Para la estructura del repo, ver `README.md`.
 
-**Cómo se marca la confianza en un dato.** A = sale de la norma oficial; B = de una librería o fuente técnica reconocida; C = de una tesis; D/E = de prensa o blogs. [NV] = no verificado todavía contra la norma.
+**Cómo se marca la confianza en un dato.** A = norma oficial; B = documentación de un ERP adoptado; C = repositorio maduro (Greenter, OpenUBL); D = especialistas, usuarios y tesis de caso; E = fuente secundaria (prensa, blogs). [NV] = no verificado todavía contra la norma; [INFERENCIA] = conclusión propia que valida el contador.
 
 ## Glosario
 
@@ -80,7 +80,7 @@ Un ERP genérico hace ventas, compras, inventario, contabilidad y planilla. En P
 - **Competencia:**
   - **Odoo Enterprise** cubre CPE, GRE, PLE y kardex, pero su documentación no trata retenciones, percepciones, SIRE por API, pago masivo de detracciones ni planillas, y resuelve los anticipos con un rodeo manual.
   - **SAP Business One** depende de add-ons de partners. Según una tesis, maneja la detracción por proveedor y no por bien.
-  - Detalle en `research/industry-cases/` y `research/academic-research/`.
+  - Detalle en `research/casos-industria/` y `research/academico/`.
 
 ---
 
@@ -88,9 +88,23 @@ Un ERP genérico hace ventas, compras, inventario, contabilidad y planilla. En P
 
 La idea central: **separar un núcleo de cumplimiento peruano del resto del ERP.** El núcleo concentra todo lo que cambia con la norma y puede conectarse a cualquier base (Odoo Community, Odoo Enterprise o un producto propio).
 
-![Arquitectura de referencia: ERP, núcleo de cumplimiento y destinos externos](assets/arquitectura-nucleo-cumplimiento.svg)
-
-El ERP comunica eventos de negocio al núcleo; el núcleo resuelve tasas, valida y genera lo que piden SUNAT, el BCRP y los bancos. Si cambia la norma, cambia el núcleo, no el ERP.
+```
+┌────────────────────────── ERP (base elegida) ──────────────────────────┐
+│ Ventas · Compras · Inventario · Tesorería · Contabilidad · Planilla    │
+└───────────────┬────────────────────────────────────────────────────────┘
+                │ eventos de negocio (venta emitida, pago, cierre, planilla)
+┌───────────────▼──────────── Núcleo de cumplimiento Perú ───────────────┐
+│ 1. Parámetros con vigencia (UIT, RMV, IGV, tasas, primas, cronogramas) │
+│ 2. Catálogos y padrones versionados (SUNAT, ubigeo, RUC, agentes)      │
+│ 3. Motor de reglas: tasa por fecha + empresa + línea; régimen          │
+│ 4. Validador local (reglas del Excel SUNAT) antes de enviar            │
+│ 5. Generadores: UBL, SIRE, PLE, TXT detracciones, PLAME, AFPnet, bancos│
+│ 6. Cola de envíos con estados, tickets y reintentos idempotentes       │
+│ 7. Calendario: feriados, plazos, vencimientos por dígito de RUC        │
+└──────┬──────────────┬──────────────┬──────────────┬────────────────────┘
+       │ SOAP         │ REST OAuth2  │ REST         │ archivos
+   OSE / SUNAT     SIRE / GRE      BCRP (TC)    BN · bancos · PLAME · AFPnet
+```
 
 ### Integraciones por mecanismo
 
@@ -132,28 +146,29 @@ Son los 12 principios de la sección 3 del plan. Los cinco que más pesan:
 
 ## 4. Estado de cada módulo
 
-Siete de los doce módulos tienen el conocimiento suficiente para empezar a programar sus cálculos; tres solo para diseñarlos y dos están sin investigar.
+Resumen al 2026-12-08. La versión al día, con lo que bloquea cada módulo y su criterio de terminado, está en [`docs/matriz-modulos.md`](docs/matriz-modulos.md); si difieren, manda la matriz.
 
 | Estado | Qué significa |
 | --- | --- |
 | Listo para programar | Las fichas traen estructuras exactas, fórmulas y casos de prueba. Falta solo la validación del contador |
 | Listo para diseñar | Las fichas permiten escribir historias de usuario, pero faltan formatos o reglas exactas |
+| Incompleto | Hay fichas, pero falta un tema que el MVP necesita |
 | Sin investigar | No hay ficha todavía: hay que investigarlo antes de diseñar |
 
 | Módulo | Qué exige Perú | Fichas | Estado | Qué falta |
 | --- | --- | --- | --- | --- |
-| Ventas y facturación | Factura y boleta UBL, notas, baja, resumen, cuotas, anticipos, exportación; cambios 2027 | CPE-001 a 004 | Listo para programar | Confirmar tolerancias de redondeo |
-| Impuestos | Régimen, pago a cuenta, IGV mensual (formulario 621), prorrata, retenciones, IGV MYPE | TAX-001, 002, 003, 010, 011, 012 | Listo para programar | Percepciones en venta interna |
-| Activos fijos | Depreciación tributaria, doble libro, bienes de menor cuantía | AF-001 | Listo para programar | — |
+| Ventas y facturación | Factura y boleta UBL, notas, baja, resumen, cuotas, anticipos, exportación; cambios 2027 | CPE-001 a 004 | Listo para programar | Fijar el modo de redondeo (DEC-007; la tolerancia de SUNAT es ± 1,00, ya confirmada) y cargar los ajustes de validación del 1-1-2027 (CPE-001) |
+| Impuestos | Régimen, pago a cuenta, IGV mensual (formulario 621), prorrata, retenciones, IGV MYPE | TAX-001, 002, 003, 010, 011, 012 | Listo para programar, salvo percepciones | Percepciones en venta interna e importación (TAX-013); TAX-012 está incompleta |
+| Activos fijos | Depreciación tributaria, doble libro, bienes de menor cuantía | AF-001 | Listo para diseñar | Entidades y doble libro (contable y tributario) poco desarrollados |
 | Planilla | RMV, regímenes, gratificaciones, CTS, vacaciones, quinta, liquidación, aportes, PLAME, AFPnet | LAB-001 a 006 | Listo para programar | T-Registro y boleta de pago digital |
-| Libros electrónicos | SIRE y PLE (diario, mayor, caja, inventarios, activos, kardex) | ACC-001, 004, 005 | Listo para programar | Tablas del Anexo 3 del PLE |
-| Datos de referencia | Catálogos SUNAT, padrón RUC, agentes, ubigeo, dígito del RUC | REF-001 | Listo para programar | — |
-| Tesorería | Tipo de cambio SBS, detracciones en el Banco de la Nación, pagos masivos, ITF, CCI | TRE-001, TRE-002 | Listo para programar (TC y detracciones) | Formatos de bancos, ITF y CCI |
+| Libros electrónicos | SIRE y PLE (diario, mayor, caja, inventarios, activos, kardex) | ACC-001, 004, 005 | Listo para programar | Texto de la tabla 13 tras la RS 042-2018 (el resto del Anexo 3 ya está en local) |
+| Datos de referencia | Catálogos SUNAT, padrón RUC, agentes, ubigeo, dígito del RUC | REF-001 | Incompleto | Padrón RUC (REF-002) y ubigeo (REF-003) |
+| Tesorería | Tipo de cambio SBS, detracciones en el Banco de la Nación, pagos masivos, ITF, CCI | TRE-001, TRE-002 | Incompleto (TC y detracciones, listos para programar) | Formatos de bancos e ITF (TRE-003) y CCI (TRE-004) |
 | Compras | Crédito fiscal, anotación en el registro de compras, bancarización, detracción | TAX-003, TAX-001, ACC-004 | Listo para diseñar | Norma que activa el D. Leg. 1669 |
-| Contabilidad | PCGE, asientos tipo, diferencia de cambio, cierre, declaración anual, participación | ACC-002, ACC-003 | Listo para diseñar | PCGE 2019 oficial y tabla de equivalencias a 2026 |
-| Inventarios | Kardex según UIT, valuación, mermas y desmedros | ACC-001, ACC-005, INV-002 | Listo para diseñar | Costeo de importaciones |
-| Guía de remisión (GRE) | Guía electrónica de remitente y transportista | — | Sin investigar | Ficha completa |
-| Datos personales | Ley 29733: registro de bancos de datos, seguridad, plazos | — | Sin investigar | Ficha completa |
+| Contabilidad | PCGE, asientos tipo, diferencia de cambio, cierre, declaración anual, participación | ACC-002, ACC-003 | Listo para diseñar | Revisión contable del borrador de equivalencias 2019 → 2026 (`reference-data/pcge/`, DEC-008) |
+| Inventarios | Kardex según UIT, valuación, mermas y desmedros | ACC-001, ACC-005, INV-002 | Incompleto | Kárdex (INV-001) y costeo de importaciones (IMP-001) |
+| Guía de remisión (GRE) | Guía electrónica de remitente y transportista | — | Sin investigar | Ficha completa (PE-GRE-001) |
+| Datos personales | Ley 29733: registro de bancos de datos, seguridad, plazos | — | Sin investigar | Ficha completa (PE-DAT-001) |
 
 ---
 
@@ -188,7 +203,7 @@ La vigilancia de estos cambios se registra en `regulations/changelog.md`. Próxi
 
 Las opciones A, B y C pueden delegar el envío de CPE a un OSE o PSE con API (costo recurrente por cliente).
 
-**Recomendación:** empezar por el **núcleo de cumplimiento** de la sección 3, que sirve con A, B o C, y decidir la base con un cliente piloto concreto. Detalle en `research/contraste/preparacion-tecnica.md`.
+**Recomendación:** empezar por el **núcleo de cumplimiento** de la sección 3, que sirve con A, B o C, y decidir la base con un cliente piloto concreto. Detalle en `research/auditorias/preparacion-tecnica.md`.
 
 ---
 
@@ -196,9 +211,9 @@ Las opciones A, B y C pueden delegar el envío de CPE a un OSE o PSE con API (co
 
 | Fase | Qué se hace | Entregables | Depende de |
 |---|---|---|---|
-| **0. Decisiones** | La dirección define cliente piloto, plataforma, contador aliado, canal de emisión y horas | Acta de decisiones | — |
-| **1. Validación** | El contador revisa las 26 fichas, empezando por CPE, TAX y LAB, y resuelve las preguntas abiertas | Fichas en estado `validado-especialista` | Fase 0 (contador) |
-| **2. Producto** | Mapa de procesos del cliente piloto; backlog del MVP (10–20 historias que citan fichas); qué queda fuera | Visión, backlog, alcance | Fase 0 |
+| **0. Decisiones** | Sagar define cliente piloto, plataforma, contador aliado, canal de emisión y horas | Acta de decisiones | — |
+| **1. Validación** | El contador revisa las 26 fichas, empezando por CPE, TAX y LAB, y resuelve las preguntas abiertas | Fichas en estado `validada` | Fase 0 (contador) |
+| **2. Producto** | Mapa de procesos del cliente piloto; backlog del MVP (10–20 historias que citan fichas); qué queda fuera | Visión, backlog, `docs/alcance-mvp.md` | Fase 0 |
 | **3. Datos de referencia** | Carpeta `reference-data/` con parámetros con vigencia, catálogos y padrones de ejemplo | Datos versionados con norma | Descargas manuales (sección 9) |
 | **4. Arquitectura** | 8 ADR: plataforma, modelo de vigencia, multiempresa, motor de reglas, colas, canal CPE, custodia de certificados y credenciales SOL, ingesta de datos | ADR + diagrama de contexto + modelo lógico v0 | Fases 0 y 2 |
 | **5. Calidad** | Los casos de prueba de las fichas, pasados a fixtures ejecutables con datos sintéticos | Suite de pruebas regulatorias | Fases 1 y 3 |
@@ -226,43 +241,43 @@ Las opciones A, B y C pueden delegar el envío de CPE a un OSE o PSE con API (co
 
 ## 9. Lo que falta
 
-**Temas sin ficha**, en orden de prioridad para un MVP:
-1. GRE completa.
-2. Percepciones en venta interna.
-3. Formatos de pagos bancarios, ITF y CCI.
-4. Costeo de importaciones (DAM).
-5. T-Registro y boleta de pago digital.
-6. Ley 29733 aplicada al ERP.
+**Temas sin ficha**, en orden de prioridad para un MVP (IDs y prioridad en `docs/registro-fichas.md`):
+1. GRE completa (PE-GRE-001).
+2. Bancarización en cuentas por pagar (PE-TAX-014) y pagos masivos por banco (PE-TRE-003).
+3. Padrón RUC local (PE-REF-002).
+4. Ley 29733 aplicada al ERP (PE-DAT-001).
+5. Percepciones en venta interna e importación (PE-TAX-013).
+6. Kárdex (PE-INV-001) y costeo de importaciones (PE-IMP-001).
+7. T-Registro y boleta de pago digital (PE-LAB-007).
 
 **Descargas manuales pendientes** (`sources/urls-manual.txt`):
-- El Excel de validaciones CPE.
-- Las guías UBL.
-- El manual de GRE.
-- El PCGE 2019.
+- Las guías UBL (aportan poco: manda el Excel de validaciones, que ya está en local).
+- El manual de GRE y el Excel de validaciones GRE.
 - Las tablas de la SBS.
-- El Anexo 3 del PLE.
 - El ubigeo del INEI.
 - El reglamento del RMT.
 
-**Puntos [NV] más sensibles:**
-- Tolerancias de redondeo del CPE.
-- Tasa vigente del ICBPER.
-- La RS que activa el D. Leg. 1669.
-- Las tablas del PLE.
-- La equivalencia de cuentas del PCGE 2019 → 2026.
+Ya obtenidos el 2026-12-08: Excel de validaciones CPE (v25-11-2026), PCGE 2019, Anexo 3 del PLE y anexo de la RSNATI 039-2023.
 
-Cada ficha lista los suyos en "Preguntas abiertas".
+**Puntos [NV] más sensibles:**
+- La RS que activa el D. Leg. 1669.
+- Tasa vigente del ICBPER.
+- Texto de la tabla 13 del PLE tras la RS 042-2018.
+
+Resueltos el 2026-12-08: tolerancias de redondeo del CPE (± 1,00), tablas 5, 6, 10, 12 y 14 del PLE, y la tabla de equivalencias PCGE (borrador en `reference-data/pcge/`, pendiente del contador). Cada ficha lista los suyos en "Preguntas abiertas".
 
 ---
 
-## 10. Decisiones pendientes
+## 10. Decisiones para Sagar
 
-1. Cliente piloto o segmento (régimen y tramo de ingresos).
-2. Plataforma: A, B o C.
-3. Contador aliado y horas de validación.
-4. Canal de emisión de CPE: directo, OSE o PSE.
-5. Repositorio `erp-engineering-peru`: dónde se aloja y con qué `.gitignore`, para no versionar PDF, padrones ni repos clonados.
-6. Horas semanales asignadas.
+Las decisiones, con responsable y lo que bloquean, están en [`docs/decisiones/backlog-decisiones.md`](docs/decisiones/backlog-decisiones.md). Las de Sagar:
+
+1. Cliente piloto o segmento (DEC-001).
+2. Plataforma: A, B o C (DEC-002).
+3. Canal de emisión de CPE: directo, OSE o PSE (DEC-003).
+4. Contador aliado y horas de validación (DEC-004).
+5. Alcance del MVP, incluidos los procesos genéricos (DEC-005).
+6. Repositorio de código y qué no se versiona (DEC-006).
 
 ---
 
@@ -280,7 +295,8 @@ Cada ficha lista los suyos en "Preguntas abiertas".
 
 **Documentos de apoyo:**
 - [Plan de investigación](plan-investigacion-erp-peru.md).
-- [Informe de mercado](reports/Conocimiento%20ERP%20mercado%20peruano.md).
+- [Informe de mercado](research/informes/conocimiento-erp-mercado-peruano/informe.md).
 - [Vigilancia normativa](regulations/changelog.md).
-- [Contraste: cobertura, preparación técnica y auditoría](research/contraste/).
+- [Auditorías de las fichas](research/auditorias/) (las del 2026-12-04 son históricas).
+- [Registro de fichas](docs/registro-fichas.md), [matriz de módulos](docs/matriz-modulos.md) y [decisiones](docs/decisiones/backlog-decisiones.md).
 - Tesis y benchmark en `research/`.

@@ -161,6 +161,11 @@ Códigos PCGE 2026 (sources/texto/pcge-2026-catalogo.txt), iguales en 2019. La R
 10. **Proveedor que acumula.** IGV del mes S/ 100; retenciones recibidas S/ 354 → aplica S/ 100 y arrastra **S/ 254**. Tras 3 periodos consecutivos con saldo puede pedir devolución.
 11. **Agente excluido.** La empresa figura en el Anexo 2 de la RS 000367-2025 → no retiene en pagos desde el 1-2-2026.
 
+**Casos negativos** (errores encontrados en repos externos, ver `sources/repos/README.md`; el ERP debe pasarlos):
+
+12. **Base con IGV, no sin IGV.** Factura de S/ 11 800 (valor S/ 10 000 + IGV S/ 1 800), pago total → **S/ 354,00**. Un cálculo sobre el valor sin IGV daría S/ 300,00: es incorrecto (la base es el importe de la operación con IGV, RS 037-2002, art. 1 e).
+13. **Umbral en soles.** Factura de US$ 200 con TC SBS 3,700 = S/ 740 → supera S/ 700 → retención **S/ 22,20**. Comparar US$ 200 contra 700 (sin convertir) dejaría de retener: es incorrecto.
+
 ## Preguntas abiertas para el especialista
 
 - Regla de redondeo del importe retenido (¿2 decimales en cada pago o por comprobante?).

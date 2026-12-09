@@ -12,7 +12,7 @@ normas:
   - Reglamento de Comprobantes de Pago, RS 007-99/SUNAT (RCP) [NV: texto no descargado]
 vigente_desde: 2023-01-06
 vigente_hasta: 2026-12-31   # varias reglas cambian el 2027-01-01 (ver PE-CPE-001)
-fecha_verificacion: 2026-12-04
+fecha_verificacion: 2026-12-08
 nivel_evidencia: A (plazos, forma de pago, OSE) / B (estructura XML, catálogos y códigos de error tomados de Greenter)
 estado: borrador
 validado_por: null
@@ -21,12 +21,13 @@ fuente_local:
   - sources/oficial/cpe-vigente/rs-000003-2023.pdf
   - sources/oficial/cpe-vigente/rs-117-2017.pdf
   - sources/oficial/cpe-vigente/rs-239-2018.pdf
+  - sources/oficial/cpe-vigente/cpe-ajustes-validaciones-v20261125.xlsx → sources/texto/cpe-ajustes-validaciones-v20261125.tsv (Excel oficial de validaciones de SUNAT, versión 25-11-2026; nivel A)
   - sources/repos/thegreenter_sunat-catalog/resources/cpe/ (catálogos y códigos de retorno del Excel de SUNAT del 26-08-2026)
   - sources/repos/thegreenter_xml/src/Xml/Templates/invoice2.1.xml.twig
 relacionadas: [PE-CPE-001, PE-CPE-003, PE-CPE-004, PE-TRE-002]
 ---
 
-> **Sobre las fuentes.** Las resoluciones están en `sources/oficial/cpe-vigente/` y su texto en `sources/texto/cpe-vigente-*.txt`. La RS 097-2012 y la RS 300-2014 descargadas son escaneos sin capa de texto, así que no se pudieron leer. Los catálogos y los códigos de error vienen de `greenter/sunat-catalog`, que los genera a partir del Excel "Reglas de validación 26.08.2026" de SUNAT (sha256 en `resources/cpe/source.php`). Son **nivel B**: una fuente secundaria fiel al Excel, pero no es la norma. El Excel original y las guías de elaboración UBL 2.1 están en `cpe.sunat.gob.pe`, que responde **403** a la descarga automática. Quedan pendientes de descarga manual (ver `sources/urls-manual.txt`).
+> **Sobre las fuentes.** Las resoluciones están en `sources/oficial/cpe-vigente/` y su texto en `sources/texto/cpe-vigente-*.txt`. La RS 097-2012 y la RS 300-2014 descargadas son escaneos sin capa de texto, así que no se pudieron leer. Los catálogos y los códigos de error vienen de `greenter/sunat-catalog`, que los genera a partir del Excel "Reglas de validación 26.08.2026" de SUNAT (sha256 en `resources/cpe/source.php`). Son **nivel C** (repositorio maduro): fieles al Excel, pero no son la norma. El Excel original **v25-11-2026** ya está en local (`sources/oficial/cpe-vigente/cpe-ajustes-validaciones-v20261125.xlsx`) y es más nuevo que el que usa Greenter. Las guías de elaboración UBL 2.1 (factura, boleta, NC, ND) son la **versión 1.0 de mayo de 2017**, sin reediciones; SUNAT no publicó guías nuevas para la RS 000048-2026 y los cambios van en el anexo de esa norma y en el Excel. Siguen pendientes de descarga manual porque `cpe.sunat.gob.pe` responde **403** (ver `sources/urls-manual.txt`). Lo que manda en la práctica es el Excel, no la guía.
 
 ## Definición funcional
 
@@ -117,7 +118,7 @@ Fuente: `invoice2.1.xml.twig` de Greenter (nivel B) contrastado con los códigos
 | Total con impuestos | `cbc:TaxInclusiveAmount` | |
 | Descuentos y cargos globales que no afectan la base | `cbc:AllowanceTotalAmount`, `cbc:ChargeTotalAmount` | 3086 y 3087 |
 | Anticipos | `cbc:PrepaidAmount` | 4044 |
-| Redondeo | `cbc:PayableRoundingAmount` | Tope permitido: 3229 / 3303 **[NV: valor exacto]** |
+| Redondeo | `cbc:PayableRoundingAmount` | Valor absoluto ≤ 1,00; si es mayor, error 3303 (Excel 25-11-2026, hoja Factura2_0, campo 56) |
 | Importe total | `cbc:PayableAmount` | = valores de venta + tributos + cargos − descuentos que no afectan la base (2519) |
 | Subtotales por tributo | `TaxSubtotal` 1000, 1016, 2000, 7152, 9995, 9996, 9997, 9998, 9999 | Cada total debe ser la suma de sus líneas: 3038 IGV, 3039 gravadas, 3040 exportación, 3041 inafectas, 3042 exoneradas, 3057 gratuitas, 3112 IGV gratuito, 3306 ICBPER, 3048 ISC |
 
@@ -224,7 +225,7 @@ Norma: RS 193-2020, art. 2.1 (texto para SEE-SOL) y art. 3.3 (modifica el anexo 
   - si hay descuento global por anticipo, debe haber total de anticipos y viceversa (3282, 3287, 3220);
   - el RUC emisor del anticipo tiene `schemeID` 6 (2520);
   - los identificadores de pago no se repiten (3212, 3215).
-- **[NV]** Falta la relación exacta entre `TaxInclusiveAmount`, `PrepaidAmount` y `PayableAmount` en la factura final: confirmarla con la guía de elaboración UBL 2.1 de SUNAT antes de programar. El caso 6 da la aritmética económica.
+- Relación en la factura final (Excel v25-11-2026, **ERR-3280**, tolerancia ±1): `PayableAmount` = `TaxInclusiveAmount` (total precio de venta) + `ChargeTotalAmount` (cargos que no afectan la base) − `AllowanceTotalAmount` (descuentos que no afectan la base) − `PrepaidAmount` (total anticipos) + `PayableRoundingAmount`. `PrepaidAmount` debe igualar la suma de los anticipos (**ERR-2509**), y si hay descuentos globales por anticipo (códigos 04, 05, 06 o 20) tiene que existir y ser mayor que cero (**ERR-3282**). El caso 6 da la aritmética económica.
 
 ## Exportación
 
@@ -248,11 +249,13 @@ Norma: RS 193-2020, art. 2.1 (texto para SEE-SOL) y art. 3.3 (modifica el anexo 
   1. Calcular por línea: base = redondear(cantidad × valor unitario, 2) e IGV = redondear(base × 0.18, 2).
   2. Totales = suma de las líneas redondeadas.
   3. Comprobar que el IGV total difiere de redondear(total de bases × 0.18, 2) en menos de 1.00.
-- **Tolerancia SUNAT:** el Excel aplica márgenes de ± 1.00 en varias validaciones de líneas y totales (p. ej. 3270, 3271, 4232) **[NV: conocimiento general, no verificado en el Excel]**.
+- **Tolerancia SUNAT: ± 1,00**, confirmada en el Excel del 25-11-2026 (hoja Factura2_0). Son **errores** si se exceden: precio unitario (3270), valor de venta por ítem (3271), IGV de línea (3103), ISC (3108), otros tributos (3109), totales por tipo de operación (3273-3277), total valor de venta (3278), subtotal (3279), importe total (3280), cargos y descuentos (3290, 3300, 3301), IGV total (3291) y sumatorias de tributos (3292, 3294). El ICBPER total (3306) se compara **sin tolerancia**.
+- Desde el 1-1-2027, la tolerancia del IGV en el **resumen diario** (OBS-4019) se reduce a **1 sol** y se calcula con la tasa declarada (Excel, Control de Cambios, 25-11-2026).
   - La 4232 es una observación (≥ 4000): no rechaza.
   - Las 3xxx son rechazos (rango 2000–3999, según `ReturnCodeType.php` de sunat-catalog).
+- **Modo de redondeo (pendiente de decisión):** los casos de esta ficha usan la mitad hacia arriba. OpenUBL (`xhandler-rust/xhandler/src/xbuilder/renderer/mod.rs`) calcula con precisión completa y redondea una sola vez al escribir el XML con `rust_decimal::round_dp`, que aplica **redondeo bancario** (mitad al par): 10,125 da 10,12 y no 10,13. Ninguna fuente local dice qué modo usa el validador de SUNAT **[NV]**. El ERP debe fijar un solo modo y probarlo en beta con importes terminados en 5 en la tercera decimal.
 - **Precio unitario con IGV:** se redondea a 2 decimales; no se recalcula la línea desde ese precio (caso 1, línea B).
-- **Redondeo del importe total** (`PayableRoundingAmount`): admitido con tope (3229, 3303) **[NV: valor del tope]**. Útil en boletas al contado en efectivo.
+- **Redondeo del importe total** (`PayableRoundingAmount`): admitido con valor absoluto de hasta **1,00** (3303). Útil en boletas al contado en efectivo.
 
 ## Excepciones
 
@@ -277,13 +280,13 @@ Norma: RS 193-2020, art. 2.1 (texto para SEE-SOL) y art. 3.3 (modifica el anexo 
 
 Envío por SOAP (`sendBill`) a SUNAT, a un OSE o mediante un PSE; el resumen diario por `sendSummary` con ticket. Ver PE-CPE-004 y PE-CPE-003.
 
-## Impacto contable (cuentas PCGE 2019; equivalencia con PCGE 2026 **[NV]**: el catálogo 2026 no está en texto local)
+## Impacto contable (cuentas PCGE 2019; equivalencia con PCGE 2026 **[NV]**)
 
 | Operación | Debe | Haber |
 |---|---|---|
 | Venta gravada (factura o boleta) | 1212 Emitidas en cartera (total) | 70xx Ventas (base), 40111 IGV – Cuenta propia (IGV) |
 | ICBPER cobrado | 1212 | 4018x Otros impuestos (ICBPER) **[NV: subcuenta]** |
-| ISC cobrado | 1212 | 40121 ISC **[NV]** |
+| ISC cobrado | 1212 | 4012 Impuesto selectivo al consumo |
 | Exportación | 1212 (moneda extranjera) | 70xx (subcuenta de exterior) |
 | Descuento global que afecta la base (02) | Se registra neto: menor 70 y menor 40111 | |
 | Descuento que no afecta la base (03) | 1212 menor; si es financiero, 675 Descuentos concedidos por pronto pago | |
@@ -291,7 +294,7 @@ Envío por SOAP (`sendBill`) a SUNAT, a un OSE o mediante un PSE; el resumen dia
 | Aplicación del anticipo en la factura final | 122 (base del anticipo) + 1212 por el saldo | 70xx (base total), 40111 (IGV del saldo) |
 | Transferencia gratuita o retiro gravado (11–16) | 6411 IGV y selectivo (IGV asumido) | 40111 |
 | Costo del bien retirado o bonificado | 659x / 69x según política | 20x Mercaderías |
-| Detracción: el cliente deposita en la cuenta BN del emisor | 1071 Fondos sujetos a restricción (BN detracciones) **[NV: subcuenta]** | 1212 |
+| Detracción: el cliente deposita en la cuenta BN del emisor | 1042 Cuentas corrientes para fines específicos (BN detracciones; PCGE 2019, cuenta 104; igual que PE-ACC-002) | 1212 |
 | Percepción cobrada (agente) | 1212 | 40113 IGV – Régimen de percepciones |
 
 ## Casos de prueba (datos sintéticos; IGV 18 %, redondeo a 2 decimales con media hacia arriba)
@@ -333,9 +336,9 @@ Envío por SOAP (`sendBill`) a SUNAT, a un OSE o mediante un PSE; el resumen dia
 
 ## Preguntas abiertas para el especialista
 
-1. ¿Cuáles son las tolerancias exactas (± 1.00 u otras) y qué validaciones son error u observación? Hay que descargar a mano el Excel de validaciones de `cpe.sunat.gob.pe` (bloqueado con 403).
+1. Resuelto el 2026-12-08: ± 1,00 (ver Redondeos y tolerancias). Con ese margen, la diferencia entre redondeo bancario y mitad hacia arriba (máximo 0,01 por importe) no provoca rechazo; aun así hay que fijar un solo modo.
 2. Factura final con anticipo: ¿`PayableAmount` = `TaxInclusiveAmount` − `PrepaidAmount`, o el descuento 04 ya lo neutraliza?
-3. ¿Cuál es el tope vigente de `PayableRoundingAmount`?
+3. Resuelto el 2026-12-08: valor absoluto ≤ 1,00 (3303).
 4. ¿Qué tasa de ICBPER rige hoy y cuál es la norma que la fija?
 5. ¿Qué código de documento se usa en una boleta anónima menor de S/ 700?
 6. ¿Cuál es el plazo de la boleta en SEE-Del según el texto vigente de la RS 097-2012, art. 12.2? El PDF es un escaneo.

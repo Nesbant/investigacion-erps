@@ -2,6 +2,7 @@ cpe-manual-consulta-integrada-v2.pdf https://cpe.sunat.gob.pe/sites/default/file
 cpe-manual-servicios-gre.pdf https://cpe.sunat.gob.pe/sites/default/files/inline-files/Manual_Servicios_GRE%20(1).pdf
 sire-manual-api-ventas-v32.pdf https://cpe.sunat.gob.pe/sites/default/files/2026-10/Manual%20de%20servicios%20Web%20Api%20-%20SIRE_Ventas%20v32.pdf
 sire-manual-api-compras-v29.pdf https://cpe.sunat.gob.pe/sites/default/files/2026-10/Manual%20de%20servicios%20Web%20Api%20-%20SIRE_Compras%20v29.pdf
+# OBTENIDO 2026-12-08 → oficial/cpe-vigente/cpe-ajustes-validaciones-v20261125.xlsx
 cpe-excel-reglas-validacion.xlsx https://cpe.sunat.gob.pe/guias-y-manuales
 gre-excel-reglas-validacion.xlsx https://cpe.sunat.gob.pe/guias-y-manuales
 padron-ose-pse.pdf https://cpe.sunat.gob.pe
@@ -13,6 +14,15 @@ ds-016-2024-jus.pdf https://www.gob.pe/institucion/anpd/normas-legales/6554453-1
 cpe-estructura-de-archivos.htm https://cpe.sunat.gob.pe/estructura-de-archivos (403 Cloudflare 2026-12-04; estructuras vigentes de nombres RVIE/RCE)
 ple-nomenclatura-libros-electronicos.pdf https://www.gob.pe/institucion/sunat/informes-publicaciones/356705-nomenclatura-de-libros-electronico (418 2026-12-04)
 ple-anexo2-estructuras-vigente.pdf https://www.sunat.gob.pe/legislacion/superin/2009/ (anexos 1-3 de la RS 286-2009 consolidados; ruta no ubicada)
+# OBTENIDO 2026-12-08 → oficial/ple/ple-anexo3-tablas.xls (versión 2015; no hay consolidado posterior)
 ple-anexo3-tablas-vigente.pdf https://emprender.sunat.gob.pe/comprobantes-libros/registros-libros-electronicos/programa-libros-electronicos-ple (tablas 5, 6, 10, 12 vigentes)
+# Guías UBL (cpe.sunat.gob.pe da 403; URLs tomadas de orientacion.sunat.gob.pe/11-guias-y-manuales, no verificadas)
+cpe-guia-ubl21-factura.pdf https://cpe.sunat.gob.pe/sites/default/files/inline-files/guia%2Bxml%2Bfactura%2Bversion%202-1%2B1%2B0%20%282%29_0%20%282%29.pdf
+cpe-guia-ubl21-boleta.pdf https://cpe.sunat.gob.pe/sites/default/files/inline-files/guia%2Bxml%2Bboleta%2Bversion%202-1%2B1%2B0_0_0%20%282%29.pdf
+cpe-guia-ubl21-nota-credito.pdf http://cpe.sunat.gob.pe/sites/default/files/inline-files/guia%2Bxml%2Bnota%20de%20cr%C3%A9dito%2Bversion%202-1%2B1%2B0_0_0.pdf
+cpe-guia-ubl21-nota-debito.pdf http://cpe.sunat.gob.pe/sites/default/files/inline-images/Guia%2BXML%2BNota%20de%20D%C3%A9bito%2Bversion%202-1%2B1%2B0_0.pdf
+cpe-guia-ubl20-resumen-diario.pdf http://cpe.sunat.gob.pe/sites/default/files/inline-files/GUIA_Resumen_de_Boletas_11-01-2018%20%282%29_2_0.pdf
+cpe-xsd-ubl21.zip https://cpe.sunat.gob.pe/sites/default/files/inline-files/2.1.zip
+cpe-anexo-rs-000048-2026.pdf https://www.sunat.gob.pe/legislacion/superin/2026/anexo-000048-2026.pdf (www.sunat.gob.pe sí descarga)
 inei-ubigeo-vigente.xlsx https://www.inei.gob.pe (catálogo de ubigeos INEI con fecha de corte)
 padron-agentes-percepcion.zip https://www.sunat.gob.pe/descarga/ (ruta oficial no confirmada)

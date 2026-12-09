@@ -10,7 +10,7 @@ normas:
   - TUO LIR, art. 61 a); Reglamento LIGV, art. 3 num. 3 y art. 5 num. 17
 vigente_desde: 2019-01-01
 vigente_hasta: 2027-12-31        # PCGE 2019; el PCGE 2026 rige desde 2028-01-01
-fecha_verificacion: 2026-12-04
+fecha_verificacion: 2026-12-08
 nivel_evidencia: A
 estado: borrador
 validado_por: null
@@ -19,8 +19,8 @@ fuente_local:
   - sources/oficial/contable/pcge-2026.pdf → sources/texto/pcge-2026-catalogo.txt (catálogo, 203 págs., gob.pe)
   - sources/oficial/tributario/rligv-cap2.pdf → sources/texto/rligv-cap2.txt
   - sources/oficial/tributario/rligv-cap4.htm → sources/texto/rligv-cap4.txt
-pendiente_descarga_manual:
-  - PCGE 2019 (https://www.mef.gob.pe/contenidos/conta_publ/pcge/PCGE_2019.pdf): mef.gob.pe responde con desafío anti-bot (Incapsula). No se evadió.
+  - sources/oficial/contable/pcge-2019.pdf → sources/texto/pcge-2019.txt (PCGE Modificado 2019, MEF; descargado a mano el 2026-12-08)
+  - sources/repos/odoo_l10n_pe/addons/l10n_pe/data/template/account.account-pe.csv (implementación del PCGE 2019 en Odoo; solo como referencia de cómo lo resolvieron otros)
 ---
 
 ## Definición funcional
@@ -46,7 +46,7 @@ Texto del catálogo 2026, cap. I, num. 3 (el documento dice que mantiene la estr
 | Subdivisionaria | 5 | Método de medición o mayor detalle (p. ej. 40111 IGV cuenta propia) |
 
 - Prescripción mínima: 3 dígitos, salvo la cuenta 40 (4 dígitos); algunas cuentas llegan a 5 dígitos (catálogo 2026, cap. IV-C). La empresa puede abrir más niveles.
-- **Elemento 0 (cuentas de orden):** el catálogo 2026 no lo define (no aparece en el texto). Si el PCGE 2019 lo incluía no se pudo comprobar sin el PDF de 2019. **[NV]** Diseño: permitir cuentas 0x como cuentas de control fuera del balance, sin que entren en los estados financieros.
+- **Elemento 0 (cuentas de orden):** el catálogo 2026 no lo define (no aparece en el texto). El PCGE 2019 sí lo tenía: 01 Bienes y valores entregados, 02 Derechos sobre instrumentos financieros, 03 Otras cuentas de orden deudoras, … 09 Contrapartida de cuentas de orden acreedoras (PCGE 2019 oficial, `sources/texto/pcge-2019.txt`). Diseño: permitir cuentas 0x como cuentas de control fuera del balance, sin que entren en los estados financieros.
 - **Elemento 8 (2026):** 80 Margen comercial, 81 Producción, 82 Valor agregado, 83 Excedente bruto de explotación, 84 Resultado de operación, 85 Resultado antes de impuesto a las ganancias y financiamiento (probablemente nueva por la NIIF 18 **[INFERENCIA]**), 86 Resultado antes de impuesto, 88 Impuesto a las ganancias (881 corriente, 882 diferido, 883 diferencia de cambio), 89 Determinación del resultado (891 utilidad, 892 pérdida). El elemento sirve para la información que se reporta al INEI (catálogo 2026, introducción al elemento 8).
 
 ## Por naturaleza y por destino (elemento 9 y cuenta 79)
@@ -59,7 +59,7 @@ Texto del catálogo 2026, cap. I, num. 3 (el documento dice que mantiene la estr
 
 | | PCGE 2019 | PCGE 2026 |
 |---|---|---|
-| Elemento 9 | Contabilidad analítica de explotación: costos de producción y gastos por función; las cuentas 90-99 las define cada empresa **[NV, por práctica]** | **Gastos por categoría (NIIF 18):** 91 Gastos de operación, 92 Gastos de inversión, 93 Gastos de financiamiento (catálogo 2026, elemento 9) |
+| Elemento 9 | Contabilidad analítica de explotación: costos de producción y gastos por función; elemento 9 "Contabilidad analítica de explotación: costos de producción y gastos por función"; las cuentas 90-99 las define cada empresa (PCGE 2019 oficial, `sources/texto/pcge-2019.txt`) | **Gastos por categoría (NIIF 18):** 91 Gastos de operación, 92 Gastos de inversión, 93 Gastos de financiamiento (catálogo 2026, elemento 9) |
 
 **Cuándo se usa el destino:**
 
@@ -81,7 +81,7 @@ Diseño: cada cuenta de gasto del elemento 6 lleva una **regla de destino** (cue
 
 ## Asientos tipo del ERP (montos en S/, datos sintéticos)
 
-Códigos PCGE 2026 tomados del catálogo (sources/texto/pcge-2026-catalogo.txt). Los códigos PCGE 2019 se ponen como referencia de práctica y quedan **[NV]** hasta revisar el PDF de 2019.
+Códigos PCGE 2026 tomados del catálogo (sources/texto/pcge-2026-catalogo.txt). Los códigos PCGE 2019 están contrastados con el PCGE 2019 oficial, `sources/texto/pcge-2019.txt`. **Errata del PDF 2019:** bajo la 7012 "Mercaderías – venta local" repite las subdivisionarias 70111/70112 de la 7011; lo coherente es 70121/70122, que es lo que usan Odoo y el PCGE 2026.
 
 ### A1. Venta de mercadería con IGV
 
@@ -111,7 +111,7 @@ Valor 8 000; IGV 1 440; total 9 440.
 
 - El traslado 20/61 se hace "de manera simultánea" a la compra (comentarios de la cuenta 60, 2026).
 - Al cierre, el saldo de la 691 se transfiere a la 611 y los de la 692-694 a la 71 (comentarios de la cuenta 69, 2026). Así la 61 neta muestra el consumo para el estado por naturaleza.
-- El catálogo 2026 tiene **1673 IGV por acreditar en compras**, que se traslada a la 4011 cuando se compensa (comentarios de la cuenta 16, 2026). Sirve para el IGV aún no utilizable: comprobante no anotado en el RCE o crédito sujeto a prorrata. **[INFERENCIA]** Si el PCGE 2019 ya la tenía: **[NV]**.
+- El catálogo 2026 tiene **1673 IGV por acreditar en compras**, que se traslada a la 4011 cuando se compensa (comentarios de la cuenta 16, 2026). Sirve para el IGV aún no utilizable: comprobante no anotado en el RCE o crédito sujeto a prorrata. **[INFERENCIA]** El PCGE 2019 ya la tenía (PCGE 2019 oficial, `sources/texto/pcge-2019.txt`).
 - Compras en tránsito o importaciones: 6011 contra la 28 Inventarios por recibir y luego 28 → 20 (dinámica de la 28, no releída a detalle). **[NV]**
 
 ### A3. Compra de servicio con IGV y detracción (comprador)
@@ -129,11 +129,11 @@ Mantenimiento de equipos: valor 5 000; IGV 900; total 5 900. Detracción con el 
 | | 1041 Cuentas corrientes operativas | | 708,00 |
 | Pago del saldo | 4212 | 5 192,00 | |
 | | 1041 | | 5 192,00 |
-| **Totales** | | **11 800,00** | **11 800,00** |
+| **Totales** | | **16 800,00** | **16 800,00** |
 
 Comprobación: 708 + 5 192 = 5 900. El crédito fiscal del IGV depende de la constancia de depósito; ver [[PE-TRE-002]].
 
-**Lado del proveedor:** cuando el comprador deposita, el proveedor registra el ingreso en su cuenta de detracciones: D **1042 Cuentas corrientes para fines específicos** 708 / C 1212 708. El catálogo 2026 menciona expresamente las "cuentas específicas para el pago de detracciones" en la subcuenta 104 (sources/texto/pcge-2026-catalogo.txt, cuenta 10). Con el PCGE 2019 la práctica varía (1042 o 107). **[NV]**
+**Lado del proveedor:** cuando el comprador deposita, el proveedor registra el ingreso en su cuenta de detracciones: D **1042 Cuentas corrientes para fines específicos** 708 / C 1212 708. El catálogo 2026 menciona expresamente las "cuentas específicas para el pago de detracciones" en la subcuenta 104 (sources/texto/pcge-2026-catalogo.txt, cuenta 10). El PCGE 2019 también tenía la 1042 "Cuentas corrientes para fines específicos" (PCGE 2019 oficial, `sources/texto/pcge-2019.txt`): usar la 1042 en ambos planes.
 
 ### A4. Planilla mensual
 
@@ -144,7 +144,7 @@ Trabajador A en AFP con comisión sobre saldo: aporte 10 % = 500,00; prima 1,37 
 | 6211 Sueldos y salarios | 6211 | 10 000,00 | |
 | 40173 Renta de quinta categoría | 40173 | | 200,00 |
 | 4032 ONP | 4032 | | 650,00 |
-| **417 Administradoras de fondos de pensiones** | **407** **[NV]** | | 568,50 |
+| 417 Administradoras de fondos de pensiones | 417 | | 568,50 |
 | 4111 Sueldos y salarios por pagar | 4111 | | 8 581,50 |
 | 6271 Régimen de prestaciones de salud | 6271 | 900,00 | |
 | 4031 ESSALUD | 4031 | | 900,00 |
@@ -152,7 +152,7 @@ Trabajador A en AFP con comisión sobre saldo: aporte 10 % = 500,00; prima 1,37 
 
 Comprobación: 10 000 − 200 − 650 − 568,50 = 8 581,50.
 
-- **Cambio de código en 2026:** la deuda con las AFP pasa a la **417**, dentro de la cuenta 41. El catálogo dice que los pasivos con las AFP se reconocen en la 41 y los de las EPS en cuentas por pagar comerciales (comentarios de la cuenta 40, 2026). Si la 407 de 2019 queda libre o cambia de uso en 2026: el catálogo 2026 no tiene subcuenta 407 en la cuenta 40.
+- **AFP en la 417 en ambos planes:** el catálogo 2026 dice que los pasivos con las AFP se reconocen en la 41 y los de las EPS en cuentas por pagar comerciales (comentarios de la cuenta 40, 2026). El PCGE 2019 ya usaba la 417 y su cuenta 40 no tiene subcuenta 407 (PCGE 2019 oficial, `sources/texto/pcge-2019.txt`, catálogo). La **407 "Administradoras de fondos de pensiones" era del PCGE 2010**: aparece solo en la columna 2010 del Anexo III "Cuadro comparativo PCGE 2010 - 2019". Si un cliente todavía usa la 407, viene de un plan anterior a 2019.
 - CTS: 6291 / 4151. Gratificaciones: 6214 / 4114. Vacaciones: 6215 / 4115 (códigos 2026).
 - Destino: 9x / 791 por el total de las cuentas 62 según el centro de costo del trabajador.
 
@@ -168,18 +168,20 @@ Laptop de [[PE-AF-001]]: 4 800 × 25 % / 12 = 100,00 al mes.
 | 791 Cargas imputables | | 100,00 |
 | **Totales** | **200,00** | **200,00** |
 
-En el PCGE 2019 la práctica es 6814 / 3953 **[NV]**. El catálogo 2026 no tiene una subdivisionaria propia para equipos de procesamiento de datos; van en "equipos diversos" o en una sub-subdivisionaria de la empresa. La diferencia entre la depreciación contable y la tributaria va al libro tributario de [[PE-AF-001]] y a la DJ anual ([[PE-ACC-003]]).
+En el PCGE 2019 los códigos son **68415** Depreciación de PPE – costo – equipos diversos / **39527** Depreciación acumulada – costo – equipos diversos (PCGE 2019 oficial, `sources/texto/pcge-2019.txt`). La 6814 era del PCGE 2010 y la 3953 de 2019 es la depreciación de la **revaluación**, no del costo. El catálogo 2026 no tiene una subdivisionaria propia para equipos de procesamiento de datos; van en "equipos diversos" o en una sub-subdivisionaria de la empresa. La diferencia entre la depreciación contable y la tributaria va al libro tributario de [[PE-AF-001]] y a la DJ anual ([[PE-ACC-003]]).
 
 ### A6. Diferencia de cambio
 
 Ver los cálculos en [[PE-TRE-001]]. Cuentas:
 
-| | PCGE 2019 **[NV]** | PCGE 2026 |
+| | PCGE 2019 (oficial) | PCGE 2026 |
 |---|---|---|
 | Pérdida | 676 Diferencia de cambio | **658** (6581 operación, 6582 inversión), en la cuenta 65 · **676** (6761 activos monetarios, 6762 pasivos monetarios), en la cuenta 67 |
 | Ganancia | 776 Diferencia de cambio | **758** (7581 operación, 7582 inversión) · **776** (7761 activos monetarios, 7762 pasivos monetarios) |
 
 El PCGE 2026 define la 658 como diferencias de cambio "de la categoría de operación y la categoría de inversión, de acuerdo con la NIIF 18". La 676 queda para las demás. **[INFERENCIA]** La 676/776 queda para la categoría de financiamiento: préstamos y obligaciones financieras en moneda extranjera. Así, en 2026 una cuenta por cobrar comercial en dólares llevaría su diferencia a la 658/758, y no a la 676/776 como en 2019. **Confirmar con el especialista.**
+
+**Ojo con la 658:** en el PCGE 2019 la 658 era "Gestión medioambiental" (PCGE 2019 oficial, `sources/texto/pcge-2019.txt`); en 2026 es "Diferencia de cambio". Un saldo 2019 en la 658 **no** se traslada a la 658 de 2026. La tabla de equivalencias se arma por significado, nunca por código igual.
 
 ### A7. Cobranza y pago
 
@@ -220,12 +222,24 @@ Qué cambia, según el propio catálogo 2026 (Introducción y cuadro de cuentas)
 2. Nuevas cuentas para **activos del contrato y costos de contratos con clientes** (NIIF 15): cuenta 15, subcuentas 151-153.
 3. **Clasificación de activos financieros según la NIIF 9:** 111 costo amortizado; 112 valor razonable con cambios en resultados; 113 valor razonable con cambios en el ORI.
 4. **Criptoactivos:** subcuenta 348; también en la cuenta 20 si son para comercializar.
-5. Elemento 9 rehecho como **gastos por categoría** (91 operación, 92 inversión, 93 financiamiento) y cuenta 85 (nueva **[INFERENCIA]**; no se comparó con 2019).
+5. Elemento 9 rehecho como **gastos por categoría** (91 operación, 92 inversión, 93 financiamiento). En el elemento 8, la **85 cambia de significado**: en 2019 era "Resultado antes del impuesto a las ganancias"; en 2026 es "Resultado antes de impuesto a las ganancias y financiamiento", y el resultado antes de impuesto pasa a la **86** (nueva). La 84 pasa de "Resultado de explotación" a "Resultado de operación".
 6. Diferencia de cambio, intereses, descuentos y resultados de entidades relacionadas reclasificados por categoría de la NIIF 18 (658/758, 657/757, 706, 7596, entre otros).
 7. Se eliminaron subcuentas de poco uso; la empresa puede abrir divisionarias propias.
-8. AFP en la **417** (cuenta 41). El catálogo 2026 no tiene subcuenta 407.
+8. Códigos que se mantienen pero cambian de significado: **658** (2019 gestión medioambiental → 2026 diferencia de cambio) y **85** (2019 resultado antes de impuesto → 2026 resultado antes de impuesto y financiamiento). Las AFP siguen en la 417 en ambos planes. Hay que revisar cuenta por cuenta antes de mapear por código.
 
-**Tabla oficial de equivalencias: no existe.** El catálogo 2026 (203 págs.) y la resolución no traen una tabla de correspondencias 2019 → 2026. Se buscó "equivalencia" en todo el texto y no aparece en ese sentido. El ERP debe construir la suya: entregable `reference-data/pcge/equivalencias-2019-2026`, con un mapeo por cuenta (1:1, 1:N con regla, N:1) y revisión de un contador.
+**Tabla oficial de equivalencias: no existe.** Hay un precedente: el PCGE 2019 sí traía un **Anexo III "Cuadro comparativo PCGE 2010 - 2019"** con las dos columnas. El catálogo 2026 solo trae el Anexo I (términos) y el Anexo II (normas vigentes). El catálogo 2026 (203 págs.) y la resolución no traen una tabla de correspondencias 2019 → 2026. Se buscó "equivalencia" en todo el texto y no aparece en ese sentido. El ERP debe construir la suya: entregable `reference-data/pcge/equivalencias-2019-2026-borrador.md` (versión final sin "-borrador" cuando la firme el contador), con un mapeo por cuenta (1:1, 1:N con regla, N:1) y revisión de un contador.
+
+**Borrador propio (8-12-2026):** `reference-data/pcge/equivalencias-2019-2026-borrador.md`, armado comparando los dos catálogos oficiales código a código (diff completo en `reference-data/pcge/diff-catalogos-2019-2026.tsv`). Pendiente de revisión contable.
+
+**Fuentes no oficiales (búsqueda del 8-12-2026).** Ninguna trae una tabla completa:
+
+- Mente Corporativa (CPC Gonzalo Tarrillo, 6-9-2026), la más detallada; solo cuentas que cambian, sin tabla: https://mentecorporativa.com/articulos/pcge-2026-analisis-de-los-principales-cambios/
+- Tawa/MISHA (22 y 23-10-2026): parcial y con errores (pone los pasivos por arrendamiento en la 46 "desde la 48"; en 2019 estaban en la 487). No usar como fuente.
+- Siscont.info: todavía muestra el elemento 0, que el PCGE 2026 eliminó. No usar.
+- Dataset `https://github.com/mat-l-dev/pcge-peru` (JSON de los dos catálogos): sirve para generar el diff código a código; el mapeo sigue siendo manual.
+- Odoo `l10n_pe` y OCA `l10n-peru` no tienen el PCGE 2026; ningún ERP local publica herramienta de migración.
+
+**Otros cambios confirmados con los PDF oficiales** (`pcge-2019.txt`, `pcge-2026-catalogo.txt`): la **778** pasa de "participación en resultados de entidades relacionadas" a "intereses por préstamos medidos bajo tasa efectiva"; desaparece la **394** (depreciación acumulada, arrendamiento operativo); son nuevas la **151** (activos del contrato), la **348** (criptoactivos), la **462** (pasivos por arrendamiento por derecho de uso), la **883** (diferencia de cambio del impuesto a las ganancias) y la **6761** (activos monetarios). Mapeos como 675 → 706, 775 → 605 o 731 → 606 son deducciones por nombre **[INFERENCIA]**: validarlos con el contador.
 
 Diseño de la migración:
 
@@ -253,12 +267,10 @@ Diseño de la migración:
 2. Empresa con destino activado: después del cierre, saldo de la 79 = suma de los saldos del elemento 9 (por ejemplo, A3 + A5 = 5 100 en la 791 y 5 100 en la 91).
 3. Empresa con PCGE 2019 en 2027 → al abrir 2028 el ERP exige la versión 2026 y la tabla de equivalencias aprobada.
 4. Empresa que adopta en 2027 → se permite (2.ª DCF) y queda registrada como adopción anticipada.
-5. Intento de registrar un asiento con la cuenta 407 en un plan 2026 → rechazo con sugerencia de la 417.
+5. Migración de un saldo de la 658 del PCGE 2019 (gestión medioambiental) → el mapeo automático por código se rechaza; la tabla de equivalencias debe asignarle una cuenta 2026 de igual significado.
 
 ## Preguntas abiertas para el especialista
 
 - En el PCGE 2026, ¿qué diferencias de cambio van a la 658/758 y cuáles a la 676/776?
-- ¿El PCGE 2019 tenía elemento 0 (cuentas de orden) y la 1673? Hay que conseguir el PDF de 2019 a mano.
-- ¿Qué cuenta usar en 2019 para la cuenta de detracciones (1042 o 107x)?
-- Tabla de equivalencias 2019 → 2026: ¿hay alguna referencial del MEF o de la Junta de Decanos?
-- Código del PCGE 2026 en la tabla 17 del PLE.
+- ¿El CNC publicará un cuadro comparativo 2019 → 2026 como el Anexo III del PCGE 2019? Al 8-12-2026 no hay ninguno, ni oficial ni de colegios de contadores.
+- Código del PCGE 2026 en la tabla 17 del PLE: la tabla solo tiene 01 PCGE, sin versión (ver [[PE-ACC-005]]). ¿SUNAT creará un código nuevo?

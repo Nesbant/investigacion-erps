@@ -10,7 +10,7 @@ normas:
   - Manual de Servicios Web API SIRE Compras v29 (30-09-2026)
 vigente_desde: 2022-10-01   # RCE y generación conjunta desde el período octubre de 2022 (RS 040-2022, art. 8.3)
 vigente_hasta: null
-fecha_verificacion: 2026-12-04
+fecha_verificacion: 2026-12-08
 nivel_evidencia: A
 estado: borrador
 validado_por: null
@@ -20,6 +20,8 @@ fuente_local:
   - sources/oficial/rs-112-2021-anexo.pdf (texto: sources/texto/rs-112-2021-anexo.txt)
   - sources/oficial/rs-040-2022.pdf (texto: sources/texto/rs-040-2022.txt)
   - sources/oficial/sire-ple/rs-040-2022-anexo.pdf (texto: sources/texto/rs-040-2022-anexo.txt)
+  - sources/oficial/rs-000047-2026.pdf (texto: sources/texto/rs-000047-2026.txt)
+  - sources/oficial/rsnati-000039-2023.pdf y anexo-rsnati-000039-2023.pdf (texto: sources/texto/rsnati-000039-2023.txt y anexo-rsnati-000039-2023.txt)
 ---
 
 Quién está obligado y desde qué período: ver [[PE-ACC-001]]. Esta ficha cubre solo el mecanismo técnico. Formatos del PLE que siguen vigentes para los demás libros: ver [[PE-ACC-005]]. Catálogos y padrones usados en las validaciones: ver [[PE-REF-001]].
@@ -51,6 +53,12 @@ El ERP no "presenta" un libro como en el PLE: concilia su registro con la propue
 - **Tipo de cambio ausente:** si SBS no publica la moneda, la propuesta lo deja vacío y el generador lo completa (RS 112-2021, Anexo 2, nota 1; RCE: archivo RCETCA, Anexo 10).
 - **Contribuyente en baja definitiva:** solo puede actualizar períodos en que estuvo activo o suspendido; si ya generó, solo ajustes posteriores (Manual Ventas v32, §2, funcionalidades 2 y 3).
 - **Suspensión temporal:** no se anotan operaciones del RVIE durante la suspensión; en el RCE sí (RS 040-2022, art. 11.1 a)).
+- **IGV de no domiciliados y de liquidaciones de compra (RS 000047-2026, desde el 1-7-2026):** el pago y la compensación de ese IGV se vinculan al comprobante u operación, para que la **propuesta del RCE** traiga ese dato y el generador no tenga que completarlo (art. 2). Rige desde el período julio de 2026 para el art. 7.2 y el art. 8, y para los pagos o compensaciones hechos desde el 1-7-2026 (Única DCF). El ERP debe dejar de completar a mano esos campos desde julio de 2026 y conciliarlos con lo que propone SUNAT.
+- **Régimen sin sanción:** la RSNATI 000041-2026-SUNAT/700000 (28-8-2026) extiende la facultad de no sancionar las infracciones del art. 175 num. 2 y 10 del Código Tributario a los períodos de agosto de 2026 a enero de 2027, si se cumplen los supuestos del anexo de la RSNATI 000039-2023-SUNAT/700000. **Plazo para subsanar** la generación del RVIE y el RCE o hacer los ajustes: **hasta el 28-2-2027** (`sources/texto/rsnati-000041-2026.txt`). El ERP no debe tratar ese plazo como permanente: guardarlo como parámetro con vigencia.
+  - **Qué dice el anexo** (`sources/texto/anexo-rsnati-000039-2023.txt`): solo cubre el art. 175 **num. 2** (llevar el registro sin observar forma y condiciones; incluye no haber cerrado el registro del SLE-PLE o SLE-Portal del período anterior al inicio de la obligación) y **num. 10** (no anotar dentro del plazo máximo de atraso o anotar por montos inferiores). No cubre los arts. 174, 176 ni 177. Condición en ambos: haber generado el registro o hecho el ajuste en el SIRE por esos períodos dentro del plazo. Supuesto 1: Módulo RVIE, nov-2021 a jun-2023 (vencido el 30-4-2024). Supuesto 2: SIRE, por obligación o afiliación, desde jul-2023. Lo ya pagado no se devuelve (art. 2 de la resolución).
+  - **Ampliaciones del supuesto 2** (todas en `https://www.sunat.gob.pe/legislacion/superAdjunta/rsnati/`): 005-2024 (ene–mar 2024, plazo 30-4-2024); 017-2024 (abr–jul 2024, 31-8-2024); 028-2024 (ago–dic 2024, 31-1-2025); 003-2025 (ene–jun 2025, 31-7-2025); 032-2025 (jul–dic 2025, 31-1-2026); 005-2026 (obligados a dic-2025: ene–mar 2026, 30-4-2026; nuevos obligados desde ene-2026: ene–may 2026, 30-6-2026); 019-2026 (abr–may 2026, 30-6-2026); 032-2026 (jun–jul 2026, 31-8-2026); 041-2026 (ago-2026 a ene-2027, 28-2-2027). Hasta la RSNATI 053-2026 no hay otra sobre el SIRE. Fuente: notas de investigación con los PDF oficiales; solo la 039 y la 041 están en local.
+  - Modelo: `tramo_no_sancion(norma, infraccion, grupo_sujetos, periodo_desde, periodo_hasta, plazo_subsanacion)`. **[NV]** Si cada prórroga alcanza también a períodos de tramos anteriores; confirmarlo antes de que el ERP calcule riesgo de multa.
+- **Validaciones del RCE sobre crédito fiscal** (aplicativo SIRE 3.41.0, 21-9-2026, y 3.42.0, 5-10-2026; `sources/texto/sire-control-cambios.txt`): 818 y 819 (errores) cuando el comprobante, o el que modifica la nota, no da derecho a crédito fiscal: los importes de los campos 15 a 25 van en los campos de libre utilización. 390 y 391 (alertas) cuando el tipo de comprobante *podría* no dar derecho. El ERP debe aplicar la misma regla al armar el reemplazo o los ajustes. Que la API aplique las mismas validaciones que el aplicativo: **[INFERENCIA]**.
 - **Ajustes de períodos anteriores al SIRE:** tienen archivos propios (código de oportunidad 04 formato general y 05 simplificado) (RS 112-2021, tabla 6; RS 040-2022, tabla 13).
 
 ## Fórmulas y parámetros (con vigencia)
@@ -244,11 +252,16 @@ RUC sintético **20999999990** (dígito verificador 0 calculado con módulo 11, 
 | 11 | Ticket en estado 03 | Bajar reporte de errores y no registrar el preliminar |
 | 12 | Registrar preliminar responde vacío | Proceso terminado; pedir al usuario la generación en SOL |
 | 13 | Mismo nombre de archivo reenviado | Error 1024 esperado |
+| 14 | Pedido de token | `grant_type=password`, `scope=https://api-sire.sunat.gob.pe`, `username` = RUC + usuario SOL (manual Ventas v32 §5.1). Con `client_credentials` debe fallar: no es el flujo del manual |
+| 15 | Descarga de propuesta RVIE | Ruta con `exportapropuesta` (manual v32). `exportarpropuesta` no existe |
+| 16 | Carga de archivo | Envío TUS con los bytes del ZIP y la metadata del manual; un formulario urlencoded sin archivo es incorrecto |
+| 17 | Ticket que no termina en el primer intento | Consultar varias veces hasta un estado final (03 con errores, 04 o 06), con espera y reintento ante 429; una sola consulta es incorrecta |
 
 ## Preguntas abiertas para el especialista
 
 - ¿Existe ya un servicio API para **generar** el registro, o sigue siendo solo por SOL? (Los manuales vigentes no lo muestran.)
 - Plazos de la propuesta y del preliminar del RVIE (art. 8 de la RS 112-2021 vigente).
 - Longitud del CAR: 27 (tabla 7) o 29 (campo 4 del Anexo 2).
-- ¿Cambiaron los anexos de estructura después de 2022 (por ejemplo, la RS 000138-2023 y la RS 000047-2026, que toca la propuesta del RCE)? Esta ficha usa el texto de 2021–2022.
+- ¿Cambiaron los anexos de estructura después de 2022 (por ejemplo, la RS 000138-2023)? Esta ficha usa el texto de 2021–2022. La RS 000047-2026 ya está integrada en Excepciones.
+- Resuelto el 2026-12-08: el "Manual del servicio API del RVIE v31_1" es la **versión anterior** del mismo manual. El control de cambios de ambos es idéntico hasta la v31 (28-9-2026). La v32 (30-9-2026) solo actualiza el servicio prerrequisito (alcance web a desktop). Rige la v32.
 - Vigencia del token y límites de uso (tasa, tamaño de página).

@@ -199,6 +199,10 @@ El catálogo 2026 menciona expresamente "cuentas específicas para el pago de de
 10. **Exclusión.** Servicio de restaurante facturado a la empresa → no aplica el 037 (exclusión d del num. 10 del Anexo 3).
 11. **Interacción.** Comprador agente de retención con factura sujeta a detracción → solo detracción, **sin retención** ([[PE-TAX-002]]).
 
+**Casos negativos** (errores encontrados en repos externos, ver `sources/repos/README.md`; el ERP debe pasarlos):
+
+12. **Conversión y entero.** Servicio 037 por US$ 1 234,56 con IGV; TC SBS 3,750 → S/ 4 629,60 × 12 % = 555,552 → **S/ 556**. Son incorrectos: depositar US$ 148,15 (sin convertir a soles) o S/ 555,55 (sin redondear a entero).
+
 ## Preguntas abiertas para el especialista
 
 - ¿Rige ya el D. Leg. 1669? ¿Qué RS fijó su vigencia?

@@ -9,7 +9,7 @@ normas:
   - Reglamento D.S. 237-2022-EF (adecuación ordenada por la Ley 32219; no leído)
 vigente_desde: 2022-09-01
 vigente_hasta: 2027-12-31
-fecha_verificacion: 2026-12-04
+fecha_verificacion: 2026-12-08
 nivel_evidencia: A
 estado: borrador
 validado_por: null
@@ -49,7 +49,7 @@ fuente_local:
 ## Implicancias para el ERP
 
 - La tasa de IGV no es una constante: se resuelve por **fecha de emisión**, **empresa** (si califica ese mes) y **línea** (solo las operaciones de la actividad beneficiada).
-- En el XML del CPE el tributo sigue siendo IGV (código 1000) con otro porcentaje. **[NV]** Confirmar en el Excel de validaciones qué porcentajes acepta SUNAT (10, 10,5 y 15).
+- En el XML del CPE el tributo sigue siendo IGV (código 1000) con otro porcentaje. El Excel de validaciones del 25-11-2026 acepta las tasas **10,00, 10,50, 15,00 y 18,00** (regla 3291 de la nota de crédito) y valida la tasa vigente a la fecha de emisión (2993). Si el emisor usa una tasa especial y no figura en el **"Padrón de Tasa especial del IGV - Restaurantes y hoteles"**, SUNAT devuelve la observación **4439** (no rechaza). Fuente: `sources/texto/cpe-ajustes-validaciones-v20261125.tsv`.
 - Un control mensual por empresa: ventas de los últimos 12 meses frente a 1 700 UIT y proporción de ingresos de la actividad frente al 70 %. Si no cumple, la tasa del mes siguiente vuelve al 18 %.
 - Las notas de crédito y débito usan la tasa del comprobante original, no la del día de emisión de la nota. **[NV]** Confirmar con el especialista.
 - El registro de compras del cliente recibe IGV al 10,5 % o 15 %: el ERP debe aceptarlo como crédito fiscal sin forzar el 18 %.

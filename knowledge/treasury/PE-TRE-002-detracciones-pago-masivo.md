@@ -74,7 +74,7 @@ Ejemplo del instructivo: `D10000000065150002.TXT`. El RUC y el lote deben coinci
 
 ## Implicancias para el ERP
 
-- Los importes van **sin decimales** (los dos últimos caracteres son `00`). El monto de la detracción debe redondearse a entero antes de generar el archivo. **[NV]** Confirmar la regla de redondeo en la RS 183-2004.
+- Los importes van **sin decimales** (los dos últimos caracteres son `00`). El monto de la detracción debe redondearse a entero antes de generar el archivo, con la regla de [[PE-TAX-001]]: por el primer decimal, menor que 5 baja y 5 o más sube (RS 183-2004, 5.ª disp. final, incorporada por la RS 178-2005).
 - El correlativo de lote es anual y propio de cada RUC: el ERP debe persistirlo y no reutilizarlo, aunque SOL rechace el archivo. **[NV]** Confirmar si un lote rechazado puede reutilizarse.
 - La cuenta BN del proveedor es dato maestro y debe validarse antes de exportar.
 - Codificación de caracteres no indicada: usar ASCII sin tildes en la razón social. **[NV]**
@@ -99,7 +99,6 @@ El instructivo es de 2015. Sus tablas están desactualizadas:
 
 ## Preguntas abiertas para el especialista
 
-- Regla de redondeo vigente del monto a depositar.
 - Series que hoy acepta SOL para GRE y CPE electrónicos.
 - Estructura del Caso 2 (proveedor que deposita por sus adquirientes) y su uso real.
 - ¿Existe una versión del instructivo posterior a 2015?

@@ -1,5 +1,8 @@
-sources/repos/
+sources/repos/*
+!sources/repos/README.md
 *.pfx
 *.p12
 .env*
 page.html
+*:Zone.Identifier
+.claude/

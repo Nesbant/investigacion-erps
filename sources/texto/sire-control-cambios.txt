@@ -1,0 +1,527 @@
+            CONTROL DE CAMBIOS EN APLICATIVO CLIENTE SIRE
+
+13 DE NOVIEMBRE:           VERSION 3.46.0 (Auto portable)
+
+ Registro   Mejoras
+   RCE      Se optimizó el proceso de reemplazo de la propuesta para grandes volúmenes de
+            información.
+
+
+11 DE NOVIEMBRE:           VERSION 3.45.0 (Auto portable)
+
+ Registro   Mejoras
+  RVIE      Se optimizó los tiempos de procesamiento del reemplazo de la propuesta para
+            grandes volúmenes de información.
+
+
+09 DE NOVIEMBRE:           VERSION 3.44.0 (Auto portable)
+
+ Registro   Mejoras
+   RCE      Se optimizó el proceso de reemplazo de la propuesta para la ocurrencia de
+            caracteres especiales.
+
+
+30 DE OCTUBRE:             VERSION 3.43.0 (Auto portable)
+
+ Registro   Mejoras
+  RVIE      Se optimizó el proceso de descarga personalizada.
+  RVIE      Se optimizó los tiempos de procesamiento del registro de preliminar, para
+            grandes volúmenes de información.
+
+
+05 DE OCTUBRE:             VERSION 3.42.0 (Auto portable)
+
+ Registro   Mejoras
+   RCE      Se incluye en los procesos de importación preliminar y ajustes posteriores del RCE
+            las
+            siguientes validaciones paramétricas:
+            - 818 (La nota modifica a un tipo de comprobante que no otorga derecho a
+            crédito fiscal. Los importes (campos del 15 al 25) deben anotarse en los
+            campos de libre utilización).
+            - 819 (El tipo de comprobante no otorga derecho a crédito fiscal. Los importes
+            (campos del 15 al 25) deben anotarse en los campos de libre utilización).
+            Asimismo, las validaciones funcionales:
+            - 390 (El tipo de comprobante podría no otorgar derecho a crédito fiscal.
+            Revisar requisitos legales) .
+            - 391 (La nota modifica a un tipo de comprobante que podría no otorgar
+            derecho a crédito fiscal. Revisar requisitos legales).
+   RCE      Se optimizó el proceso de importación de registros de No Domiciliados.
+
+
+21 DE SETIEMBRE:           VERSION 3.41.0 (Auto portable)
+
+ Registro   Mejoras
+   RCE      Se incluye en los procesos de importación y reemplazo de propuesta del RCE las
+            siguientes validaciones paramétricas:
+               - 818 (La nota modifica a un tipo de comprobante que no otorga derecho a
+                 crédito fiscal. Los importes (campos del 15 al 25) deben anotarse en los
+                 campos de libre utilización).
+               - 819 (El tipo de comprobante no otorga derecho a crédito fiscal. Los importes
+                 (campos del 15 al 25) deben anotarse en los campos de libre utilización).
+               Asimismo, las validaciones funcionales:
+               - 390 (El tipo de comprobante podría no otorgar derecho a crédito fiscal.
+                  Revisar requisitos legales) .
+               - 391 (La nota modifica a un tipo de comprobante que podría no otorgar
+                  derecho a crédito fiscal. Revisar requisitos legales).
+   RCE         Se actualizó el proceso de exportación inconsistencias, grabando el archivo
+               obtenido en la carpeta “descargas” en el directorio de instalación del SIRE.
+   RCE         Se optimizó el proceso de descarga personalizada y migración hacia la BD local de
+               SIRE RCE.
+   RCE         Se optimizó la descarga personalizada de inconsistencias de comprobantes.
+   RVIE        Se optimizo el botón Tipo de cambio (editar) para los registros descargados en la
+               propuesta.
+   RVIE        Se optimizó el proceso de descarga personalizada y migración hacia la BD local de
+               SIRE RVIE.
+   RVIE        Se optimizo el proceso de registro de información del repositorio Bigdata a la BD
+               local de SIRE RVIE.
+   RVIE        Se actualiza la validación paramétrica 203 (Formato incorrecto). En el campo 12
+               (Número de RUC o Documento de Identidad del cliente).
+   RVIE        Se optimizo el proceso de aceptar propuesta en el envío de información al Portal.
+
+
+31 DE JULIO:                  VERSION 3.40.0 (Auto portable)
+
+ Registro      Mejoras
+   RCE         Se realiza mejoras en el proceso de reemplazo.
+  RVIE         Se realiza mejoras en la descarga personalizada de propuesta.
+
+
+17 DE JULIO:                  VERSION 3.39.0 (Auto portable)
+
+ Registro      Mejoras
+   RCE         Se optimiza los procesos de validación y carga de información de contribuyentes
+               no domiciliados.
+   RCE         Se mejora la visualización de las inconsistencias detectadas en los reemplazos
+               registrados por el contribuyente.
+   RCE         Se optimiza el proceso de envío de la información correspondiente al reemplazo
+               de la propuesta desde la aplicación de escritorio hacia los servidores de SUNAT.
+   RVIE        Se actualiza la validación paramétrica 210 ("La fecha de vencimiento o de pago no
+               corresponde al período informado") para los comprobantes de tipo 14; a partir de
+               esta actualización, dicha validación ya no aplica para este tipo de comprobante.
+   RVIE        Se optimiza el proceso de descarga de archivos personalizados asociados a la
+               propuesta.
+   RVIE        Se mejora el proceso de envío de información durante la ejecución del reemplazo
+               de la propuesta.
+
+
+01 DE JUNIO:                  VERSION 3.38.0 (Auto portable)
+ Registro   Mejoras
+   RCE      Se corrige la validación paramétrica 427 mensaje "Tipo de Cambio debe ser mayor
+            a '0' y/o no cumple con el formato establecido." por 499 mensaje "El campo debe
+            estar vacío" para el campo 16.
+   RCE      Se actualiza validación paramétrica 416(Fecha de vencimiento o pago (Campo 6):
+            cuando Campo 7 = '50', '52' '53' o '54' o '99', el AAAAMM deberá ser menor al
+            periodo del RCE a generar.) para el proceso de importación de propuesta.
+  RVIE      Se optimiza el proceso de exportación de la propuesta, actualizando el campo 12
+            para su correcta visualización.
+  RVIE      Se actualiza validación paramétrica con respecto al campo 25, acepta valores
+            positivos y negativos para todo tipo de documento.
+  RVIE      Se optimiza el proceso de envío de información hacia el portal.
+
+
+08 DE MAYO:                VERSION 3.37.0 (Auto portable)
+
+ Registro   Mejoras
+   RCE      Se actualiza la validación paramétrica 453(Se debe verificar que la fila cumpla con
+            la cantidad de campos de la estructura.
+            Se debe verificar que el separador sea palotes "|").
+   RCE      Se optimiza el proceso de descarga personalizada de archivos propuesta para
+            liberar espacio en disco.
+   RCE      Se optimiza el proceso de descarga personalizada de archivos para ajustes
+            posteriores No Domiciliados.
+  RVIE      Se actualiza la validación paramétrica 210(La fecha de vencimiento o fecha de
+            pago no corresponde al periodo a informar), se excluye comprobante Tipo 14.
+  RVIE      Se reemplaza la validación paramétrica 999(Se debe verificar que la fila cumpla
+            con la cantidad de campos de la estructura. Se debe verificar que el separador sea
+            palotes "|") por 246(Se debe verificar que la fila cumpla con la cantidad de campos
+            de la estructura. Se debe verificar que el separador sea palotes "|".).
+  RVIE      Se optimiza el proceso de consolidación de casillas de la propuesta.
+  RVIE      Se actualiza la validación paramétrica 201(Si el campo es obligatorio no debe estar
+            vacío). para tipo de documento 29(Documentos emitidos por la COFOPRI)
+  RCE Y     Se optimiza el proceso de comunicación mediante el uso de proxy.
+  RVIE
+10 DE ABRIL:                   VERSION 3.36.0 (Auto portable)
+
+ Registro      Mejoras
+   RCE         Se mejora la visualización del detalle de las inconsistencias al seleccionar el ícono
+               de semáforo en las secciones Propuesta y Preliminar.
+   RCE         Se actualiza la validación paramétrica 345 (La sumatoria de los campos 16, 18 y
+               20 del archivo incorporado por el contribuyente es mayor que la sumatoria de los
+               campos 16, 18 y 20 de la propuesta).
+   RCE         Se actualiza la validación paramétrica 401 (Si el campo es obligatorio no debe
+               estar vacío.). En el campo 17 (País de la residencia del sujeto no domiciliado).
+   RCE         Se actualiza aceptando espacios en blanco a la izquierda, en el campo 7 (Valor de
+               las adquisiciones).
+   RCE         Se optimiza el proceso de descarga personalizada de archivos para ajustes
+               posteriores.
+   RCE         Se optimiza el proceso de Importación de operaciones con No Domiciliados para
+               visualizar los montos totales.
+   RVIE        Se actualiza la validación paramétrica 201 (Si el campo es obligatorio no debe
+               estar vacío.). En el campo 11 (Tipo de Documento de Identidad del cliente).
+   RVIE        Se actualiza la validación paramétrica 201 (Si el campo es obligatorio no debe
+               estar vacío.). En el campo 13 (Apellidos y nombres, denominación, o razón social
+               del cliente. En caso de personas naturales se debe consignar los datos en el
+               siguiente orden: apellido paterno, apellido materno y nombres .).
+   RVIE        Se optimiza el proceso de importación de ajustes posteriores anteriores con
+               formato simplificado.
+  RCE Y        Se optimiza el proceso de consolidación de casillas de la propuesta.
+  RVIE
+
+
+12 DE MARZO:                   VERSIONES 3.33.0, 3.34.0 y 3.35.0 (Auto portable)
+
+ Registro   Mejoras
+            Se actualiza tabla de Comprobantes de Pago Tabla 6, anexos 2, 4, 6, 7 y 9,
+            correspondiente       a    longitud    de    número       de     los   siguientes
+            comprobantes:
+               05: Boletos de Transporte Aéreo
+               34: Documento del Operador
+   RCE
+               35: Documento del Partícipe
+               50: Declaración Aduanera de Mercancías - Importación definitiva
+               51: Póliza o DUI Fraccionada
+               52: Despacho Simplificado - Importación Simplificada.
+               53: Declaración de Mensajería o Courier.
+            Se actualiza tabla de Comprobantes de Pago (Tabla 4 RVIE), anexos 2, 3, 4, 6, 7
+            y 9, correspondiente a longitud de número de los siguientes comprobantes:
+   RVIE        05: Boletos de Transporte Aéreo
+               34: Documento del Operador
+               35: Documento del Partícipe
+  RCE Y     Se actualiza la tasa de IGV- Especial a 10.5% a partir del periodo 01 enero 2026
+  RVIE      hasta 31 diciembre 2026, conforme a la Ley Nro. 32387.
+  RCE Y     Se optimiza el proceso de comunicación hacia el portal de SUNAT para aquellos
+  RVIE      contribuyentes que se conecten a internet vía proxy.
+4 DE FEBRERO:                VERSION 3.32.0 (Auto portable)
+
+ Registro Mejoras
+          Se incluye la validación paramétrica 452 (El comprobante fue informado en un
+   RCE
+          periodo anterior en el registro de compras.)
+          Se retira el reporte “Detalle de Ticket” en los procesos Aceptar Propuesta y Registro
+   RCE
+          de Preliminar. Solo se muestra el estado de finalización del proceso.
+          Se mejora el proceso “Enviar información” a Portal, evitado eventuales bloqueos
+   RCE
+          en tiempo de ejecución.
+   RCE    Se optimiza el desempeño en la importación de datos de información preliminar
+          de operaciones con No Domiciliados.
+  RVIE    Se optimiza el envío de la información del resumen preliminar para su correcta
+          visualización en el Portal
+  RVIE    Se complementa la información mostrada en el reporte paramétrico del reemplazo
+          de RVIE, indicando cantidad de filas procesadas, filas válidas, filas no válidas y
+          cantidad de inconsistencias.
+  RVIE    Se optimiza el desempeño del proceso de descarga personalizada de la propuesta
+          RVIE SUNAT.
+
+
+14 DE ENERO:                 VERSION 3.31.0 (Auto portable)
+
+ Registro Mejoras
+          Se actualiza la validación funcional 313 (Nota de Crédito debe ser emitida por
+   RCE    monto inferior o igual al importe del comprobante de pago anotado (comprobante
+          que modifica) en el mismo periodo - valida campos 15, 17 y 19.)
+          Se actualiza validación paramétrica 403 (Formato Incorrecto) para el campo 24
+   RCE    (Otros conceptos, tributos y cargos y descuentos que no formen parte de la base
+          imponible)
+          Se optimiza el proceso de importación de operaciones con No Domiciliados, para
+   RCE
+          evitar bloqueos en tiempo de ejecución.
+          Se optimiza el proceso de registro preliminar para que el resumen del preliminar
+   RCE
+          se visualice en el Portal
+          Se mejora el proceso de Aceptar Propuesta evitando bloqueos en tiempo de
+   RCE
+          ejecución.
+   RCE    Se habilita la funcionalidad del botón “Cancelar” durante el proceso de descarga
+          personalizada.
+  RVIE    Se mejora el reporte de errores paramétricos en el reemplazo de la propuesta,
+          visualizando los siguientes valores: cantidad de filas procesadas, filas válidas, filas
+          no válidas y cantidad de inconsistencias.
+16 DE DICIEMBRE:            VERSION 3.30.0 (Auto portable)
+
+ Registro Mejoras
+          Se implementa una validación adicional para evitar comprobantes duplicados que
+   RCE
+          provienen de la descarga personalizada de la propuesta.
+          Se optimiza el tiempo de validación del archivo de reemplazo RCE y de no
+   RCE
+          Domiciliados.
+          Se omite validación 425 (Debe consignar valor positivo / Debe consignar valor
+   RCE    negativo) para el campo 24 (valor de adquisición) y se acepta valores positivos y
+          negativos en cualquier tipo de comprobante.
+          Se omite inconsistencia 437 (Campo debe ser cero) en la validación del reemplazo.
+   RCE
+          Solo aplicará para complementación de datos.
+          Se omite inconsistencia 814 (Periodo de la fecha de emisión de nota de crédito
+   RCE    especial debe ser igual al período del RCE a generar) en la validación del reemplazo.
+          Solo aplicará para complementación de datos.
+   RCE    Se incorpora el código de Aduanas Chancay para las DAM.
+          Se corrige visualización del color del semáforo de inconsistencias, la cual siempre
+   RCE    se visualizaba en color “rojo” luego de ingresar a modificar la información de un
+          comprobante.
+          Se permite la visualización de inconsistencias cuando se realiza la descarga
+  RVIE
+          personalizada en etapa de preliminar.
+          Se corrige la cabecera en la opción descarga personalizado, cuando se encuentra
+  RVIE
+          en la fase de “Registro”.
+
+
+20 DE NOVIEMBRE:            VERSION 3.29.0 (Auto portable)
+
+ Registro Mejoras
+  RVIE y Se Implementa la actualización automática del aplicativo Cliente SIRE, cada vez que
+   RCE    se publique una nueva versión.
+          Se implementa una validación adicional para evitar comprobantes duplicados que
+   RVIE
+          provienen de la descarga personalizada de la propuesta.
+          Permite el reinicio del proceso “registrar preliminar ventas”, en caso el proceso
+   RVIE
+          haya concluido como: “Finalizado (Error de sistema)”.
+   RVIE   Se habilita la visualización del gráfico Pie y el resumen de propuesta en la fase
+          “preliminar”.
+   RVIE   Se omite la inconsistencia 201 (Campo obligatorio vacío) para el campo 10 (nro.
+          comprobante) para el tipo de comprobante 03 (boleta de venta).
+   RCE     Se corrige la conformación del código CODCAR en la fase de ajustes posteriores
+           evitando el error 452 (El comprobante de pago se encuentre ya informado en
+           algún periodo anterior del registro de compras).
+          Se implementa la funcionalidad del botón “Validar” en Propuesta y Preliminar
+   RCE
+          antes que estas sean aceptadas o registradas.
+   RCE    Se controla la ocurrencia de caracteres especiales en campo 6 (nro. comprobante)
+          evitando el error 403 (Formato incorrecto) en los reportes paramétricos.
+   RCE     Se estabiliza el control de inconsistencias paramétricas del formato incorrecto en
+           la validación de no domiciliados.
+   RCE     Se mejora el botón cancelar durante el proceso de descarga personalizada.
+1 DE NOVIEMBRE:             VERSION 3.28.0 (Auto portable)
+
+ Registro Mejoras
+          Se optimiza el desempeño del procesamiento del reemplazo de la propuesta para
+  RVIE    contribuyentes con alta volumetría.
+
+
+
+7 DE SETIEMBRE:             VERSION 3.27.0 (Auto portable)
+
+ Registro Mejoras
+  RVIE y Se integra en único botón la descarga personalizada, y la eliminación de los
+   RCE    diferentes botones de “Solicitar”, “Descargar” y “Migrar”.
+          Se actualiza la validación paramétrica 425 (Debe consignar valor positivo / Debe
+   RCE    consignar valor negativo) si "Tipo_CP" = 25, el "primer dígito del Campo 34" <> 1,
+          y Campos 15, 16, 18 y 20 = Valor Negativo
+          Se mejora la visualización de los datos del gráfico del resumen de inconsistencias
+   RCE    de la propuesta, de un Comprobante con Inconsistencia 346 (IGV no corresponde
+          a lo aprobado por las normas legales)
+          Se homologa el orden de los comprobantes de pago mostrados en el Aplicativo
+   RVIE
+          Cliente SIRE y en el Portal, para descarga de un preliminar.
+          Se actualiza la validación paramétrica 416 (No se permite valor diferente a cero en
+   RCE    la BI Gravada), si Tipo_CP N° '50','52','53' o '54' con Fecha Vencimiento/Pago en
+          rangos no permitidos.
+          Se actualiza la validación paramétrica 403 (Formato Incorrecto), al cargar Recibos
+   RCE
+          por Honorario (Tipo_CP =’02’) cuyo Nro_Serie es “FXXX”.
+          Se actualiza la validación paramétrica 403 y/o 435 (Comprobante de pago
+   RCE
+          duplicado en el archivo), para (Tipo_CP ='05') "Boletos de Transporte Aéreo".
+          Se actualiza la validación paramétrica 403 (Formato Incorrecto), para (Tipo_CP
+   RCE
+          ='10') para "Recibo por Arrendamiento "
+          Se actualiza la validación paramétrica 416 (No se permite valor diferente a cero en
+   RCE    la BI Gravada), para Tipo_CP N° '50','52','53' o '54' con Fecha Vcto/Pago en rangos
+          no permitidos.
+          Se optimiza la carga de CP para campo 10 (Nro Inicial) campo obligatorio debe ser
+   RCE
+          mayor a 0.
+          Se optimiza el proceso de carga de archivos en formato txt, para tipo de CP Nro.
+   RCE
+          25(Documento de Atribución).
+
+
+27 DE AGOSTO:               VERSION 3.26.0 (Auto portable)
+
+ Registro Mejoras
+          Se emite una alerta cuando en el proceso de descarga personalizada, existe en el
+  RVIE
+          Portal un proceso de reemplazo o de importación de propuesta en ejecución.
+          Se habilita la opción de “aceptación de propuesta”, siempre que se haya realizado
+  RVIE
+          previamente la “descarga personalizada” de la propuesta de SUNAT.
+5 DE AGOSTO:                VERSION 3.25.0 (Auto portable)
+
+ Registro Mejoras
+          Se actualiza la validación paramétrica 202 (Longitud incorrecta) y 203 (Formato
+  RVIE    incorrecto), para el campo 16 (descuento de base imponible), el cual en caso de no
+          corresponder deberá tener el valor 0, 0.0 o 0.00.
+          Se actualiza la validación paramétrica 231 (No se permite valor diferente a cero en
+  RVIE    IGV), para el campo 17 (Impuesto General a las Ventas y/o Impuesto de Promoción
+          Municipal), el cual en caso de no corresponder deberá tener el valor 0, 0.0 o 0.00.
+          Se actualiza la validación paramétrica 230 (No se permite valor diferente a cero en
+  RVIE    la BI Gravada), para el campo 15 (Base imponible de la operación gravada), el cual
+          en caso de no corresponder deberá tener el valor 0, 0.0 o 0.00.
+          Se optimiza las validaciones paramétricas y funcionales a los archivos de
+  RVIE    Importación y ajustes posteriores y se realizan ajustes para evitar bloqueo de
+          sistemas antivirus
+
+
+23 DE JUNIO:                VERSION 3.24.0 (Auto portable)
+
+ Registro Mejoras
+  RVIE    Se inhabilita las opciones de consulta durante el tiempo que se encuentran en
+          ejecución los siguientes procesos: importación de comprobantes, aceptación de
+          propuesta, reemplazo de propuesta y registro preliminar.
+
+
+   RCE     Se mejora el proceso de generación de archivos para el envío de información del
+           preliminar registrado.
+  RVIE     Se optimiza las validaciones paramétricas y funcionales y se realizan cambios para
+           evitar bloqueo de sistemas antivirus.
+   RCE     Se inhabilita las opciones de consulta durante el tiempo que se encuentran en
+           ejecución los siguientes procesos: importación de comprobantes, importación de
+           no domiciliados, importación de datos complementarios, y reemplazo.
+   RCE     Se optimiza el proceso de reemplazo de la descarga personalizada, en el momento
+           de inserción de los datos descargados evitando el uso de utilitarios que puedan ser
+           bloqueados por programas antivirus o políticas que impidan el uso de utilitarios
+           externos
+   RCE     Se rediseña el proceso de reemplazo de la propuesta, en el momento de inserción
+           del archivo de reemplazo, evitando el uso de utilitarios que puedan ser bloqueados
+           por programas antivirus o políticas que impidan el uso de utilitarios externos
+   RCE     Se optimiza el performance de las validaciones paramétricas y funcionales de los
+           archivos de reemplazo
+30 DE MAYO:                   VERSION 3.23.0 (Auto portable)
+
+ Registro     Mejoras
+  RCE,        Se retira la versión “Auto instalador” y se mantiene únicamente la versión “Auto
+  RVIE        Portable”.
+  RCE,        Se retira el entorno de trabajo "Servidor SUNAT", solo se operará en entorno de
+  RVIE        trabajo "Local".
+              Se agregó validación paramétrica 817 “Emisor tiene la condición de Sujeto sin
+              Capacidad Operativa o es un Relacionado al mismo en virtud al art. Art. 12° del DL
+   RCE        1532”, en los siguientes procesos:
+              Importar Propuesta, Complementar Propuesta, Agregar Preliminar, Importar
+              Preliminar, Ajustes Posteriores General.
+
+
+5 DE MAYO:                    VERSION 3.22.0 (Auto portable)
+
+ Registro     Mejoras
+  RCE,        Se optimiza la validación de las opciones disponibles según el entorno de trabajo:
+  RVIE        “Servidor SUNAT” o "Local".
+  RCE,
+              Se realizan mejoras al funcionamiento de la Descarga Personalizada.
+  RVIE
+              Se amplía la cantidad de 6 a 7 caracteres permitidos en el número de comprobante
+   RCE
+              de tipo 53 - "declaración de mensajería o courier”.
+              Se mejoró la validación del envío del registro preliminar RCE al Portal, ahora solo
+   RCE
+              se podrá realizar un envío si no existe un envío previo.
+              Se mejora la validación de archivos de reemplazo ignorando los espacios en blanco
+   RCE
+              al final de cada registro.
+
+
+8 DE ABRIL:                   VERSION 3.21.0 (Auto portable)
+
+ Registro Mejoras
+          Se estandariza con el Portal la validación paramétrica 425 (debe consignar valor
+   RCE
+          negativo).
+          Se actualiza la validación paramétrica 425 (Debe consignar valor positivo / Debe
+   RCE
+          consignar valor negativo), para el campo 16 cuando el campo 15 es igual a 0.00
+          Se incorpora la validación paramétrica 439 (El campo 35 es Obligatorio cuando
+   RCE
+          campo 34 inicie con "1" y campo 7 <> '25')
+          Se actualiza los montos y cantidades que se visualizan en los gráficos del resumen
+   RCE
+          de inconsistencias de la propuesta.
+          Se sincroniza el cálculo de los montos y cantidades que se visualizan en los gráficos
+  RVIE
+          del resumen de inconsistencias del preliminar.
+          Se mejora las validaciones paramétricas 206 (La fecha de emisión contiene el
+  RVIE    formato establecido) y 209 (La fecha de vencimiento o fecha de pago no contiene
+          el formato establecido), en el proceso de importación propuesta.
+          Se optimiza las validaciones paramétricas 206 (La fecha de emisión contiene el
+  RVIE    formato establecido) y 209 (La fecha de vencimiento o fecha de pago no contiene
+          el formato establecido), en el proceso de importación preliminar.
+25 DE MARZO:               VERSION 3.20.0 (Auto portable)
+
+ Registro Mejoras
+          Se incorpora la validación paramétrica: Emisor tiene la condición de sujeto sin
+          capacidad operativa o es un relacionado al mismo, de acuerdo al art. Art. 12° del
+   RCE
+          Decreto Legislativo N° 1532. (817).
+
+
+
+18 DE MARZO:               VERSION 3.19.0 (Auto portable)
+
+ Registro Mejoras
+          Se mejora la validación respecto a los caracteres especiales, en el Reporte de
+  RVIE
+          Inconsistencias Funcionales del proceso de Importación Propuesta.
+          Se actualiza la descripción de la inconsistencia funcional: El valor de las
+   RCE
+          adquisiciones no gravadas de la propuesta no coinciden con el consignado (344).
+          Se suprime la verificación de la inconsistencia paramétrica: Número de documento
+   RCE
+          de Identidad del proveedor debe ser diferente al RUC del generador (498).
+          Se optimiza la validación de la inconsistencia paramétrica: El campo 35 es
+   RCE
+          Obligatorio cuando campo 34 inicie con "1" y campo 7 <> '25'(439).
+          Se actualiza la descripción de la inconsistencia funcional: La sumatoria de los
+   RCE    campos 16, 18 y 20 del archivo incorporado por el contribuyente es mayor que la
+          sumatoria de los campos 16, 18 y 20 de la propuesta (345).
+          Se homologa el orden de los CPs mostrados en el Aplicativo Cliente SIRE y en el
+   RCE
+          Portal.
+  RVIE    Se mejora la visualización de los comprobantes de la propuesta.
+          Se mejora la visualización de los datos del grafico del Resumen de Inconsistencias
+  RVIE
+          de la propuesta.
+          Se mejora el manejo de caracteres especiales en la etapa de migración de la
+   RCE
+          propuesta.
+
+
+03 DE MARZO:               VERSION 3.18.0 (Auto portable)
+
+ Registro Mejoras
+          Se sincroniza el estado del ticket del proceso “registrar preliminar” entre el
+  RVIE
+          aplicativo cliente y el Portal.
+          Todos los comprobantes de pago duplicados incluidos en el archivo de reemplazo,
+   RCE
+          serán considerados como un error paramétrico.
+  RVIE    Se optimiza la descarga del archivo de la exportación de la propuesta SUNAT.
+          Permite la descarga personalizada que contenga caracteres especiales en la Razón
+   RCE
+          Social.
+   RCE    Se actualiza la descripción de las inconsistencias funcionales.
+14 DE FEBRERO:              VERSION 3.17.0 (Auto portable)
+
+ Registro   Mejoras
+            Se deshabilita la pestaña de "preliminar" cuando en el Portal existe una aceptación
+   RCE
+            de propuesta.
+            La propuesta se visualiza de forma ordenada por tipo de comprobante, este
+   RCE
+            ordenamiento también aplica para la exportación de la propuesta.
+            Se agrega el directorio “/descargas/” dentro del directorio de instalación del SIRE,
+  RCE,
+            los archivos y reportes generados por el SIRE, ahora serán descargados en dicho
+  RVIE
+            directorio.
+            La importación de "operaciones con no domiciliados", reemplazará los
+   RCE
+            documentos existentes cuando se realice más de una importación.
+            La visualización del tipo de cambio para las operaciones con la moneda de la
+  RVIE      contabilidad del contribuyente, se homologa con valor de “0.000” utilizado en el
+            Portal.
+  RVIE      Se optimiza el proceso de descarga de archivo personalizado.
+  RCE.      Se muestra los importes de las columnas 19 y 20 en el detalle de los CP que serán
+  RVIE      enviados al Portal.
+  RCE,      Se homologa los valores de los resúmenes de la propuesta mostrados en el
+  RVIE      aplicativo cliente SIRE y en el Portal.
+

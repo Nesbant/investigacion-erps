@@ -7,10 +7,11 @@ normas:
   - RS 234-2006/SUNAT, art. 13 (información mínima y formatos) y anexos de tablas
   - RS 286-2009/SUNAT (Sistema de Libros Electrónicos y PLE), arts. 7–13
   - RS 108-2020/SUNAT, Anexo II (estructuras 3.7, 7.1, 8.1, 12.1, 13.1, 14.1 y tabla 13 del Anexo 3)
+  - RS 169-2015/SUNAT, Anexo 3 "Tablas" (última publicación completa; XLS oficial guardado el 02-11-2015)
   - RS 000112-2021/SUNAT, Anexos A y B (CAR en el Libro Diario, formato 5.1 campo 20)
 vigente_desde: 2010-08-01   # PLE 1.0 utilizable desde agosto de 2010 (RS 286-2009, art. 3)
 vigente_hasta: null
-fecha_verificacion: 2026-12-04
+fecha_verificacion: 2026-12-08
 nivel_evidencia: A
 estado: borrador
 validado_por: null
@@ -20,6 +21,7 @@ fuente_local:
   - sources/oficial/sire-ple/rs-108-2020-anexos.pdf (texto: sources/texto/rs-108-2020-anexos.txt)
   - sources/oficial/sire-ple/rs-108-2020.pdf (texto: sources/texto/rs-108-2020.txt)
   - sources/oficial/rs-112-2021-anexo.pdf (texto: sources/texto/rs-112-2021-anexo.txt)
+  - sources/oficial/ple/ple-anexo3-tablas.xls (texto: sources/texto/ple-anexo3-tablas.tsv; https://www.sunat.gob.pe/orientacion/amazon/ple/PLEAnexo3TABLASfinal.xls)
 ---
 
 Obligación por tramo de ingresos: [[PE-ACC-001]]. Ventas y Compras ya no van por PLE desde el período octubre de 2026: [[PE-ACC-004]]. Catálogos de CPE que alimentan estas tablas: [[PE-REF-001]].
@@ -123,12 +125,15 @@ Desde el 1-1-2021, el código UNSPSC o GTIN (campos 8–9) es obligatorio en 12.
 
 | Tabla | Contenido | Estado de la evidencia |
 |---|---|---|
-| 5 Tipo de existencia | Usado en 3.7, 12.1 y 13.1 (RS 234-2006 art. 13). Códigos de referencia: 01 mercaderías, 02 productos terminados, 03 materias primas, 04 envases, 05 materiales auxiliares, 06 suministros, 07 repuestos, 08 embalajes, 09 subproductos, 10 desechos y desperdicios, 91–99 otros | **[NV]** (texto de la tabla no obtenido) |
-| 6 Unidad de medida | Campo alfanumérico de hasta 3 caracteres (RS 108-2020). Códigos de referencia: 01 kilogramos, 06 gramos, 07 unidades, 08 litros, 12 cajas, 15 metros, 99 otros | **[NV]**. Ver si hoy acepta los códigos UN/ECE del catálogo 03 |
-| 10 Tipo de comprobante o documento | Equivale a la tabla 3 del SIRE (01 factura, 03 boleta, 07 NC, 08 ND, 09 guía remitente, 00 otros, etc.) | **[INFERENCIA]**: la tabla 3 de la RS 112-2021 está en local; la tabla 10 del PLE, no |
-| 12 Tipo de operación (kardex) | Códigos de referencia: 01 venta, 02 compra, 05 devolución recibida, 06 devolución entregada, 07 promoción, 08 premio, 09 donación, 10 salida a producción, 11 transferencia entre almacenes, 12 retiro, 13 mermas, 14 desmedros, 15 destrucción, 16 saldo inicial, 17 exportación, 18 importación, 19 entrada de producción, 21 entrada por transferencia entre almacenes, 28 ajuste por diferencia de inventario, 91–99 otros | **[NV]**. Los códigos 13 y 14 enlazan con [[PE-INV-002]] |
-| 13 Catálogo de existencias | **1** Naciones Unidas (UNSPSC), **3** GTIN, **9** otros | RS 108-2020, Anexo II (A) |
-| 14 Método de valuación | Usado en 3.7 y 13.1 | **[NV]** (contenido no obtenido) |
+| 5 Tipo de existencia | Usado en 3.7, 12.1 y 13.1. 01 mercaderías, 02 productos terminados, 03 materias primas, 04 envases, 05 materiales auxiliares, 06 suministros, 07 repuestos, 08 embalajes, 09 subproductos, 10 desechos y desperdicios, 91–98 otros 1–8, 99 otros. Nota de la tabla: los servicios de producción llevan un código distinto | XLS oficial Anexo 3 |
+| 6 Unidad de medida | Códigos **UN/ECE** de hasta 3 caracteres (62 códigos): KGM kilogramo, GRM gramo, NIU unidad (bienes), ZZ unidad (servicios), LTR litro, BX caja, MTR metro, TNE toneladas, etc. **Corrección:** la ficha daba códigos numéricos (01 kilogramos, 07 unidades…), que no figuran en la tabla oficial. El catálogo 03 del CPE puede traer más códigos que esta tabla **[NV]** | XLS oficial Anexo 3 |
+| 10 Tipo de comprobante o documento | 00 a 98, con huecos (no existen 38, 39, 47, 57–86, 90, 92–95). **No hay código 99.** Incluye 25 documento de atribución y 56 comprobante SEAE. En el SIRE equivale a la tabla 3 (RVIE) y la tabla 11 (RCE), que agregan reglas de serie y número | XLS oficial Anexo 3; correspondencia por títulos **[INFERENCIA]** |
+| 12 Tipo de operación (kardex) | 01 venta nacional, 02 compra nacional, 03/04 consignación recibida/entregada, 05/06 devolución recibida/entregada, **07 bonificación** (no "promoción"), 08 premio, 09 donación, 10 salida a producción, 11 salida por transferencia entre almacenes, 12 retiro, 13 mermas, 14 desmedros, 15 destrucción, 16 saldo inicial, 17 exportación, 18 importación, 19 entrada de producción, 20 entrada por devolución de producción, 21 entrada por transferencia entre almacenes, 22/23 entrada/salida por identificación errónea, 24 entrada por devolución del cliente, 25 salida por devolución al proveedor, 26/27 entrada/salida por servicio de producción, 28 ajuste por diferencia de inventario, 29/30 bienes en préstamo, 31/32 bienes en custodia, 33 muestras médicas, 34 publicidad, 35 gastos de representación, 36 retiro para entrega a trabajadores, 37 retiro por convenio colectivo, 38 retiro por sustitución de bien siniestrado, 91–98 otros 1–8, 99 otros. No es el "tipo de operación" del CPE (catálogo 51). 13 y 14 enlazan con [[PE-INV-002]] | XLS oficial Anexo 3 |
+| 13 Catálogo de existencias | **1** Naciones Unidas (UNSPSC), **3** GTIN, **9** otros. El XLS de 2015 dice "3 GS1 (EAN-UCC)"; la redacción vigente es la de la RS 042-2018 / 108-2020 | RS 108-2020, Anexo II (A) |
+| 14 Método de valuación | Usado en 3.7 y 13.1. 1 promedio ponderado, 2 PEPS, 3 existencias básicas, 4 detallista, 5 identificación específica, 9 otros | XLS oficial Anexo 3 |
+| 17 Plan de cuentas | 01 PCGE, 02 PCG revisado, 03–06 planes SBS, 07 Plan Contable Gubernamental, 99 otros. No distingue versiones del PCGE: el de 2026 iría con 01 salvo que SUNAT cree un código nuevo **[INFERENCIA]** | XLS oficial Anexo 3 |
+
+**Versión de las tablas.** SUNAT no publica un Anexo 3 consolidado después de la RS 169-2015: el PDF escaneado (`https://www.sunat.gob.pe/legislacion/superin/2015/anexo3-rs169-2015.pdf`) y el XLS son de 2015–2016. La única modificación posterior encontrada es la tabla 13 (RS 042-2018 y 108-2020). La tabla 2 del PLE solo tiene 0, 1, 4, 6, 7 y A; la tabla 1 del SIRE agrega B–G (la G, salvoconducto, por la RS 000138-2023). El SIRE tiene su propio "Anexo N.° 1 – Tablas" con otra numeración: PLE 2 → SIRE 1; PLE 4 → SIRE 2; PLE 10 → SIRE 3 y 11; PLE 11 → SIRE 4; PLE 35 → SIRE 16 **[INFERENCIA por títulos]**. El ERP guarda cada tabla con su origen (PLE o SIRE) y su versión.
 
 ## Entidades y estados
 
@@ -165,12 +170,14 @@ RUC sintético **20999999990** (dígito verificador calculado en [[PE-REF-001]])
 | 7 | Compra de octubre registrada en diciembre en el kardex | Estado 8 |
 | 8 | Corrección de una salida ya registrada en septiembre | Estado 9 y CUO original |
 | 9 | Almacén en local de un tercero | Campo 4 = `9999001` |
-| 10 | Primera línea del 12.1 en enero | Campo 17 = saldo inicial; tipo de operación 16 [NV] |
+| 10 | Primera línea del 12.1 en enero | Campo 17 = saldo inicial; tipo de operación 16 (tabla 12) |
 | 11 | Producto con GTIN en la factura de compra | Campos 8 = 3 y 9 = GTIN obligatorios desde 2021 |
+| 12 | Código de libro del Registro de Activos Fijos | **070100** (formato 7.1). `090100` es el Registro de Consignaciones (formato 9.1, RS 234-2006): usarlo para activos es incorrecto |
 
 ## Preguntas abiertas para el especialista
 
-- Texto vigente de las tablas 5, 6, 10, 12 y 14 del Anexo 3 (pendiente de descarga manual, ver `sources/urls-manual.txt`).
+- Texto de la tabla 13 tras la RS 042-2018 / 108-2020 (el XLS oficial sigue en la versión 2015).
+- ¿El PLE acepta unidades de medida del catálogo 03 del CPE que no están en la tabla 6?
 - Lista completa de campos del formato 5.1 y 6.1 vigentes y si existe el formato 5.3/5.4 (plan de cuentas).
 - Códigos de oportunidad (CC) del Libro de Inventarios y Balances y uso del día (DD).
 - Versión vigente del PLE en 2026 y tramos de obligación del PLE.

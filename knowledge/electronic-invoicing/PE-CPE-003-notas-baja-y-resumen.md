@@ -11,7 +11,7 @@ normas:
   - RS 300-2014/SUNAT (contingencia) [NV: PDF escaneado, sin texto]
 vigente_desde: 2023-01-06
 vigente_hasta: 2026-12-31   # baja, resumen diario, contingencia y catálogos 10 y 11 cambian el 2027-01-01 (PE-CPE-001)
-fecha_verificacion: 2026-12-04
+fecha_verificacion: 2026-12-08
 nivel_evidencia: A (plazos y condiciones de SEE-OSE) / B (catálogos, estructura XML, códigos de error y estados de ticket, de Greenter)
 estado: borrador
 validado_por: null
@@ -26,7 +26,7 @@ fuente_local:
 relacionadas: [PE-CPE-001, PE-CPE-002, PE-CPE-004]
 ---
 
-> **Sobre las fuentes.** El texto de la RS 117-2017 descargado es la **versión original de 2017**. Sus modificaciones a los plazos (RS 193-2020 y RS 000003-2023) sí se revisaron, pero puede haber otras sin revisar **[NV]**. Las resoluciones de SEE-Del (097-2012) y de contingencia (300-2014) están escaneadas y no se pudieron leer. El Excel de validaciones y las guías UBL de `cpe.sunat.gob.pe` dan **403** con descarga automática: quedan pendientes de descarga manual.
+> **Sobre las fuentes.** El texto de la RS 117-2017 descargado es la **versión original de 2017**. Sus modificaciones a los plazos (RS 193-2020 y RS 000003-2023) sí se revisaron, pero puede haber otras sin revisar **[NV]**. Las resoluciones de SEE-Del (097-2012) y de contingencia (300-2014) están escaneadas y no se pudieron leer. El Excel de validaciones v25-11-2026 ya está en local (`sources/oficial/cpe-vigente/`). Las guías UBL de `cpe.sunat.gob.pe` dan **403** con descarga automática. **No existe guía UBL 2.1 de resumen diario ni de comunicación de baja**: siguen en UBL 2.0 (la guía de resumen diario es de 11-01-2018), y el anexo de la RS 000048-2026 mantiene el "Anexo 9 – Estándar UBL 2.0" para ambos. Desde el 1-1-2027 el resumen diario agrega nombre del adquirente, tasa de IGV e IGV de gratuitas (ver PE-CPE-001).
 
 ## Definición funcional
 
@@ -221,7 +221,7 @@ Detalle de los endpoints y del nombre de los archivos: PE-CPE-004.
 | Reingreso de mercadería por devolución (07) | 20x Mercaderías | 69x Costo de ventas |
 | NC 01 o 02 (anulación) | Reverso total del asiento de venta (o 709) | 1212 |
 | NC 13 (corrige cuotas) | Sin asiento; solo cambia el vencimiento en cuentas por cobrar | |
-| ND por intereses por mora (01) | 1212 | 7721 Intereses sobre cuentas por cobrar comerciales **[NV: subcuenta]**; 40111 si está gravada **[NV: los intereses moratorios no están gravados con IGV; confirmar]** |
+| ND por intereses por mora (01) | 1212 | 7722 Rendimientos ganados – cuentas por cobrar comerciales; 40111 si está gravada **[NV: los intereses moratorios no están gravados con IGV; confirmar]** |
 | ND por aumento de valor (02) | 1212 | 70xx, 40111 |
 | Baja (RA o RC estado 3) de un documento no otorgado | Reversión del asiento si se llegó a contabilizar | |
 

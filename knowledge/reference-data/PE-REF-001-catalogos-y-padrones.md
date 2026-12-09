@@ -21,7 +21,7 @@ fuente_local:
   - sources/oficial/padron-buenos-contribuyentes.zip
   - sources/texto/rs-112-2021-anexo.txt
   - sources/texto/rs-040-2022-anexo.txt
-  - research_notes/Conocimiento ERP mercado peruano/datos_referencia_y_open_source.md (secundario)
+  - research/informes/conocimiento-erp-mercado-peruano/notas/datos_referencia_y_open_source.md (secundario)
 ---
 
 Uso: validaciones de [[PE-ACC-004]] (RUC con módulo 11, tipos de documento) y tablas de [[PE-ACC-005]]. Obligados al SIRE: [[PE-ACC-001]]. Cambios de catálogos de 2027: [[PE-CPE-001]].
@@ -40,7 +40,7 @@ Datos maestros que el ERP debe tener localmente, con versión y fecha de corte:
 
 ### 1. Catálogos CPE y GRE
 
-- Siguen siendo el **Anexo 8 de la RS 097-2012/SUNAT**; la versión operativa está en los Excel de reglas de validación de cpe.sunat.gob.pe (research_notes, nivel A/C).
+- Siguen siendo el **Anexo 8 de la RS 097-2012/SUNAT**; la versión operativa está en los Excel de reglas de validación de cpe.sunat.gob.pe (notas de investigación, nivel A/C).
 - cpe.sunat.gob.pe responde 403 con desafío de Cloudflare a la descarga automatizada (comprobado el 2026-12-04 con `cpe.sunat.gob.pe/estructura-de-archivos`). La descarga es **manual** (ver `sources/urls-manual.txt`).
 - Inventario tomado de `greenter/sunat-catalog` v1.0.0, generado desde los Excel (nivel C):
 
@@ -61,14 +61,14 @@ Fuente: `sources/repos/thegreenter_sunat-catalog/README.md` y `resources/{cpe,gr
 
 | Dato | Valor | Fuente |
 |---|---|---|
-| URL | `http://www2.sunat.gob.pe/padron_reducido_ruc.zip` (y `padron_reducido_local_anexo.zip` para locales anexos) | Página SUNAT citada en research_notes (A) |
+| URL | `http://www2.sunat.gob.pe/padron_reducido_ruc.zip` (y `padron_reducido_local_anexo.zip` para locales anexos) | Página SUNAT citada en notas de investigación (A) |
 | Tamaño comprimido | 396 043 854 bytes (~396 MB) | Cabecera HTTP, 2026-12-04 |
 | Tamaño descomprimido | 1 585 746 224 bytes (~1,6 GB), un solo archivo `padron_reducido_ruc.txt` | Cabecera local del ZIP leída con descarga parcial, 2026-12-04 |
 | Frecuencia | Diaria (`Last-Modified: Fri, 04 Dec 2026 07:42:12 GMT`) | Cabecera HTTP |
 | Formato | TXT separado por `|` con `|` al final, salto LF, codificación compatible con Latin-1 | Lectura parcial **[INFERENCIA]** sobre la codificación |
 | Columnas (15) | RUC, nombre o razón social, **estado del contribuyente**, **condición de domicilio**, ubigeo, tipo de vía, nombre de vía, código de zona, tipo de zona, número, interior, lote, departamento, manzana, kilómetro | Cabecera del TXT |
 | Sin datos | `-` | Lectura parcial |
-| No trae | CIIU, régimen tributario, condición de agente | research_notes (A) |
+| No trae | CIIU, régimen tributario, condición de agente | notas de investigación (A) |
 
 Valores observados en las primeras ~409 000 filas (muestra, no el universo). **Vienen truncados a 20 caracteres**:
 
@@ -90,7 +90,7 @@ Fuente: ZIP locales en `sources/oficial/` (descargados el 2026-12-04). Las líne
 ### 4. Ubigeo
 
 - SUNAT exige en CPE y GRE el **ubigeo del INEI**: el catálogo 13 lo define como "Catálogo de ubigeos del INEI" y apunta al dataset del INEI en datosabiertos.gob.pe (`resources/cpe/catalogs/13.php` de Greenter, tomado del Excel 26.08.2026).
-- SUNAT usa cortes anuales del INEI (por ejemplo, "códigos de Ubicación Geográfica del INEI al 2022") (research_notes, A).
+- SUNAT usa cortes anuales del INEI (por ejemplo, "códigos de Ubicación Geográfica del INEI al 2022") (notas de investigación, A).
 - **RENIEC usa otra codificación**, no totalmente equivalente a la del INEI. Solo hay fuentes secundarias: el repositorio jmcastagnetto/ubigeo publica tablas de equivalencia por departamento, provincia y distrito. **[NV]** Ejemplos que se suelen citar, sin verificar: Lima es 15 en INEI y 14 en RENIEC; Callao es 07 en INEI y 24 en RENIEC. **[NV]**
 - El ubigeo del padrón reducido no dice qué codificación usa. **[NV]** [INFERENCIA]: es INEI, por coherencia con el catálogo 13.
 - Consecuencia: guardar el ubigeo INEI como clave, con la fecha de corte, y una tabla de equivalencias RENIEC solo si se integra con datos del DNI.
@@ -152,7 +152,7 @@ Verificación hecha el 2026-12-04 con un script propio:
 ### Versionado
 
 - Catálogos: clave compuesta `(fuente CPE|GRE, catálogo, versión del Excel DD.MM.AAAA)`; guardar el SHA-256 del Excel.
-- Tablas PLE/SIRE: `(régimen PLE|SIRE, n.° de tabla, resolución de origen)` (research_notes, inferencia).
+- Tablas PLE/SIRE: `(régimen PLE|SIRE, n.° de tabla, resolución de origen)` (notas de investigación, inferencia).
 - Padrones: fecha `Last-Modified` + hash del ZIP; recarga diaria del reducido y semanal (o por cambio de `Last-Modified`) de los demás **[INFERENCIA]**.
 
 ## Entidades y estados
@@ -171,7 +171,7 @@ Verificación hecha el 2026-12-04 con un script propio:
 | Padrón reducido | ZIP HTTP; descarga completa diaria (~396 MB) o por cabecera `Last-Modified` | Sí |
 | Retención y buenos contribuyentes | ZIP HTTP pequeño | Sí |
 | Ubigeo INEI | Dataset en datosabiertos.gob.pe | Por confirmar **[NV]** |
-| DNI | Convenio con RENIEC (con costo); los privados hacen scraping (research_notes, E) | Fuera de alcance |
+| DNI | Convenio con RENIEC (con costo); los privados hacen scraping (notas de investigación, E) | Fuera de alcance |
 
 ## Impacto contable (cuentas PCGE 2019 / 2026)
 

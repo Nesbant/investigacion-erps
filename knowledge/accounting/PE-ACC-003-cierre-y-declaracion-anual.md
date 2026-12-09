@@ -13,7 +13,7 @@ normas:
   - Ley 29720, art. 5, y Res. SMV 011-2012-SMV/01 (ver advertencia sobre su vigencia)
 vigente_desde: 2017-01-01      # tasa de 29,5 % (D. Leg. 1261)
 vigente_hasta: null
-fecha_verificacion: 2026-12-04
+fecha_verificacion: 2026-12-08
 nivel_evidencia: A
 estado: borrador
 validado_por: null
@@ -83,7 +83,7 @@ Diseño: el ERP produce los estados desde el mapeo cuenta → rubro, versionado 
 - **Cronograma del ejercicio 2025** (RS 000386-2025/SUNAT):
   - General (ingresos netos 2024 > 1 700 UIT, inicio de actividades en 2025, grupos económicos de la Ley 31112, fuera de la Ley 31940): del 26-mar-2026 al 10-abr-2026 según el último dígito del RUC; buenos contribuyentes, 13-abr-2026.
   - Personas naturales y MYPE de la Ley 31940 (ingresos 2024 ≤ 1 700 UIT): del 27-may-2026 al 9-jun-2026; buenos contribuyentes, 10-jun-2026.
-- Cronograma del ejercicio 2026 (se declara en 2027): no publicado o no ubicado al 4-12-2026. **[NV]** Debe guardarse como parámetro por ejercicio.
+- Cronograma del ejercicio 2026 (se declara en 2027): no publicado al 8-12-2026 (el del 2025 salió el 30-12-2025). **[NV]** Debe guardarse como parámetro por ejercicio.
 - Las diferencias temporales y permanentes obligan a ajustar el resultado contable en la DJ. La forma de contabilizar no hace perder una deducción, salvo que la ley la condicione al registro contable (Reglamento LIR art. 33).
 
 ### Adiciones y deducciones típicas
@@ -113,6 +113,7 @@ Diseño: tabla `ajuste_tributario(ejercicio, concepto, tipo [temporal|permanente
 | Reparto | 50 % por días efectivamente laborados (incluye descanso pre y postnatal y ausencias que la ley considera asistencias); 50 % por remuneraciones | art. 2 (modif. Ley 30792); D.S. 009-98-TR arts. 4 y 6 |
 | Tope por trabajador | 18 remuneraciones mensuales "vigentes al cierre del ejercicio" (ley). Para el remanente, el reglamento toma como base el **promedio mensual** de las remuneraciones del ejercicio. El remanente va a FONDOEMPLEO y, si la región supera 2 200 UIT de remanente en el ejercicio, al gobierno regional (excepto Lima y Callao) | D. Leg. 892 arts. 2 y 3 (modif. Ley 28756); D.S. 009-98-TR arts. 7 y 8 (modif. D.S. 017-2011-TR) |
 | Jornada parcial | Participa en proporción a la jornada | art. 5 |
+| Descanso médico por accidente de trabajo o enfermedad ocupacional | Participa en igualdad de condiciones (los días de descanso acreditado no reducen su parte) | art. 5, párrafo incorporado por la Ley 29783 (5.ª DCM) |
 | Exclusión por tamaño | No participan los trabajadores de cooperativas, autogestionarias, sociedades civiles y **empresas que no excedan de 20 trabajadores** | Guía del MTPE (nota 2). La norma de rango legal que contiene la exclusión no se ubicó en el texto actualizado **[NV]** |
 | Conteo de trabajadores | Suma de trabajadores de cada mes (si varía en el mes, el mayor número) ÷ 12; la fracción ≥ 0,5 sube a la unidad. Cuenta a los contratados directamente: indeterminados, modales y a tiempo parcial | D.S. 009-98-TR art. 2 |
 | Plazo de pago | 30 días naturales desde el vencimiento de la DJ anual; después genera interés moratorio previo requerimiento escrito | art. 6 |

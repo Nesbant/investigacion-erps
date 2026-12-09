@@ -24,7 +24,7 @@ Software propietario por segmento: gran 81,7 %, mediana 82,8 %, pequeña 54,8 %,
 
 El informe aclara que **es la primera vez que el ERP se mide por separado**; antes se agrupaba con otros sistemas de gestión. No hay serie histórica comparable.
 
-## Lectura para quien construye ERP
+## Lectura para TWNSTUDIOS
 
 - **Mercado poco penetrado:** menos de 1 de cada 10 empresas formales (ventas ≥ 50 UIT) declara usar ERP. El espacio está sobre todo en pymes que hoy operan con contador externo, facturador y hojas de cálculo.
 - **El desarrollo a medida existe y crece con el tamaño:** 1 de cada 5 grandes empresas y casi 1 de cada 5 medianas desarrollaron su propio software. Es el segmento natural de una software factory.

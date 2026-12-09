@@ -1,8 +1,8 @@
-# Plan de investigación: ingeniería de ERP para Perú
+# Plan de investigación: ERP Engineering Perú — TWNSTUDIOS
 
-> Versión 0.3 · 4 de diciembre de 2026 · Borrador para revisión
+> Versión 0.3 · 4 de diciembre de 2026 · Borrador para revisión de Sagar
 > Base: propuesta inicial (v0.1) + primera ronda de investigación (v0.2) + investigación profunda por dominio (v0.3).
-> Detalle y fuentes de la segunda ronda: [`reports/Conocimiento ERP mercado peruano.md`](reports/Conocimiento%20ERP%20mercado%20peruano.md); notas en `research_notes/Conocimiento ERP mercado peruano/`.
+> Detalle y fuentes de la segunda ronda: [`research/informes/conocimiento-erp-mercado-peruano/informe.md`](research/informes/conocimiento-erp-mercado-peruano/informe.md); notas en `research/informes/conocimiento-erp-mercado-peruano/notas/`.
 > Ningún hallazgo de este documento está validado por un contador o especialista tributario.
 
 ---
@@ -31,7 +31,7 @@ La segunda ronda (v0.3) refuerza la conclusión: **el riesgo de un ERP peruano n
 | 2 | Ficha con "vigencia normativa" como un campo | Ficha con `vigente_desde`, `vigente_hasta`, `normas` (número exacto), `fecha_verificacion`, `nivel_evidencia`, `validado_por` | La volatilidad normativa observada (sección 2) |
 | 3 | No existía | Nueva línea **G. Vigilancia normativa** (sección 4) | Ídem |
 | 4 | Benchmark: STARSOFT, CONCAR, Ofisis, Odoo, SAP B1, Softland | Fusionar Ofisis/Softland; agregar **Defontana** (citado entre los más usados) y un proveedor de facturación/OSE (p. ej. Nubefact o Digiflow) | Ofisis es de Softland; falta la capa CPE |
-| 5 | Metas: 150 fichas, 200 casos en 12 semanas | Metas por calidad: % de fichas P0 con validación profesional | Con una sola persona y sin contador asignado, 150 fichas sin validar valen poco |
+| 5 | Metas: 150 fichas, 200 casos en 12 semanas | Metas por calidad: % de fichas P0 con validación profesional | Con un practicante y sin contador asignado, 150 fichas sin validar valen poco |
 | 6 | Validación con contadores (nivel D) sin responsable | Definir **un contador colegiado aliado** y presupuesto de horas | Sin esto, nada pasa de "pendiente de revisión" |
 | 7 | Enlaces con `utm_source=chatgpt.com` | Enlaces limpios a fuente oficial | Trazabilidad |
 | 8 | Casos de prueba sin regla de datos | Casos de prueba solo con **datos sintéticos**; nunca datos de clientes | Ley 29733 y su reglamento (sección 2.9) |
@@ -204,7 +204,7 @@ Son candidatos a reglas del `AGENTS.md` del repositorio de conocimiento:
 9. **Los catálogos se versionan por fuente** (CPE frente a GRE) y por fecha del Excel, no como tabla global.
 10. **El documento de sustento real viaja con cada movimiento de inventario** (tipo, serie y número, código de tabla 12), nunca la secuencia interna.
 11. **Las dependencias no oficiales son opcionales y reemplazables** (consultas DNI o TC por scraping, módulos de pago de Odoo).
-12. **Las licencias se evalúan antes de reutilizar**: MIT, BSD y Apache se aceptan; AGPL y GPL requieren decisión explícita del responsable del proyecto.
+12. **Las licencias se evalúan antes de reutilizar**: MIT, BSD y Apache se aceptan; AGPL y GPL requieren decisión explícita de Sagar.
 
 ---
 
@@ -266,6 +266,8 @@ validado_por: null
 
 ## 5.1 Fichas candidatas
 
+> **Histórico.** El estado actual de las fichas, escritas y planificadas, está en `docs/registro-fichas.md`. Esta tabla no se actualiza.
+
 Además de las tres piloto (detracciones, CPE factura, SIRE ventas):
 
 | ID | Ficha | Prioridad |
@@ -308,24 +310,24 @@ Además de las tres piloto (detracciones, CPE factura, SIRE ventas):
 | 8 | ~~Confirmar tasas AFP y RMA de diciembre de 2026 en la SBS~~ Parcial: `knowledge/payroll/PE-LAB-003` (tabla SBS de agosto de 2026; la web de la SBS bloquea clientes automáticos; diciembre por confirmar a mano) | Hoy solo fuente E | P1 |
 | 9 | ~~Leer arts. 21, 22, 35 y 62 del Reglamento LIR y LIR~~ Hecho: `knowledge/fixed-assets/PE-AF-001`, `knowledge/inventory/PE-INV-002` y `PE-ACC-001` actualizada (art. 35: ingresos del ejercicio anterior con UIT del ejercicio en curso) | Kardex, valuación y activos | P1 |
 | 10 | Pedir a la CCE o a un banco el algoritmo del CCI y, vía primer cliente, los layouts bancarios | Validación y pagos | P1 |
-| 11 | ~~Revisar INEI TIC 2023 (uso de software) y abrir cada tesis citada~~ Hecho: `research/industry-cases/inei-tic-empresas-2023-uso-erp.md` (9,6 % de empresas con ERP) y `research/academic-research/tesis-erp-peru.md` (17 de 22 verificadas + 5 nuevas; ninguna con modelo E-R) | Benchmark y academia | P2 |
-| 12 | ~~Documentar Odoo Enterprise `l10n_pe_edi` y partners SAP B1 en Perú~~ Hecho: `research/industry-cases/benchmark-odoo-enterprise-y-sap-b1-peru.md` (Odoo 19 no documenta retenciones, percepciones ni SIRE por API; SAP B1 depende de add-ons) | Benchmark | P2 |
+| 11 | ~~Revisar INEI TIC 2023 (uso de software) y abrir cada tesis citada~~ Hecho: `research/casos-industria/inei-tic-empresas-2023-uso-erp.md` (9,6 % de empresas con ERP) y `research/academico/tesis-erp-peru.md` (17 de 22 verificadas + 5 nuevas; ninguna con modelo E-R) | Benchmark y academia | P2 |
+| 12 | ~~Documentar Odoo Enterprise `l10n_pe_edi` y partners SAP B1 en Perú~~ Hecho: `research/casos-industria/benchmark-odoo-enterprise-y-sap-b1-peru.md` (Odoo 19 no documenta retenciones, percepciones ni SIRE por API; SAP B1 depende de add-ons) | Benchmark | P2 |
 
 ---
 
 ## 5.3 Fe de erratas del informe de investigación
 
-El informe `reports/Conocimiento ERP mercado peruano.md` se conserva como estaba; estas correcciones prevalecen:
+El informe `research/informes/conocimiento-erp-mercado-peruano/informe.md` se conserva como estaba; estas correcciones prevalecen:
 
 | Dato del informe | Corrección | Fuente |
 |---|---|---|
-| "UNI 2023: una microempresa cumplió el 31 % de los FCE" | La URL citada es otra tesis (UNI 2025, TIC en una minera). El 31 % viene de una tesis de la U. La Salle (Arequipa, 2023), aún sin abrir | `research/academic-research/tesis-erp-peru.md` |
+| "UNI 2023: una microempresa cumplió el 31 % de los FCE" | La URL citada es otra tesis (UNI 2025, TIC en una minera). El 31 % viene de una tesis de la U. La Salle (Arequipa, 2023), aún sin abrir | `research/academico/tesis-erp-peru.md` |
 | Tesis de ESAN | Es un artículo de 2008, no una tesis | ídem |
 | Tasas de depreciación "solo con fuente E" | Confirmadas en el art. 22 del Reglamento LIR | PE-AF-001 |
 | "IGV MYPE: 10,5 % vs. 8 %, sin resolver" | Las dos cifras son correctas: 8 % es solo IGV; 10,5 % incluye el IPM | PE-TAX-011 |
 | "D.S. 205-2026-EF: lista de exceptuados, solo blog" | Confirmado en El Peruano; son entidades, no bienes | PE-TAX-012 |
 | "Ingresos del ejercicio anterior o en curso (art. 35)" | Ejercicio precedente, con UIT del ejercicio en curso | PE-ACC-001 |
-| "No hay cuota de mercado de ERP" | Sigue sin cuota por proveedor, pero el INEI mide adopción: 9,6 % de empresas con ventas ≥ 50 UIT | `research/industry-cases/` |
+| "No hay cuota de mercado de ERP" | Sigue sin cuota por proveedor, pero el INEI mide adopción: 9,6 % de empresas con ventas ≥ 50 UIT | `research/casos-industria/` |
 
 ---
 
@@ -333,7 +335,7 @@ El informe `reports/Conocimiento ERP mercado peruano.md` se conserva como estaba
 
 | Fase | Semanas | Alcance | Salida |
 |---|---|---|---|
-| 0 | 1 | Crear repo, plantilla, vigilancia normativa, 3 fichas piloto | Plantilla validada por el responsable |
+| 0 | 1 | Crear repo, plantilla, vigilancia normativa, 3 fichas piloto | Plantilla validada con Sagar |
 | 1 | 2–3 | Caracterización empresarial (regímenes, umbrales en UIT, obligaciones por régimen) | Matriz de obligaciones |
 | 2 | 4–6 | P0: CPE, SIRE, retenciones/detracciones/percepciones, PCGE | Fichas P0 + catálogos en `reference-data/` |
 | 3 | 7–8 | P0: tesorería, compras, ventas (flujos con excepciones) | Diagramas de flujo + casos de prueba |
@@ -344,7 +346,7 @@ Sigue siendo referencial. P1 (inventarios, importaciones, planillas, producción
 
 ---
 
-## 7. Decisiones pendientes
+## 7. Decisiones pendientes (para Sagar)
 
 1. ¿Se aprueba crear el repositorio `erp-engineering-peru` y dónde se aloja?
 2. ¿Hay presupuesto o un contador aliado para la validación (fase 4)?

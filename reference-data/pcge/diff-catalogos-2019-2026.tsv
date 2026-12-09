@@ -1,0 +1,1909 @@
+codigo	estado	nombre_2019	nombre_2026
+10	CAMBIA	EFECTIVO Y EQUIVALENTES DE EFECTIVO	EFECTIVO Y EQUIVALENTES AL EFECTIVO
+101	igual	Caja	Caja
+102	igual	Fondos fijos	Fondos fijos
+103	igual	Efectivo y cheques en tránsito	Efectivo y cheques en tránsito
+1031	igual	Efectivo en tránsito	Efectivo en tránsito
+1032	igual	Cheques en tránsito	Cheques en tránsito
+104	igual	Cuentas corrientes en instituciones financieras	Cuentas corrientes en instituciones financieras
+1041	igual	Cuentas corrientes operativas	Cuentas corrientes operativas
+1042	igual	Cuentas corrientes para fines específicos	Cuentas corrientes para fines específicos
+105	CAMBIA	Otros equivalentes de efectivo	Otros equivalentes al efectivo
+1051	CAMBIA	Otro equivalentes de efectivo	Otros equivalentes al efectivo
+106	igual	Depósitos en instituciones financieras	Depósitos en instituciones financieras
+1061	igual	Depósitos de ahorro	Depósitos de ahorro
+1062	igual	Depósitos a plazo	Depósitos a plazo
+107	igual	Fondos sujetos a restricción	Fondos sujetos a restricción
+1071	igual	Fondos en garantía	Fondos en garantía
+1072	igual	Fondos retenidos por mandato de la autoridad	Fondos retenidos por mandato de la autoridad
+1073	igual	Otros fondos sujetos a restricción	Otros fondos sujetos a restricción
+11	igual	INVERSIONES FINANCIERAS	INVERSIONES FINANCIERAS
+111	CAMBIA	Inversiones mantenidas para negociación	Inversiones financieras medidas al costo amortizado
+1111	CAMBIA	Valores emitidos o garantizados por el Estado	Instrumentos de deuda
+1112	ELIMINADA	Valores emitidos por el sistema financiero	
+1113	ELIMINADA	Valores emitidos por entidades	
+1114	ELIMINADA	Otros títulos representativos de deuda	
+1115	ELIMINADA	Participaciones en entidades	
+1119	NUEVA		Otros instrumentos financieros
+112	ELIMINADA	Otras inversiones financieras	
+1121	CAMBIA	Otras inversiones financieras	Instrumentos de deuda
+11212	ELIMINADA	Valor Razonable	
+1122	NUEVA		Instrumentos de patrimonio
+1123	NUEVA		Derivados financieros
+1129	NUEVA		Otros instrumentos financieros
+113	ELIMINADA	Activos financieros – Acuerdo de compra	
+1131	CAMBIA	Inversiones mantenidas para negociación – Acuerdo de compra	Instrumentos de deuda
+11311	ELIMINADA	Costo	
+11312	ELIMINADA	Valor Razonable	
+1132	CAMBIA	Otras inversiones financieras	Instrumentos de patrimonio
+11321	ELIMINADA	Costo	
+11322	ELIMINADA	Valor Razonable	
+1139	NUEVA		Otros instrumentos financieros
+12	igual	CUENTAS POR COBRAR COMERCIALES – TERCEROS	CUENTAS POR COBRAR COMERCIALES – TERCEROS
+121	igual	Facturas, boletas y otros comprobantes por cobrar	Facturas, boletas y otros comprobantes por cobrar
+1211	igual	No emitidas	No emitidas
+1212	CAMBIA	Emitidas en cartera	En cartera
+1213	igual	En cobranza	En cobranza
+1214	igual	En descuento	En descuento
+122	CAMBIA	Anticipos de clientes	Anticipos recibidos
+123	igual	Letras por cobrar	Letras por cobrar
+1232	igual	En cartera	En cartera
+1233	igual	En cobranza	En cobranza
+1234	igual	En descuento	En descuento
+13	igual	CUENTAS POR COBRAR COMERCIALES – RELACIONADAS	CUENTAS POR COBRAR COMERCIALES – RELACIONADAS
+131	igual	Facturas, boletas y otros comprobantes por cobrar	Facturas, boletas y otros comprobantes por cobrar
+1311	igual	No emitidas	No emitidas
+1312	igual	En cartera	En cartera
+1313	igual	En cobranza	En cobranza
+1314	igual	En descuento	En descuento
+132	igual	Anticipos recibidos	Anticipos recibidos
+1321	igual	Anticipos recibidos	Anticipos recibidos
+133	igual	Letras por cobrar	Letras por cobrar
+1331	ELIMINADA	En cartera	
+1332	CAMBIA	En cobranza	En cartera
+1333	CAMBIA	En descuento	En cobranza
+1334	NUEVA		En descuento
+14	ELIMINADA	CUENTAS POR COBRAR AL PERSONAL, A LOS ACCIONISTAS (SOCIOS) y	
+141	igual	Personal	Personal
+1411	igual	Préstamos	Préstamos
+1412	igual	Adelanto de remuneraciones	Adelanto de remuneraciones
+1413	igual	Entregas a rendir cuenta	Entregas a rendir cuenta
+1419	igual	Otras cuentas por cobrar al personal	Otras cuentas por cobrar al personal
+142	igual	Accionistas (o socios)	Accionistas (o socios)
+1421	igual	Suscripciones por cobrar a socios o accionistas	Suscripciones por cobrar a socios o accionistas
+1422	igual	Préstamos	Préstamos
+143	igual	Directores	Directores
+1431	igual	Préstamos	Préstamos
+1432	igual	Adelanto de dietas	Adelanto de dietas
+1433	igual	Entregas a rendir cuenta	Entregas a rendir cuenta
+149	igual	Diversas	Diversas
+15	NUEVA		ACTIVOS DEL CONTRATO Y COSTOS DE CONTRATOS CON CLIENTES
+151	NUEVA		Activos del contrato
+152	NUEVA		Costos para obtener contratos
+1521	NUEVA		Comisiones
+1522	NUEVA		Costos de obtención de contrato PPA
+1523	NUEVA		Otros
+153	NUEVA		Costos para cumplir con el contrato
+1531	NUEVA		Mano de obra directa
+1532	NUEVA		Materiales directos
+1533	NUEVA		Supervisión de contrato
+1534	NUEVA		Otros
+16	igual	CUENTAS POR COBRAR DIVERSAS – TERCEROS	CUENTAS POR COBRAR DIVERSAS – TERCEROS
+161	igual	Préstamos	Préstamos
+1611	igual	Con garantía	Con garantía
+1612	igual	Sin garantía	Sin garantía
+162	igual	Reclamaciones a terceros	Reclamaciones a terceros
+1621	igual	Compañías aseguradoras	Compañías aseguradoras
+1622	igual	Transportadoras	Transportadoras
+1623	igual	Servicios públicos	Servicios públicos
+1624	igual	Tributos	Tributos
+1629	igual	Otras	Otras
+163	igual	Intereses, regalías y dividendos	Intereses, regalías y dividendos
+1631	igual	Intereses	Intereses
+1632	igual	Regalías	Regalías
+1633	igual	Dividendos	Dividendos
+164	igual	Depósitos otorgados en garantía	Depósitos otorgados en garantía
+1641	igual	Préstamos de instituciones financieras	Préstamos de instituciones financieras
+1642	igual	Préstamos de instituciones no financieras	Préstamos de instituciones no financieras
+1643	igual	Depósitos en garantía por alquileres	Depósitos en garantía por alquileres
+1649	igual	Otros depósitos en garantía	Otros depósitos en garantía
+165	igual	Venta de activo inmovilizado	Venta de activo inmovilizado
+1651	CAMBIA	Inversión mobiliaria	Inversiones Financieras
+1652	igual	Propiedades de inversión	Propiedades de inversión
+1653	CAMBIA	Propiedad, planta y equipo	Propiedades, planta y equipo
+1654	CAMBIA	Intangibles	Activos intangibles
+1655	igual	Activos biológicos	Activos biológicos
+1659	igual	Otros activos inmovilizados	Otros activos inmovilizados
+166	ELIMINADA	Activos por instrumentos financieros	
+1661	ELIMINADA	Instrumentos financieros primarios	
+1662	ELIMINADA	Instrumentos financieros derivados	
+167	igual	Tributos por acreditar	Tributos por acreditar
+1671	CAMBIA	Pagos a cuenta del impuesto a la renta	Pagos a cuenta del impuesto a las ganancias
+1672	igual	Pagos a cuenta de ITAN	Pagos a cuenta de ITAN
+1673	igual	IGV por acreditar en compras	IGV por acreditar en compras
+1674	igual	IGV por acreditar no domiciliados	IGV por acreditar no domiciliados
+1675	igual	Obras por impuestos	Obras por impuestos
+169	igual	Otras cuentas por cobrar diversas	Otras cuentas por cobrar diversas
+1691	igual	Entregas a rendir cuenta a terceros	Entregas a rendir cuenta a terceros
+1699	igual	Otras cuentas por cobrar diversas	Otras cuentas por cobrar diversas
+17	igual	CUENTAS POR COBRAR DIVERSAS – RELACIONADAS	CUENTAS POR COBRAR DIVERSAS – RELACIONADAS
+171	igual	Préstamos	Préstamos
+1711	igual	Con garantía	Con garantía
+1712	igual	Sin garantía	Sin garantía
+173	igual	Intereses, regalías y dividendos	Intereses, regalías y dividendos
+1731	igual	Intereses	Intereses
+1732	igual	Regalías	Regalías
+1733	igual	Dividendos	Dividendos
+174	igual	Depósitos otorgados en garantía	Depósitos otorgados en garantía
+1741	igual	Préstamos de instituciones financieras	Préstamos de instituciones financieras
+1742	igual	Préstamos de instituciones no financieras	Préstamos de instituciones no financieras
+1743	igual	Depósitos en garantía por alquileres	Depósitos en garantía por alquileres
+1749	igual	Otros depósitos en garantía	Otros depósitos en garantía
+175	igual	Venta de activo inmovilizado	Venta de activo inmovilizado
+1751	CAMBIA	Inversión mobiliaria	Inversiones financieras
+1752	igual	Propiedades de inversión	Propiedades de inversión
+1753	CAMBIA	Propiedad, planta y equipo	Propiedades, planta y equipo
+1754	CAMBIA	Intangibles	Activos intangibles
+1755	igual	Activos biológicos	Activos biológicos
+1759	igual	Otros activos inmovilizados	Otros activos inmovilizados
+176	ELIMINADA	Activos por instrumentos financieros	
+1761	ELIMINADA	Instrumentos financieros primarios	
+1762	ELIMINADA	Instrumentos financieros derivados	
+179	igual	Otras cuentas por cobrar diversas	Otras cuentas por cobrar diversas
+18	igual	SERVICIOS Y OTROS CONTRATADOS POR ANTICIPADO	SERVICIOS Y OTROS CONTRATADOS POR ANTICIPADO
+181	ELIMINADA	Costos financieros	
+182	igual	Seguros	Seguros
+183	igual	Alquileres	Alquileres
+184	ELIMINADA	Primas pagadas por opciones	
+185	ELIMINADA	Mantenimiento de activos inmovilizados	
+189	igual	Otros gastos contratados por anticipado	Otros gastos contratados por anticipado
+19	CAMBIA	ESTIMACIÓN DE CUENTAS DE COBRANZA DUDOSA	DETERIORO POR PÉRDIDA CREDITICIA ESPERADA O INCURRIDA
+191	igual	Cuentas por cobrar comerciales – Terceros	Cuentas por cobrar comerciales – Terceros
+1911	igual	Facturas, boletas y otros comprobantes por cobrar	Facturas, boletas y otros comprobantes por cobrar
+1913	igual	Letras por cobrar	Letras por cobrar
+192	igual	Cuentas por cobrar comerciales – Relacionadas	Cuentas por cobrar comerciales – Relacionadas
+1921	igual	Facturas, boletas y otros comprobantes por cobrar	Facturas, boletas y otros comprobantes por cobrar
+1923	igual	Letras por cobrar	Letras por cobrar
+193	igual	Cuentas por cobrar al personal, a los accionistas (socios) y directores	Cuentas por cobrar al personal, a los accionistas (socios) y directores
+1931	igual	Personal	Personal
+1932	igual	Accionistas (o socios)	Accionistas (o socios)
+1933	igual	Directores	Directores
+1939	igual	Diversas	Diversas
+194	igual	Cuentas por cobrar diversas – Terceros	Cuentas por cobrar diversas – Terceros
+1941	igual	Préstamos	Préstamos
+1942	igual	Reclamaciones a terceros	Reclamaciones a terceros
+1943	igual	Intereses, regalías y dividendos	Intereses, regalías y dividendos
+1944	igual	Depósitos otorgados en garantía	Depósitos otorgados en garantía
+1945	CAMBIA	Venta de activo inmovilizado	Venta de propiedades, planta y equipo
+1946	igual	Activos por instrumentos financieros	Activos por instrumentos financieros
+1949	igual	Otras cuentas por cobrar diversas	Otras cuentas por cobrar diversas
+195	igual	Cuentas por cobrar diversas – Relacionadas	Cuentas por cobrar diversas – Relacionadas
+1951	igual	Préstamos	Préstamos
+1953	igual	Intereses, regalías y dividendos	Intereses, regalías y dividendos
+1954	igual	Depósitos otorgados en garantía	Depósitos otorgados en garantía
+1955	CAMBIA	Venta de activo inmovilizado	Venta de propiedades, planta y equipo
+1956	igual	Activos por instrumentos financieros	Activos por instrumentos financieros
+1957	NUEVA		Préstamo a largo plazo a asociadas / negocios conjuntos
+1959	igual	Otras cuentas por cobrar diversas	Otras cuentas por cobrar diversas
+196	NUEVA		Activos del contrato
+20	igual	MERCADERÍAS	MERCADERIAS
+201	igual	Mercaderías	Mercaderías
+2011	igual	Mercaderías	Mercaderías
+20111	igual	Costo	Costo
+20114	igual	Valor razonable	Valor razonable
+21	igual	PRODUCTOS TERMINADOS	PRODUCTOS TERMINADOS
+211	igual	Productos terminados	Productos terminados
+2111	igual	Productos terminados	Productos terminados
+21111	NUEVA		Costo
+21114	NUEVA		Valor razonable
+215	CAMBIA	Inventario de servicios terminados	Inventario de servicios prestados
+2151	CAMBIA	Servicios terminados	Servicios prestados
+21511	igual	Costo	Costo
+22	igual	SUBPRODUCTOS, DESECHOS Y DESPERDICIOS	SUBPRODUCTOS, DESECHOS Y DESPERDICIOS
+221	igual	Subproductos	Subproductos
+222	igual	Desechos y desperdicios	Desechos y desperdicios
+23	igual	PRODUCTOS EN PROCESO	PRODUCTOS EN PROCESO
+231	igual	Productos en proceso	Productos en proceso
+2311	igual	Productos en proceso	Productos en proceso
+23111	NUEVA		Costo
+23113	NUEVA		Costos por préstamos
+235	igual	Inventario de servicios en proceso	Inventario de servicios en proceso
+2351	igual	Servicios en proceso	Servicios en proceso
+23511	NUEVA		Costo
+24	igual	MATERIAS PRIMAS	MATERIAS PRIMAS
+241	igual	Materias primas	Materias primas
+2411	igual	Materias primas	Materias primas
+24111	igual	Costo	Costo
+24114	igual	Valor razonable	Valor razonable
+25	igual	MATERIALES AUXILIARES, SUMINISTROS Y REPUESTOS	MATERIALES AUXILIARES, SUMINISTROS Y REPUESTOS
+251	igual	Materiales auxiliares	Materiales auxiliares
+252	igual	Suministros	Suministros
+2521	igual	Combustibles	Combustibles
+2522	igual	Lubricantes	Lubricantes
+2523	igual	Energía	Energía
+2524	igual	Otros suministros	Otros suministros
+253	igual	Repuestos	Repuestos
+26	igual	ENVASES Y EMBALAJES	ENVASES Y EMBALAJES
+261	igual	Envases	Envases
+262	igual	Embalajes	Embalajes
+27	igual	ACTIVOS NO CORRIENTES MANTENIDOS PARA LA VENTA	ACTIVOS NO CORRIENTES MANTENIDOS PARA LA VENTA
+271	igual	Propiedades de inversión	Propiedades de inversión
+2711	igual	Terrenos	Terrenos
+27111	NUEVA		Costo
+27114	NUEVA		Valor razonable
+2712	igual	Edificaciones	Edificaciones
+27121	NUEVA		Costo
+27124	NUEVA		Valor razonable
+272	CAMBIA	Propiedad, planta y equipo	Propiedades, planta y equipo
+2720	igual	Planta productora en producción	Planta productora en producción
+27201	NUEVA		Costo
+27204	NUEVA		Valor razonable
+2721	igual	Planta productora en desarrollo	Planta productora en desarrollo
+27211	NUEVA		Costo
+27213	ELIMINADA	Costo de financiación	
+27214	igual	Valor razonable	Valor razonable
+2722	igual	Terrenos	Terrenos
+27221	igual	Costo	Costo
+27222	ELIMINADA	Revaluación	
+27224	NUEVA		Valor razonable
+2723	igual	Edificaciones	Edificaciones
+27231	igual	Costo	Costo
+27232	ELIMINADA	Revaluación	
+27233	ELIMINADA	Costo de financiación	
+27234	NUEVA		Valor razonable
+2724	igual	Maquinarias y equipos de explotación	Maquinarias y equipos de explotación
+27241	igual	Costo	Costo
+27242	ELIMINADA	Revaluación	
+27244	NUEVA		Valor razonable
+2725	igual	Unidades de transporte	Unidades de transporte
+27251	igual	Costo	Costo
+27252	ELIMINADA	Revaluación	
+27254	NUEVA		Valor razonable
+2726	igual	Muebles y enseres	Muebles y enseres
+27261	igual	Costo	Costo
+27262	ELIMINADA	Revaluación	
+27264	NUEVA		Valor razonable
+2727	igual	Equipos diversos	Equipos diversos
+27271	igual	Costo	Costo
+27272	ELIMINADA	Revaluación	
+27274	NUEVA		Valor razonable
+2728	CAMBIA	Herramientas y unidades de reemplazo	Piezas de repuesto y unidades de reemplazo
+27281	igual	Costo	Costo
+27282	ELIMINADA	Revaluación	
+27284	NUEVA		Valor razonable
+2729	igual	Obras en curso	Obras en curso
+27291	igual	Costo	Costo
+27292	ELIMINADA	Revaluación	
+27294	NUEVA		Valor razonable
+273	CAMBIA	Intangibles	Activos intangibles
+2731	igual	Concesiones, licencias y derechos	Concesiones, licencias y derechos
+27311	igual	Costo	Costo
+27312	ELIMINADA	Revaluación	
+27314	NUEVA		Valor razonable
+2732	igual	Patentes y propiedad industrial	Patentes y propiedad industrial
+27321	igual	Costo	Costo
+27322	ELIMINADA	Revaluación	
+27324	NUEVA		Valor razonable
+2733	igual	Programas de computadora (software)	Programas de computadora (software)
+27331	igual	Costo	Costo
+27332	ELIMINADA	Revaluación	
+27334	NUEVA		Valor razonable
+2734	igual	Costos de exploración y desarrollo	Costos de exploración y desarrollo
+27341	igual	Costo	Costo
+27342	ELIMINADA	Revaluación	
+27344	NUEVA		Valor razonable
+2735	igual	Fórmulas, diseños y prototipos	Fórmulas, diseños y prototipos
+27351	igual	Costo	Costo
+27352	ELIMINADA	Revaluación	
+27354	NUEVA		Valor razonable
+2739	igual	Otros activos intangibles	Otros activos intangibles
+27391	igual	Costo	Costo
+27392	ELIMINADA	Revaluación	
+27394	NUEVA		Valor razonable
+274	ELIMINADA	Activos biológicos	
+2741	ELIMINADA	Activos biológicos en producción	
+27411	ELIMINADA	Costo	
+27413	ELIMINADA	Costos de financiación	
+27414	ELIMINADA	Valor razonable	
+2742	ELIMINADA	Activos biológicos en desarrollo	
+27421	ELIMINADA	Costo	
+27423	ELIMINADA	Costos de financiación	
+27424	ELIMINADA	Valor razonable	
+275	ELIMINADA	Depreciación acumulada – Propiedades de inversión	
+2752	ELIMINADA	Edificaciones	
+27521	ELIMINADA	Costo	
+27522	ELIMINADA	Revaluación	
+27523	ELIMINADA	Costo de financiación	
+276	ELIMINADA	Depreciación acumulada – Propiedad, planta y equipo	
+2760	ELIMINADA	Planta productora en producción	
+27601	ELIMINADA	Costo	
+27602	ELIMINADA	Revaluación	
+27603	ELIMINADA	Costo de financiación	
+27604	ELIMINADA	Valor razonable	
+2762	ELIMINADA	Edificaciones	
+27621	ELIMINADA	Costo	
+27622	ELIMINADA	Revaluación	
+27623	ELIMINADA	Costo de financiación	
+2763	ELIMINADA	Maquinarias y equipo de explotación	
+27631	ELIMINADA	Costo	
+27632	ELIMINADA	Revaluación	
+27633	ELIMINADA	Costo de financiación	
+2764	ELIMINADA	Unidades de transporte	
+27641	ELIMINADA	Costo	
+27642	ELIMINADA	Revaluación	
+2765	ELIMINADA	Muebles y enseres	
+27651	ELIMINADA	Costo	
+27652	ELIMINADA	Revaluación	
+2766	ELIMINADA	Equipos diversos	
+27661	ELIMINADA	Costo	
+27662	ELIMINADA	Revaluación	
+2767	ELIMINADA	Herramientas y unidades de reemplazo	
+27671	ELIMINADA	Costo	
+27672	ELIMINADA	Revaluación	
+277	ELIMINADA	Amortización acumulada – Intangibles	
+2771	ELIMINADA	Concesiones, licencias y derechos	
+27711	ELIMINADA	Costo	
+27712	ELIMINADA	Revaluación	
+2772	ELIMINADA	Patentes y propiedad industrial	
+27721	ELIMINADA	Costo	
+27722	ELIMINADA	Revaluación	
+2773	ELIMINADA	Programas de computadora (software)	
+27731	ELIMINADA	Costo	
+27732	ELIMINADA	Revaluación	
+2774	ELIMINADA	Costos de exploración y desarrollo	
+27741	ELIMINADA	Costo	
+27742	ELIMINADA	Revaluación	
+2775	ELIMINADA	Fórmulas, diseños y prototipos	
+27751	ELIMINADA	Costo	
+27752	ELIMINADA	Revaluación	
+2779	ELIMINADA	Otros activos intangibles	
+27791	ELIMINADA	Costo	
+27792	ELIMINADA	Revaluación	
+278	ELIMINADA	Depreciación acumulada – Activos biológicos	
+2781	ELIMINADA	Activos biológicos en producción	
+27811	ELIMINADA	Costo	
+27813	ELIMINADA	Costo de financiación	
+2782	ELIMINADA	Activos biológicos en desarrollo	
+27821	ELIMINADA	Costo	
+27823	ELIMINADA	Costo de financiación	
+279	CAMBIA	Desvalorización acumulada	Deterioro acumulado
+2791	igual	Propiedad de inversión	Propiedad de inversión
+27910	ELIMINADA	Planta productora en producción	
+27911	ELIMINADA	Planta productora en desarrollo	
+27912	igual	Terrenos	Terrenos
+27913	igual	Edificaciones	Edificaciones
+2793	CAMBIA	Propiedad, planta y equipo	Propiedades, planta y equipo
+27930	igual	Plantas productoras en producción	Plantas productoras en producción
+27931	igual	Planta productora en desarrollo	Planta productora en desarrollo
+27932	igual	Terrenos	Terrenos
+27933	igual	Edificaciones	Edificaciones
+27934	igual	Maquinarias y equipos de explotación	Maquinarias y equipos de explotación
+27935	igual	Unidades de transporte	Unidades de transporte
+27936	igual	Muebles y enseres	Muebles y enseres
+27937	igual	Equipos diversos	Equipos diversos
+27938	CAMBIA	Herramientas y unidades de reemplazo	Piezas de repuesto y unidades de reemplazo
+2794	CAMBIA	Intangibles	Activos intangibles
+27941	igual	Concesiones, licencias y otros derechos	Concesiones, licencias y otros derechos
+27942	igual	Patentes y propiedad industrial	Patentes y propiedad industrial
+27943	igual	Programas de computadora (software)	Programas de computadora (software)
+27944	igual	Costos de exploración y desarrollo	Costos de exploración y desarrollo
+27945	igual	Fórmulas, diseños y prototipos	Fórmulas, diseños y prototipos
+27949	igual	Otros activos intangibles	Otros activos intangibles
+2795	ELIMINADA	Activos biológicos	
+27951	ELIMINADA	Activos biológicos en producción	
+27952	ELIMINADA	Activos biológicos en desarrollo	
+28	igual	INVENTARIOS POR RECIBIR	INVENTARIOS POR RECIBIR
+281	igual	Mercaderías	Mercaderías
+284	igual	Materias primas	Materias primas
+285	igual	Materiales auxiliares, suministros y repuestos	Materiales auxiliares, suministros y repuestos
+286	igual	Envases y embalajes	Envases y embalajes
+29	igual	DESVALORIZACIÓN DE INVENTARIOS	DESVALORIZACIÓN DE INVENTARIOS
+291	igual	Mercaderías	Mercaderías
+2911	igual	Mercaderías	Mercaderías
+29111	igual	Costo	Costo
+292	igual	Productos terminados	Productos terminados
+2921	igual	Productos terminados	Productos terminados
+29211	igual	Costo	Costo
+29213	CAMBIA	Costo de financiación	Costos por préstamos
+2925	CAMBIA	Inventario de servicios terminados	Inventario de servicios prestados
+29251	igual	Costo	Costo
+293	igual	Subproductos, desechos y desperdicios	Subproductos, desechos y desperdicios
+2931	igual	Subproductos	Subproductos
+2932	igual	Desechos y desperdicios	Desechos y desperdicios
+294	igual	Productos en proceso	Productos en proceso
+2941	igual	Productos en proceso	Productos en proceso
+29411	igual	Costo	Costo
+29413	CAMBIA	Costo de financiación	Costos por préstamos
+2945	igual	Inventario de servicios en proceso	Inventario de servicios en proceso
+295	igual	Materias primas	Materias primas
+2951	igual	Materias primas	Materias primas
+29511	igual	Costo	Costo
+296	igual	Materiales auxiliares, suministros y repuestos	Materiales auxiliares, suministros y repuestos
+2961	igual	Materiales auxiliares	Materiales auxiliares
+2962	igual	Suministros	Suministros
+2963	igual	Repuestos	Repuestos
+297	igual	Envases y embalajes	Envases y embalajes
+2971	igual	Envases	Envases
+2972	igual	Embalajes	Embalajes
+298	CAMBIA	Existencias por recibir	Inventarios por recibir
+2981	igual	Mercaderías	Mercaderías
+2982	igual	Materias primas	Materias primas
+2983	igual	Materiales auxiliares, suministros y repuestos	Materiales auxiliares, suministros y repuestos
+2984	igual	Envases y embalajes	Envases y embalajes
+30	CAMBIA	INVERSIONES MOBILIARIAS	INVERSIONES EN SUBSIDIARIAS, ASOCIADAS Y NEGOCIOS CONJUNTOS
+301	CAMBIA	Inversiones a ser mantenidas hasta el vencimiento	Subsidiarias
+3011	CAMBIA	Instrumentos financieros representativos de deuda	Costo
+3012	NUEVA		Método de participación
+302	CAMBIA	Instrumentos financieros representativos de derecho patrimonial	Asociadas
+3021	CAMBIA	Certificados de suscripción preferente	Costo
+3022	CAMBIA	Acciones representativas de capital social – Comunes	Método de participación
+3023	ELIMINADA	Acciones representativas de capital social – Preferentes	
+3024	ELIMINADA	Acciones de inversión	
+3028	ELIMINADA	Otros títulos representativos de patrimonio	
+303	CAMBIA	Certificados de participación en fondos - Cuotas	Negocios conjuntos
+3031	CAMBIA	Fondos de inversión	Costo
+3032	CAMBIA	Fondos mutuos	Método de participación
+304	ELIMINADA	Participaciones en acuerdos conjuntos	
+3041	ELIMINADA	Operaciones conjuntas	
+3042	ELIMINADA	Negocios conjuntos	
+308	ELIMINADA	Inversiones mobiliarias – Acuerdos de compra	
+3081	ELIMINADA	Instrumentos financieros representativos de deuda – Acuerdo de compra	
+30811	ELIMINADA	Costo	
+30814	ELIMINADA	Valor razonable	
+3082	ELIMINADA	Instrumentos financieros representativos de derecho patrimonial –	
+30821	ELIMINADA	Costo	
+30824	ELIMINADA	Valor razonable	
+31	igual	PROPIEDADES DE INVERSIÓN	PROPIEDADES DE INVERSIÓN
+311	igual	Terrenos	Terrenos
+3111	igual	Urbanos	Urbanos
+31111	igual	Costo	Costo
+31112	ELIMINADA	Revaluación	
+31113	NUEVA		Costos por préstamos
+31114	igual	Valor razonable	Valor razonable
+3112	igual	Rurales	Rurales
+31121	igual	Costo	Costo
+31122	ELIMINADA	Revaluación	
+31123	NUEVA		Costos por préstamos
+31124	igual	Valor razonable	Valor razonable
+312	igual	Edificaciones	Edificaciones
+3121	igual	Edificaciones	Edificaciones
+31211	igual	Costo	Costo
+31212	ELIMINADA	Revaluación	
+31213	CAMBIA	Costos de financiación	Costos por préstamos
+31214	igual	Valor razonable	Valor razonable
+313	igual	Construcciones en curso	Construcciones en curso
+3131	igual	Edificaciones	Edificaciones
+31311	igual	Costo	Costo
+31312	ELIMINADA	Revaluación	
+31313	CAMBIA	Costos de financiación	Costos por préstamos
+31314	igual	Valor razonable	Valor razonable
+32	igual	ACTIVOS POR DERECHO DE USO	ACTIVOS POR DERECHO DE USO
+321	igual	Propiedades de inversión - Arrendamiento financiero	Propiedades de inversión - Arrendamiento financiero
+3211	igual	Terrenos	Terrenos
+32111	NUEVA		Costo
+32114	NUEVA		Valor razonable
+3212	igual	Edificaciones	Edificaciones
+32121	NUEVA		Costo
+32124	NUEVA		Valor razonable
+322	CAMBIA	Propiedad, planta y equipo - Arrendamiento financiero	Propiedades, planta y equipo - Arrendamiento financiero
+3220	igual	Planta productora en producción	Planta productora en producción
+32201	NUEVA		Costo
+32202	NUEVA		Revaluación
+3221	igual	Planta productora en desarrollo	Planta productora en desarrollo
+32211	NUEVA		Costo
+32212	NUEVA		Revaluación
+3222	igual	Terrenos	Terrenos
+32221	NUEVA		Costo
+32222	NUEVA		Revaluación
+3223	igual	Edificaciones	Edificaciones
+32231	NUEVA		Costo
+32232	NUEVA		Revaluación
+3224	igual	Maquinaria y equipo de explotación	Maquinaria y equipo de explotación
+32241	NUEVA		Costo
+32242	NUEVA		Revaluación
+3225	igual	Unidades de transporte	Unidades de transporte
+32251	NUEVA		Costo
+32252	NUEVA		Revaluación
+3226	igual	Muebles y enseres	Muebles y enseres
+32261	NUEVA		Costo
+32262	NUEVA		Revaluación
+3227	igual	Equipos diversos	Equipos diversos
+32271	NUEVA		Costo
+32272	NUEVA		Revaluación
+3228	CAMBIA	Herramientas y unidades de reemplazo	Piezas de repuesto y unidades de reemplazo
+32281	NUEVA		Costo
+32282	NUEVA		Revaluación
+323	ELIMINADA	Propiedad, planta y equipo - Arrendamiento operativo	
+3230	ELIMINADA	Planta productora en producción	
+3232	ELIMINADA	Terrenos	
+3233	ELIMINADA	Edificaciones	
+3234	ELIMINADA	Maquinaria y equipo de explotación	
+3235	ELIMINADA	Unidades de transporte	
+3236	ELIMINADA	Equipos diversos	
+32361	ELIMINADA	Costo	
+32362	ELIMINADA	Revaluación	
+33	CAMBIA	PROPIEDAD, PLANTA Y EQUIPO	PROPIEDADES, PLANTA Y EQUIPO
+330	igual	Planta productora	Planta productora
+3301	igual	Planta productora en producción	Planta productora en producción
+33011	igual	Costo	Costo
+33012	igual	Revaluación	Revaluación
+33013	ELIMINADA	Costo de financiación	
+33014	ELIMINADA	Valor razonable	
+3302	igual	Planta productora en desarrollo	Planta productora en desarrollo
+33021	igual	Costo	Costo
+33022	igual	Revaluación	Revaluación
+33023	CAMBIA	Costo de financiación	Costos por préstamos
+33024	ELIMINADA	Valor razonable	
+331	igual	Terrenos	Terrenos
+3311	igual	Terrenos	Terrenos
+33111	igual	Costo	Costo
+33112	igual	Revaluación	Revaluación
+33113	NUEVA		Costos por préstamos
+332	igual	Edificaciones	Edificaciones
+3321	igual	Edificaciones	Edificaciones
+33211	igual	Costo	Costo
+33212	igual	Revaluación	Revaluación
+33213	CAMBIA	Costo de financiación	Costos por préstamos
+3324	igual	Instalaciones	Instalaciones
+33241	igual	Costo	Costo
+33242	igual	Revaluación	Revaluación
+33243	CAMBIA	Costo de financiación	Costos por préstamos
+3325	igual	Mejoras en locales arrendados.	Mejoras en locales arrendados
+33251	igual	Costo	Costo
+33252	igual	Revaluación	Revaluación
+33253	CAMBIA	Costo de Financiación	Costos por préstamos
+333	igual	Maquinaria y equipo de explotación	Maquinaria y equipo de explotación
+3331	igual	Maquinaria y equipo de explotación	Maquinaria y equipo de explotación
+33311	igual	Costo	Costo
+33312	igual	Revaluación	Revaluación
+33313	CAMBIA	Costo de financiación	Costos por préstamos
+334	igual	Unidades de transporte	Unidades de transporte
+33404	ELIMINADA	Planta productora en producción - Valor razonable	
+3341	igual	Vehículos motorizados	Vehículos motorizados
+33411	igual	Costo	Costo
+33412	igual	Revaluación	Revaluación
+3342	igual	Vehículos no motorizados	Vehículos no motorizados
+33421	igual	Costo	Costo
+33422	igual	Revaluación	Revaluación
+335	igual	Muebles y enseres	Muebles y enseres
+3351	igual	Muebles	Muebles
+33511	NUEVA		Costo
+33512	NUEVA		Revaluación
+3352	igual	Enseres	Enseres
+33521	NUEVA		Costo
+33522	NUEVA		Revaluación
+336	igual	Equipos diversos	Equipos diversos
+3361	igual	Equipo para procesamiento de información	Equipo para procesamiento de información
+33611	NUEVA		Costo
+33612	NUEVA		Revaluación
+3362	igual	Equipo de comunicación	Equipo de comunicación
+33621	NUEVA		Costo
+33622	NUEVA		Revaluación
+33623	NUEVA		Costos por préstamos
+3363	igual	Equipo de seguridad	Equipo de seguridad
+33631	NUEVA		Costo
+33632	NUEVA		Revaluación
+33633	NUEVA		Costos por préstamos
+3364	igual	Equipo de medio ambiente	Equipo de medio ambiente
+33641	NUEVA		Costo
+33642	NUEVA		Revaluación
+3369	igual	Otros equipos	Otros equipos
+33691	NUEVA		Costo
+33692	NUEVA		Revaluación
+337	CAMBIA	Herramientas y unidades de reemplazo	Piezas de repuesto y unidades de reemplazo
+3371	CAMBIA	Herramientas	Piezas de repuesto
+33711	NUEVA		Costo
+33712	NUEVA		Revaluación
+3372	igual	Unidades de reemplazo	Unidades de reemplazo
+33721	NUEVA		Costo
+33722	NUEVA		Revaluación
+338	igual	Unidades por recibir	Unidades por recibir
+3381	igual	Maquinaria y equipo de explotación	Maquinaria y equipo de explotación
+33811	NUEVA		Costo
+33812	NUEVA		Revaluación
+3382	igual	Equipo de transporte	Equipo de transporte
+33821	NUEVA		Costo
+33822	NUEVA		Revaluación
+3383	igual	Muebles y enseres	Muebles y enseres
+33831	NUEVA		Costo
+33832	NUEVA		Revaluación
+3386	igual	Equipos diversos	Equipos diversos
+33861	NUEVA		Costo
+33862	NUEVA		Revaluación
+3387	CAMBIA	Herramientas y unidades de reemplazo	Piezas de repuesto y unidades de reemplazo
+33871	NUEVA		Costo
+33872	NUEVA		Revaluación
+339	igual	Obras en curso	Obras en curso
+3391	igual	Adecuación de terrenos	Adecuación de terrenos
+33911	NUEVA		Costo
+33913	NUEVA		Costos por préstamos
+3392	igual	Edificaciones en curso	Edificaciones en curso
+33921	NUEVA		Costo
+33923	NUEVA		Costos por préstamos
+3393	igual	Maquinaria en montaje	Maquinaria en montaje
+33931	NUEVA		Costo
+33933	NUEVA		Costos por préstamos
+34	CAMBIA	INTANGIBLES	ACTIVOS INTANGIBLES
+341	igual	Concesiones, licencias y otros derechos	Concesiones, licencias y otros derechos
+3411	igual	Derechos por concesiones	Derechos por concesiones
+34111	igual	Costo	Costo
+34112	igual	Revaluación	Revaluación
+34113	NUEVA		Costos por préstamos
+3412	igual	Licencias	Licencias
+34121	igual	Costo	Costo
+34122	igual	Revaluación	Revaluación
+3419	igual	Otros derechos	Otros derechos
+34191	igual	Costo	Costo
+34192	igual	Revaluación	Revaluación
+342	igual	Patentes y propiedad industrial	Patentes y propiedad industrial
+3421	igual	Patentes	Patentes
+34211	igual	Costo	Costo
+34212	igual	Revaluación	Revaluación
+3422	igual	Marcas	Marcas
+34221	igual	Costo	Costo
+34222	igual	Revaluación	Revaluación
+343	igual	Programas de computadora (software)	Programas de computadora (software)
+3431	igual	Aplicaciones informáticas	Aplicaciones informáticas
+34311	igual	Costo	Costo
+34312	igual	Revaluación	Revaluación
+34313	NUEVA		Costos por préstamos
+344	igual	Costos de exploración y desarrollo	Costos de exploración y desarrollo
+3441	igual	Costos de exploración	Costos de exploración
+34411	igual	Costo	Costo
+34412	igual	Revaluación	Revaluación
+34413	CAMBIA	Costo de financiación	Costos por préstamos
+3442	igual	Costos de desarrollo	Costos de desarrollo
+34421	igual	Costo	Costo
+34422	igual	Revaluación	Revaluación
+34423	CAMBIA	Costo de financiación	Costos por préstamos
+345	igual	Fórmulas, diseños y prototipos	Fórmulas, diseños y prototipos
+3451	igual	Fórmulas	Fórmulas
+34511	igual	Costo	Costo
+34512	igual	Revaluación	Revaluación
+34513	NUEVA		Costos por préstamos
+3452	igual	Diseños y prototipos	Diseños y prototipos
+34521	igual	Costo	Costo
+34522	igual	Revaluación	Revaluación
+34523	NUEVA		Costos por préstamos
+347	CAMBIA	Plusvalía mercantil	Plusvalía
+3471	CAMBIA	Plusvalía mercantil	Plusvalía
+348	NUEVA		Criptoactivos
+3481	NUEVA		Costo
+3482	NUEVA		Revaluación
+349	igual	Otros activos intangibles	Otros activos intangibles
+3491	igual	Otros activos intangibles	Otros activos intangibles
+34911	igual	Costo	Costo
+34912	igual	Revaluación	Revaluación
+35	igual	ACTIVOS BIOLÓGICOS	ACTIVOS BIOLÓGICOS
+351	igual	Activos biológicos en producción	Activos biológicos en producción
+3511	igual	De origen animal	De origen animal
+35111	igual	Costo	Costo
+35113	ELIMINADA	Costo de financiación	
+35114	igual	Valor razonable	Valor razonable
+3512	igual	De origen vegetal	De origen vegetal
+35121	igual	Costo	Costo
+35123	ELIMINADA	Costo de financiación	
+35124	igual	Valor razonable	Valor razonable
+352	igual	Activos biológicos en desarrollo	Activos biológicos en desarrollo
+3521	igual	De origen animal	De origen animal
+35211	igual	Costo	Costo
+35213	CAMBIA	Costo de financiación	Costos por préstamos
+35214	igual	Valor razonable	Valor razonable
+3522	igual	De origen vegetal	De origen vegetal
+35221	igual	Costo	Costo
+35223	CAMBIA	Costo de financiación	Costos por préstamos
+35224	igual	Valor razonable	Valor razonable
+36	CAMBIA	DESVALORIZACIÓN DE ACTIVO INMOVILIZADO	DETERIORO DE ACTIVO INMOVILIZADO
+361	CAMBIA	Desvalorización de propiedades de inversión	Deterioro de propiedades de inversión
+3611	igual	Terrenos	Terrenos
+36111	igual	Costo	Costo
+36112	ELIMINADA	Revaluación	
+3612	igual	Edificaciones	Edificaciones
+36121	igual	Costo	Costo
+36122	ELIMINADA	Revaluación	
+36123	ELIMINADA	Costo de financiación	
+3613	igual	Construcciones en curso - edificaciones	Construcciones en curso - Edificaciones
+36131	igual	Costo	Costo
+36132	ELIMINADA	Revaluación	
+36133	ELIMINADA	Costo de financiación	
+362	CAMBIA	Desvalorización de propiedades de inversión - Arrendamiento financiero	Deterioro de propiedades de inversión - Arrendamiento financiero
+3621	igual	Terrenos	Terrenos
+36211	igual	Costo	Costo
+36212	ELIMINADA	Revaluación	
+3622	igual	Edificaciones	Edificaciones
+36221	igual	Costo	Costo
+36222	ELIMINADA	Revaluación	
+36223	ELIMINADA	Costo de financiación	
+363	CAMBIA	Desvalorización de propiedad, planta y equipo - Arrendamiento financiero	Deterioro de propiedades, planta y equipo - Arrendamiento financiero
+3631	igual	Terrenos	Terrenos
+36311	igual	Costo	Costo
+36312	igual	Revaluación	Revaluación
+3632	igual	Edificaciones	Edificaciones
+36321	igual	Costo	Costo
+36322	igual	Revaluación	Revaluación
+36323	ELIMINADA	Costo de financiación	
+3633	igual	Maquinaria y equipo de explotación	Maquinaria y equipo de explotación
+36331	igual	Costo	Costo
+36332	igual	Revaluación	Revaluación
+36333	ELIMINADA	Costo de financiación	
+3634	igual	Unidades de transporte	Unidades de transporte
+36341	igual	Costo	Costo
+36342	igual	Revaluación	Revaluación
+3635	igual	Muebles y enseres	Muebles y enseres
+36351	igual	Costo	Costo
+36352	igual	Revaluación	Revaluación
+3636	igual	Equipos diversos	Equipos diversos
+36361	igual	Costo	Costo
+36362	igual	Revaluación	Revaluación
+3637	NUEVA		Plantas productoras
+36371	NUEVA		Costo
+36372	NUEVA		Revaluación
+364	CAMBIA	Desvalorización de propiedad, planta y equipo	Deterioro de propiedades, planta y equipo
+3640	CAMBIA	Planta productora en producción	Planta productora en producción y desarrollo
+36401	CAMBIA	Costo	Planta productora en producción - Costo
+36402	igual	Planta productora en producción - Revaluación	Planta productora en producción - Revaluación
+36403	ELIMINADA	Planta productora en producción - Costo de financiación	
+36404	NUEVA		Planta productora en desarrollo - Costo
+36405	CAMBIA	Planta productora en desarrollo - Costo	Planta productora en desarrollo - Revaluación
+36406	ELIMINADA	Planta productora en desarrollo - Revaluación	
+36407	ELIMINADA	Planta productora en desarrollo - Costo de financiación	
+36408	ELIMINADA	Planta productora en desarrollo - Valor razonable	
+3641	igual	Terrenos	Terrenos
+36411	igual	Costo	Costo
+36412	igual	Revaluación	Revaluación
+3642	CAMBIA	Edificaciones	Edificaciones, instalaciones y mejoras en locales arrendados
+36421	igual	Edificaciones - Costo	Edificaciones – Costo
+36422	igual	Edificaciones - Revaluación	Edificaciones - Revaluación
+36423	ELIMINADA	Edificaciones - Costo de financiación	
+36424	igual	Instalaciones - Costo	Instalaciones – Costo
+36425	igual	Instalaciones - Revaluación	Instalaciones - Revaluación
+36426	ELIMINADA	Instalaciones - Costo de financiación	
+36427	igual	Mejoras en locales arrendados - Costo	Mejoras en locales arrendados - Costo
+36428	igual	Mejoras en locales arrendados - Revaluación	Mejoras en locales arrendados - Revaluación
+36429	ELIMINADA	Mejoras en locales arrendados - Costo de financiación	
+3643	igual	Maquinaria y equipo de explotación	Maquinaria y equipo de explotación
+36431	igual	Costo	Costo
+36432	igual	Revaluación	Revaluación
+36433	ELIMINADA	Costo de financiación	
+3644	igual	Unidades de transporte	Unidades de transporte
+36441	igual	Costo	Costo
+36442	igual	Revaluación	Revaluación
+3645	igual	Muebles y enseres	Muebles y enseres
+36451	igual	Costo	Costo
+36452	igual	Revaluación	Revaluación
+3646	igual	Equipos diversos	Equipos diversos
+36461	igual	Costo	Costo
+36462	igual	Revaluación	Revaluación
+3647	CAMBIA	Herramientas y unidades de reemplazo	Piezas de repuesto y unidades de reemplazo
+36471	CAMBIA	Herramientas - Costo	Piezas de repuesto - Costo
+36472	NUEVA		Piezas de repuesto - Revaluación
+36474	NUEVA		Unidades de reemplazo - Costo
+36475	NUEVA		Unidades de reemplazo - Revaluación
+3649	igual	Obras en curso	Obras en curso
+36491	igual	Costo	Costo
+36492	ELIMINADA	Revaluación	
+365	CAMBIA	Desvalorización de intangibles	Deterioro de activos intangibles
+3651	igual	Concesiones, licencias y otros derechos	Concesiones, licencias y otros derechos
+36511	igual	Costo	Costo
+36512	igual	Revaluación	Revaluación
+3652	igual	Patentes y propiedad industrial	Patentes y propiedad industrial
+36521	igual	Costo	Costo
+36522	igual	Revaluación	Revaluación
+3653	igual	Programas de computadora (software)	Programas de computadora (software)
+36531	igual	Costo	Costo
+36532	igual	Revaluación	Revaluación
+3654	igual	Costos de exploración y desarrollo	Costos de exploración y desarrollo
+36541	CAMBIA	Costo	Costo de exploración - Costo
+36542	CAMBIA	Revaluación	Costo de exploración - Revaluación
+36543	ELIMINADA	Costo de financiación	
+36544	NUEVA		Costo de desarrollo - Costo
+36545	NUEVA		Costo de desarrollo - Revaluación
+3655	igual	Fórmulas, diseños y prototipos	Fórmulas, diseños y prototipos
+36551	igual	Costo	Costo
+36552	igual	Revaluación	Revaluación
+3657	CAMBIA	Plusvalía mercantil	Plusvalía
+3658	NUEVA		Criptoactivos
+36581	NUEVA		Costo
+36582	NUEVA		Revaluación
+3659	igual	Otros activos intangibles	Otros activos intangibles
+36591	igual	Costo	Costo
+36592	igual	Revaluación	Revaluación
+366	CAMBIA	Desvalorización de activos biológicos	Deterioro de activos biológicos
+3661	igual	Activos biológicos en producción	Activos biológicos en producción
+36611	igual	Costo	Costo
+36613	ELIMINADA	Costo de financiación	
+3662	igual	Activos biológicos en desarrollo	Activos biológicos en desarrollo
+36621	igual	Costo	Costo
+36622	ELIMINADA	Costo de financiación	
+367	CAMBIA	Desvalorización de inversiones mobiliarias	Deterioro de inversiones en subsidiarias, asociadas y negocios conjuntos
+3671	CAMBIA	Inversiones a ser mantenidas hasta el vencimiento	Subsidiarias
+36711	igual	Costo	Costo
+3672	CAMBIA	Inversiones financieras representativas de derecho patrimonial	Asociadas
+36721	igual	Costo	Costo
+3673	CAMBIA	Otras inversiones financieras	Negocios conjuntos
+36731	igual	Costo	Costo
+37	CAMBIA	ACTIVO DIFERIDO	ACTIVO POR IMPUESTO A LAS GANANCIAS DIFERIDO
+371	CAMBIA	Impuesto a la renta diferido	Impuesto a las ganancias diferido
+3711	CAMBIA	Impuesto a la renta diferido – Patrimonio	Impuesto a las ganancias diferido – Patrimonio
+3712	CAMBIA	Impuesto a la renta diferido – Resultados	Impuesto a las ganancias diferido – Resultados
+372	ELIMINADA	Participaciones de los trabajadores diferidas	
+3721	ELIMINADA	Participaciones de los trabajadores diferidas – Patrimonio	
+3722	ELIMINADA	Participaciones de los trabajadores diferidas – Resultados	
+373	ELIMINADA	Intereses diferidos	
+3731	ELIMINADA	Intereses no devengados en transacciones con terceros	
+3732	ELIMINADA	Intereses no devengados en medición a valor descontado	
+38	igual	OTROS ACTIVOS	OTROS ACTIVOS
+381	igual	Bienes de arte y cultura	Bienes de arte y cultura
+3811	igual	Obras de arte	Obras de arte
+3812	igual	Biblioteca	Biblioteca
+3813	igual	Otros	Otros
+382	igual	Diversos	Diversos
+3821	igual	Monedas y joyas	Monedas y joyas
+3822	igual	Bienes entregados en comodato	Bienes entregados en comodato
+3823	igual	Bienes recibidos en pago (adjudicados y realizables)	Bienes recibidos en pago (adjudicados y realizables)
+3829	igual	Otros	Otros
+38352	ELIMINADA	Revaluación	
+38472	ELIMINADA	Herramientas - Revaluación	
+38473	ELIMINADA	Unidades de reemplazo - costo	
+38474	ELIMINADA	Unidades de reemplazo - Revaluación	
+39	CAMBIA	DEPRECIACIÓN y AMORTIZACIÓN ACUMULADOS	DEPRECIACIÓN y AMORTIZACIÓN ACUMULADAS
+391	CAMBIA	Depreciación acumulada propiedades de inversión	Depreciación acumulada de propiedades de inversión
+3911	CAMBIA	Edificaciones	Propiedades de inversión – Costo
+39111	CAMBIA	Costo	Edificaciones
+39112	ELIMINADA	Revaluación	
+39113	ELIMINADA	Costo de financiación	
+3912	NUEVA		Propiedades de inversión – Costos por préstamos
+39121	NUEVA		Edificaciones
+392	ELIMINADA	Depreciación acumulada propiedades de inversión - Arrendamiento financiero	
+3921	CAMBIA	Edificaciones	Propiedades de inversión – Arrendamiento financiero – Costo
+39211	CAMBIA	Costo	Edificaciones
+39212	ELIMINADA	Revaluación	
+39213	ELIMINADA	Costo de financiación	
+393	ELIMINADA	Depreciación acumulada propiedad, planta y equipo - Arrendamiento financiero	
+3931	NUEVA		Propiedades, planta y equipo - Arrendamiento financiero – Costo
+39311	NUEVA		Plantas productoras
+39312	NUEVA		Edificaciones
+39313	NUEVA		Maquinarias y equipos de explotación
+39314	NUEVA		Unidades de transporte
+39315	NUEVA		Muebles y enseres
+39316	NUEVA		Equipos diversos
+3932	ELIMINADA	Edificaciones	
+39321	CAMBIA	Costo	Plantas productoras
+39322	CAMBIA	Revaluación	Edificaciones
+39323	CAMBIA	Costo de financiación	Maquinarias y equipos de explotación
+39324	NUEVA		Unidades de transporte
+39325	NUEVA		Muebles y enseres
+39326	NUEVA		Equipos diversos
+3933	ELIMINADA	Maquinarias y equipos de explotación	
+39331	ELIMINADA	Costo	
+39332	ELIMINADA	Revaluación	
+39333	ELIMINADA	Costo de financiación	
+3934	ELIMINADA	Unidades de transporte	
+39341	ELIMINADA	Costo	
+39342	ELIMINADA	Revaluación	
+3935	ELIMINADA	Muebles y enseres	
+39351	ELIMINADA	Costo	
+3936	ELIMINADA	Equipos diversos	
+39361	ELIMINADA	Costo	
+39362	ELIMINADA	Revaluación	
+394	ELIMINADA	Depreciación acumulada - Arrendamiento operativo	
+3941	ELIMINADA	Activos por derecho de uso - arrendamiento operativo	
+39410	ELIMINADA	Plantas productoras	
+39411	ELIMINADA	Terrenos	
+39412	ELIMINADA	Edificaciones	
+39413	ELIMINADA	Maquinarias y equipos de explotación	
+39414	ELIMINADA	Unidades de transporte	
+39415	ELIMINADA	Equipos diversos	
+395	CAMBIA	Depreciación acumulada de propiedad, planta y equipo	Depreciación acumulada de propiedades, planta y equipo
+3951	NUEVA		Propiedades, planta y equipo – Costo
+39511	NUEVA		Plantas productoras
+39512	NUEVA		Edificaciones, instalaciones y mejoras en locales arrendados
+39513	NUEVA		Maquinaria y equipo de explotación
+39514	NUEVA		Unidades de transporte
+39515	NUEVA		Muebles y enseres
+39516	NUEVA		Equipos diversos
+39517	NUEVA		Herramientas
+39518	NUEVA		Unidades de reemplazo
+3952	CAMBIA	Depreciación acumulada - Costo	Propiedades, planta y equipo – Revaluación
+39520	ELIMINADA	Plantas productoras	
+39521	CAMBIA	Edificaciones	Plantas productoras
+39522	ELIMINADA	Instalaciones	
+39523	CAMBIA	Mejoras en locales arrendados	Maquinaria y equipo de explotación
+39524	CAMBIA	Maquinarias y equipos de explotación	Unidades de transporte
+39525	CAMBIA	Unidades de transporte	Muebles y enseres
+39526	CAMBIA	Muebles y enseres	Equipos diversos
+39527	CAMBIA	Equipos diversos	Herramientas
+39528	CAMBIA	Herramientas	Unidades de reemplazo
+39529	ELIMINADA	Unidades de reemplazo	
+3953	CAMBIA	Propiedad, planta y equipo - Revaluación	Propiedades, planta y equipo – Costos por préstamos
+39530	ELIMINADA	Plantas productoras	
+39531	CAMBIA	Edificaciones	Plantas productoras en desarrollo
+39532	ELIMINADA	Instalaciones	
+39533	CAMBIA	Mejoras en locales arrendados	Maquinaria y equipo de explotación
+39534	ELIMINADA	Maquinarias y equipos de explotación	
+39535	ELIMINADA	Unidades de transporte	
+39536	CAMBIA	Muebles y enseres	Equipos diversos
+39537	ELIMINADA	Equipos diversos	
+39538	ELIMINADA	Herramientas y unidades de reemplazo	
+3954	ELIMINADA	Propiedad, planta y equipo - Costo de financiación	
+39540	ELIMINADA	Plantas productoras	
+39541	ELIMINADA	Edificaciones	
+39542	ELIMINADA	Maquinarias y equipos de explotación	
+3955	ELIMINADA	Propiedad, planta y equipo - Valor razonable	
+39550	ELIMINADA	Plantas productoras	
+396	igual	Amortización acumulada	Amortización acumulada
+3961	CAMBIA	Intangibles – Costo	Activos intangibles – Costo
+39611	igual	Concesiones, licencias y otros derechos	Concesiones, licencias y otros derechos
+39612	igual	Patentes y propiedad industrial	Patentes y propiedad industrial
+39613	igual	Programas de computadora (software)	Programas de computadora (software)
+39614	igual	Costos de exploración y desarrollo	Costos de exploración y desarrollo
+39615	igual	Fórmulas, diseños y prototipos	Fórmulas, diseños y prototipos
+39619	igual	Otros activos intangibles	Otros activos intangibles
+3962	CAMBIA	Intangibles – Revaluación	Activos intangibles – Revaluación
+39621	igual	Concesiones, licencias y otros derechos	Concesiones, licencias y otros derechos
+39622	igual	Patentes y propiedad industrial	Patentes y propiedad industrial
+39623	igual	Programas de computadora (software)	Programas de computadora (software)
+39624	igual	Costos de exploración y desarrollo	Costos de exploración y desarrollo
+39625	igual	Fórmulas, diseños y prototipos	Fórmulas, diseños y prototipos
+39629	igual	Otros activos intangibles	Otros activos intangibles
+3963	CAMBIA	Intangibles – Costos de financiación	Activos intangibles – Costos por préstamos
+39631	NUEVA		Concesiones
+39633	CAMBIA	Programas de computadora	Programas de computadora (software)
+39634	CAMBIA	Costos de exploración	Costos de exploración y desarrollo
+39635	CAMBIA	Costos de desarrollo	Fórmulas, diseños y prototipos
+39639	NUEVA		Otros activos intangibles
+398	CAMBIA	Depreciación acumulada - Activos biológicos en producción	Depreciación acumulada - Activos biológicos
+3981	igual	Activos biológicos en producción - Costo	Activos biológicos en producción – Costo
+39811	CAMBIA	Activos biológicos en producción	Activos biológicos de origen animal
+39812	NUEVA		Activos biológicos de origen vegetal
+3982	NUEVA		Activos biológicos en producción - Costos por préstamos
+39821	NUEVA		Activos biológicos de origen animal
+39822	NUEVA		Activos biológicos de origen vegetal
+40	ELIMINADA	TRIBUTOS, CONTRAPRESTACIONES Y APORTES AL SISTEMA PÚBLICO DE	
+401	igual	Gobierno nacional	Gobierno nacional
+4011	igual	Impuesto general a las ventas	Impuesto general a las ventas
+40111	igual	IGV – Cuenta propia	IGV – Cuenta propia
+40112	igual	IGV – Servicios prestados por no domiciliados	IGV – Servicios prestados por no domiciliados
+40113	igual	IGV – Régimen de percepciones	IGV – Régimen de percepciones
+40114	igual	IGV – Régimen de retenciones	IGV – Régimen de retenciones
+40115	igual	IGV – Importaciones	IGV – Importaciones
+40116	igual	IGV – Destinado a operaciones gravadas	IGV – Destinado a operaciones gravadas
+40117	igual	IGV - Destinado a operaciones comunes	IGV - Destinado a operaciones comunes
+4012	igual	Impuesto selectivo al consumo	Impuesto selectivo al consumo
+4015	igual	Derechos aduaneros	Derechos aduaneros
+40151	igual	Derechos arancelarios	Derechos arancelarios
+40152	igual	Otros derechos arancelarios	Otros derechos arancelarios
+4017	CAMBIA	Impuesto a la renta	Impuesto a las ganancias
+40171	igual	Renta de tercera categoría	Renta de tercera categoría
+40172	igual	Renta de cuarta categoría	Renta de cuarta categoría
+40173	igual	Renta de quinta categoría	Renta de quinta categoría
+40174	igual	Renta de no domiciliados	Renta de no domiciliados
+40175	igual	Otras retenciones	Otras retenciones
+4018	igual	Otros impuestos y contraprestaciones	Otros impuestos y contraprestaciones
+40181	NUEVA		Impuesto a las transacciones financieras
+40182	NUEVA		Impuesto a los juegos de casino y tragamonedas
+40183	NUEVA		Tasas por la prestación de servicios públicos
+40184	NUEVA		Regalías
+40185	NUEVA		Impuesto a los dividendos
+40186	NUEVA		Impuesto temporal a los activos netos
+40189	igual	Otros impuestos	Otros impuestos
+402	igual	Certificados tributarios	Certificados tributarios
+403	igual	Instituciones públicas	Instituciones públicas
+4031	igual	ESSALUD	ESSALUD
+4032	igual	ONP	ONP
+4033	igual	Contribución al SENATI	Contribución al SENATI
+4034	igual	Contribución al SENCICO	Contribución al SENCICO
+4039	igual	Otras instituciones	Otras instituciones
+405	igual	Gobiernos regionales	Gobiernos regionales
+406	igual	Gobiernos locales	Gobiernos locales
+4061	NUEVA		Impuestos
+40611	NUEVA		Impuesto al patrimonio vehicular
+40612	NUEVA		Impuesto a las apuestas
+40613	NUEVA		Impuesto a los juegos
+40614	NUEVA		Impuesto de alcabala
+40615	NUEVA		Impuesto predial
+40616	NUEVA		Impuesto a los espectáculos públicos no deportivos
+4062	igual	Contribuciones	Contribuciones
+4063	igual	Tasas	Tasas
+40631	NUEVA		Licencia de apertura de establecimientos
+40632	NUEVA		Transporte público
+40633	NUEVA		Estacionamiento de vehículos
+40634	NUEVA		Servicios públicos o arbitrios
+40635	NUEVA		Servicios administrativos o derechos
+409	CAMBIA	Otros costos administrativos e intereses	Sanciones y otros costos administrativos
+41	igual	REMUNERACIONES Y PARTICIPACIONES POR PAGAR	REMUNERACIONES Y PARTICIPACIONES POR PAGAR
+411	igual	Remuneraciones por pagar	Remuneraciones por pagar
+4111	igual	Sueldos y salarios por pagar	Sueldos y salarios por pagar
+4112	igual	Comisiones por pagar	Comisiones por pagar
+4113	igual	Remuneraciones en especie por pagar	Remuneraciones en especie por pagar
+4114	igual	Gratificaciones por pagar	Gratificaciones por pagar
+4115	igual	Vacaciones por pagar	Vacaciones por pagar
+4116	NUEVA		Obligación por pago basado en acciones
+413	igual	Participaciones de los trabajadores por pagar	Participaciones de los trabajadores por pagar
+415	igual	Beneficios sociales de los trabajadores por pagar	Beneficios sociales de los trabajadores por pagar
+4151	igual	Compensación por tiempo de servicios	Compensación por tiempo de servicios
+4152	igual	Adelanto de compensación por tiempo de servicios	Adelanto de compensación por tiempo de servicios
+4153	igual	Pensiones y jubilaciones	Pensiones y jubilaciones
+417	igual	Administradoras de fondos de pensiones	Administradoras de fondos de pensiones
+419	igual	Otras remuneraciones y participaciones por pagar	Otras remuneraciones y participaciones por pagar
+42	igual	CUENTAS POR PAGAR COMERCIALES TERCEROS	CUENTAS POR PAGAR COMERCIALES - TERCEROS
+421	igual	Facturas, boletas y otros comprobantes por pagar	Facturas, boletas y otros comprobantes por pagar
+4211	igual	No emitidas	No emitidas
+4212	igual	Emitidas	Emitidas
+422	CAMBIA	Anticipos a proveedores	Anticipos otorgados
+423	igual	Letras por pagar	Letras por pagar
+424	igual	Honorarios por pagar	Honorarios por pagar
+425	NUEVA		Acuerdos de financiamiento
+43	igual	CUENTAS POR PAGAR COMERCIALES RELACIONADAS	CUENTAS POR PAGAR COMERCIALES - RELACIONADAS
+431	igual	Facturas, boletas y otros comprobantes por pagar	Facturas, boletas y otros comprobantes por pagar
+4311	igual	No emitidas	No emitidas
+4312	igual	Emitidas	Emitidas
+432	igual	Anticipos otorgados	Anticipos otorgados
+4321	igual	Anticipos otorgados	Anticipos otorgados
+433	igual	Letras por pagar	Letras por pagar
+4331	igual	Letras por pagar	Letras por pagar
+434	igual	Honorarios por pagar	Honorarios por pagar
+4341	igual	Honorarios por pagar	Honorarios por pagar
+44	ELIMINADA	CUENTAS POR PAGAR A LOS ACCIONISTAS (SOCIOS, PARTÍCIPES) Y	
+441	igual	Accionistas ( socios, partícipes)	Accionistas (socios, partícipes)
+4411	igual	Préstamos	Préstamos
+4412	igual	Dividendos	Dividendos
+4419	igual	Otras cuentas por pagar	Otras cuentas por pagar
+442	igual	Directores	Directores
+4421	igual	Dietas	Dietas
+4429	igual	Otras cuentas por pagar	Otras cuentas por pagar
+45	igual	OBLIGACIONES FINANCIERAS	OBLIGACIONES FINANCIERAS
+451	igual	Préstamos de instituciones financieras y otras entidades	Préstamos de instituciones financieras y otras entidades
+4511	igual	Instituciones financieras	Instituciones financieras
+4512	igual	Otras entidades	Otras entidades
+452	igual	Contratos de arrendamiento financiero	Contratos de arrendamiento financiero
+453	igual	Obligaciones emitidas	Obligaciones emitidas
+4531	igual	Bonos emitidos	Bonos emitidos
+4532	igual	Bonos titulizados	Bonos titulizados
+4533	igual	Papeles comerciales	Papeles comerciales
+4539	igual	Otras obligaciones	Otras obligaciones
+454	igual	Otros Instrumentos financieros por pagar	Otros Instrumentos financieros por pagar
+4541	igual	Letras	Letras
+4542	igual	Papeles comerciales	Papeles comerciales
+4543	igual	Bonos	Bonos
+4544	igual	Pagarés	Pagarés
+4545	igual	Facturas conformadas	Facturas conformadas
+4549	igual	Otras obligaciones financieras	Otras obligaciones financieras
+455	CAMBIA	Costos de financiación por pagar	Costos por préstamos por pagar
+4551	igual	Préstamos de instituciones financieras y otras entidades	Préstamos de instituciones financieras y otras entidades
+45511	igual	Instituciones financieras	Instituciones financieras
+45512	igual	Otras entidades	Otras entidades
+4552	igual	Contratos de arrendamiento financiero	Contratos de arrendamiento financiero
+4553	igual	Obligaciones emitidas	Obligaciones emitidas
+45531	igual	Bonos emitidos	Bonos emitidos
+45532	igual	Bonos titulizados	Bonos titulizados
+45533	igual	Papeles comerciales	Papeles comerciales
+45539	igual	Otras obligaciones	Otras obligaciones
+4554	igual	Otros instrumentos financieros por pagar	Otros instrumentos financieros por pagar
+45541	igual	Letras	Letras
+45542	igual	Papeles comerciales	Papeles comerciales
+45543	igual	Bonos	Bonos
+45544	igual	Pagarés	Pagarés
+45545	igual	Facturas conformadas	Facturas conformadas
+45549	igual	Otras obligaciones financieras	Otras obligaciones financieras
+456	igual	Préstamos con compromisos de recompra	Préstamos con compromisos de recompra
+46	igual	CUENTAS POR PAGAR DIVERSAS – TERCEROS	CUENTAS POR PAGAR DIVERSAS – TERCEROS
+461	igual	Reclamaciones de terceros	Reclamaciones de terceros
+462	NUEVA		Pasivos por arrendamiento por derecho de uso
+463	NUEVA		Pasivos por reembolsos
+4631	NUEVA		Pasivos por devoluciones esperadas
+4632	NUEVA		Pasivos por contraprestación variable
+46321	NUEVA		Descuentos
+46322	NUEVA		Bonificaciones
+46323	NUEVA		Incentivos
+4633	NUEVA		Contraprestación pagadera a clientes
+464	igual	Pasivos por instrumentos financieros	Pasivos por instrumentos financieros
+4641	igual	Instrumentos financieros primarios	Instrumentos financieros primarios
+4642	igual	Instrumentos financieros derivados	Instrumentos financieros derivados
+46421	igual	Cartera de negociación	Cartera de negociación
+46422	igual	Instrumentos de cobertura	Instrumentos de cobertura
+465	igual	Pasivos por compra de activo inmovilizado	Pasivos por compra de activo inmovilizado
+4651	CAMBIA	Inversiones mobiliarias	Inversiones financieras
+4652	igual	Propiedades de inversión	Propiedades de inversión
+4653	igual	Activos adquiridos en arrendamiento financiero	Activos adquiridos en arrendamiento financiero
+4654	CAMBIA	Propiedad, planta y equipo	Propiedades, planta y equipo
+4655	CAMBIA	Intangibles	Activos intangibles
+4656	igual	Activos biológicos	Activos biológicos
+466	igual	Participación de terceros en acuerdos conjuntos	Participación de terceros en acuerdos conjuntos
+467	igual	Depósitos recibidos en garantía	Depósitos recibidos en garantía
+469	igual	Otras cuentas por pagar diversas	Otras cuentas por pagar diversas
+4691	igual	Subsidios gubernamentales	Subsidios gubernamentales
+4692	igual	Donaciones condicionadas	Donaciones condicionadas
+4693	NUEVA		Cánones
+4699	igual	Otras cuentas por pagar	Otras cuentas por pagar
+47	igual	CUENTAS POR PAGAR DIVERSAS – RELACIONADAS	CUENTAS POR PAGAR DIVERSAS – RELACIONADAS
+471	igual	Préstamos	Préstamos
+472	CAMBIA	Costos de financiación	Costos por préstamos
+473	igual	Anticipos recibidos	Anticipos recibidos
+474	igual	Regalías	Regalías
+475	igual	Dividendos	Dividendos
+476	igual	Depósitos recibidos en garantía	Depósitos recibidos en garantía
+477	igual	Pasivo por compra de activo inmovilizado	Pasivo por compra de activo inmovilizado
+4771	CAMBIA	Inversiones mobiliarias	Inversiones financieras
+4772	CAMBIA	Inversiones inmobiliarias	Propiedades de inversión
+4773	igual	Activos adquiridos en arrendamiento financiero	Activos adquiridos en arrendamiento financiero
+4774	CAMBIA	Propiedad, planta y equipo	Propiedades, planta y equipo
+4775	CAMBIA	Intangibles	Activos intangibles
+4776	igual	Activos biológicos	Activos biológicos
+479	igual	Otras cuentas por pagar diversas	Otras cuentas por pagar diversas
+4791	igual	Otras cuentas por pagar diversas	Otras cuentas por pagar diversas
+48	igual	PROVISIONES	PROVISIONES
+481	igual	Provisión para litigios	Provisión para litigios
+482	igual	Provisión por desmantelamiento, retiro o rehabilitación del inmovilizado	Provisión por desmantelamiento, retiro o rehabilitación del inmovilizado
+483	igual	Provisión para reestructuraciones	Provisión para reestructuraciones
+484	igual	Provisión para protección y remediación del medio ambiente	Provisión para protección y remediación del medio ambiente
+485	igual	Provisión para gastos de responsabilidad social	Provisión para gastos de responsabilidad social
+486	igual	Provisión para garantías	Provisión para garantías
+487	ELIMINADA	Provisión por activos por derecho de uso	
+489	igual	Otras provisiones	Otras provisiones
+49	igual	PASIVO DIFERIDO	PASIVO DIFERIDO
+491	CAMBIA	Impuesto a la renta diferido	Impuesto a las ganancias diferido
+4911	CAMBIA	Impuesto a la renta diferido – Patrimonio	Impuesto a las ganancias diferido – Patrimonio
+4912	CAMBIA	Impuesto a la renta diferido – Resultados	Impuesto a las ganancias diferido – Resultados
+492	CAMBIA	Participaciones de los trabajadores diferidas	Ganancia por venta de activo con arrendamiento posterior
+4921	ELIMINADA	Participaciones de los trabajadores diferidas – Patrimonio	
+4922	ELIMINADA	Participaciones de los trabajadores diferidas – Resultados	
+493	CAMBIA	Intereses diferidos	Subsidios recibidos diferidos
+4931	ELIMINADA	Intereses no devengados en transacciones con terceros	
+4932	ELIMINADA	Intereses no devengados en medición a valor descontado	
+494	CAMBIA	Ganancia en venta con arrendamiento financiero paralelo	Pasivo del contrato
+4941	NUEVA		Programa de fidelización de clientes
+4942	NUEVA		Contrato de consultoría TI
+4943	NUEVA		Otros
+495	ELIMINADA	Subsidios recibidos diferidos	
+496	ELIMINADA	Ingresos diferidos	
+497	ELIMINADA	Costos diferidos	
+50	igual	CAPITAL	CAPITAL
+501	igual	Capital social	Capital social
+5011	igual	Acciones	Acciones
+5012	igual	Participaciones	Participaciones
+502	igual	Acciones en tesorería	Acciones en tesorería
+51	igual	ACCIONES DE INVERSIÓN	ACCIONES DE INVERSIÓN
+511	igual	Acciones de inversión	Acciones de inversión
+512	igual	Acciones de inversión en tesorería	Acciones de inversión en tesorería
+52	igual	CAPITAL ADICIONAL	CAPITAL ADICIONAL
+521	igual	Primas (descuento) de acciones	Primas (descuento) de acciones
+522	igual	Capitalizaciones en trámite	Capitalizaciones en trámite
+5221	igual	Aportes	Aportes
+5222	igual	Reservas	Reservas
+5223	igual	Acreencias	Acreencias
+5224	igual	Utilidades	Utilidades
+5225	NUEVA		Componente de patrimonio en instrumentos financieros compuestos
+523	igual	Reducciones de capital pendientes de formalización	Reducciones de capital pendientes de formalización
+524	NUEVA		Pago basado en acciones
+56	igual	RESULTADOS NO REALIZADOS	RESULTADOS NO REALIZADOS
+561	CAMBIA	Diferencia en cambio de inversiones permanentes en entidades extranjeras	Diferencia de cambio de inversión neta en el extranjero
+562	igual	Instrumentos financieros – Coberturas	Instrumentos financieros – Coberturas
+563	ELIMINADA	Resultado en activos o pasivos financieros mantenidos para negociación	
+5631	ELIMINADA	Ganancia	
+5632	ELIMINADA	Pérdida	
+564	ELIMINADA	Resultado en otros activos o pasivos por inversiones financieras	
+5641	ELIMINADA	Ganancia	
+5642	ELIMINADA	Pérdida	
+565	ELIMINADA	Resultado en activos o pasivos financieros mantenidos para negociación – Compra	
+5651	igual	Ganancia	Ganancia
+5652	igual	Pérdida	Pérdida
+57	igual	EXCEDENTE DE REVALUACIÓN	EXCEDENTE DE REVALUACIÓN
+571	igual	Excedente de revaluación	Excedente de revaluación
+5711	ELIMINADA	Propiedad de inversión	
+57111	ELIMINADA	Adquisición directa	
+57112	ELIMINADA	Arrendamiento financiero	
+5712	CAMBIA	Propiedad, planta y equipo	Propiedades, planta y equipo
+57121	igual	Adquisición directa	Adquisición directa
+57122	igual	Arrendamiento financiero	Arrendamiento financiero
+5713	CAMBIA	Intangibles	Activos intangibles
+5714	ELIMINADA	Activos por derecho de uso - arrendamiento operativo	
+5715	NUEVA		Impuesto a las ganancias diferido
+572	ELIMINADA	Excedente de revaluación – Acciones liberadas recibidas	
+573	ELIMINADA	Participación en excedente de revaluación – Inversiones en entidades relacionadas	
+58	igual	RESERVAS	RESERVAS
+581	igual	Reinversión	Reinversión
+582	igual	Legal	Legal
+583	igual	Contractuales	Contractuales
+584	igual	Estatutarias	Estatutarias
+585	igual	Facultativas	Facultativas
+586	NUEVA		Participación en otros cambios patrimoniales de entidades relacionadas
+589	igual	Otras reservas	Otras reservas
+59	igual	RESULTADOS ACUMULADOS	RESULTADOS ACUMULADOS
+591	igual	Utilidades no distribuidas	Utilidades no distribuidas
+5911	igual	Utilidades acumuladas	Utilidades acumuladas
+5912	CAMBIA	Ingresos de años anteriores	Efecto de corrección de errores de años anteriores
+5913	NUEVA		Efecto de cambio de política contable
+592	igual	Pérdidas acumuladas	Pérdidas acumuladas
+5921	igual	Pérdidas acumuladas	Pérdidas acumuladas
+5922	CAMBIA	Gastos de años anteriores	Efecto de corrección de errores de años anteriores
+5923	NUEVA		Efecto de cambio de política contable
+593	NUEVA		Efectos de adopción por primera vez de las NIIF
+60	igual	COMPRAS	COMPRAS
+601	igual	Mercaderías	Mercaderías
+6011	igual	Mercaderías	Mercaderías
+602	igual	Materias primas	Materias primas
+603	igual	Materiales auxiliares, suministros y repuestos	Materiales auxiliares, suministros y repuestos
+6031	igual	Materiales auxiliares	Materiales auxiliares
+6032	igual	Suministros	Suministros
+6033	igual	Repuestos	Repuestos
+604	igual	Envases y embalajes	Envases y embalajes
+6041	igual	Envases	Envases
+6042	igual	Embalajes	Embalajes
+605	NUEVA		Descuentos obtenidos por pronto pago
+606	NUEVA		Descuentos, rebajas y bonificaciones obtenidos por compras
+6061	NUEVA		Descuentos, rebajas y bonificaciones obtenidos
+60611	NUEVA		Terceros
+60612	NUEVA		Relacionadas
+609	igual	Costos vinculados con las compras	Costos vinculados con las compras
+6091	igual	Costos vinculados con las compras de mercaderías	Costos vinculados con las compras de mercaderías
+60911	igual	Transporte	Transporte
+60912	igual	Seguros	Seguros
+60913	igual	Derechos aduaneros	Derechos aduaneros
+60914	igual	Comisiones	Comisiones
+60919	igual	Otros costos	Otros costos
+6092	igual	Costos vinculados con las compras de materias primas	Costos vinculados con las compras de materias primas
+60921	igual	Transporte	Transporte
+60922	igual	Seguros	Seguros
+60923	igual	Derechos aduaneros	Derechos aduaneros
+60924	igual	Comisiones	Comisiones
+60925	igual	Otros costos	Otros costos
+6093	CAMBIA	Costos vinculados con las compras de materiales, suministros y repuestos	Costos vinculados con las compras de materiales, suministros y
+60931	igual	Transporte	Transporte
+60932	igual	Seguros	Seguros
+60933	igual	Derechos aduaneros	Derechos aduaneros
+60934	igual	Comisiones	Comisiones
+60935	igual	Otros costos	Otros costos
+6094	igual	Costos vinculados con las compras de envases y embalajes	Costos vinculados con las compras de envases y embalajes
+60941	igual	Transporte	Transporte
+60942	igual	Seguros	Seguros
+60943	igual	Derechos aduaneros	Derechos aduaneros
+60944	igual	Comisiones	Comisiones
+60945	igual	Otros costos	Otros costos
+61	CAMBIA	Variación de 71 Variación de la 81 Producción del ejercicio	VARIACIÓN DE INVENTARIOS
+611	igual	Mercaderías	Mercaderías
+6111	igual	Mercaderías	Mercaderías
+612	igual	Materias primas	Materias primas
+6121	igual	Materias primas	Materias primas
+613	igual	Materiales auxiliares, suministros y repuestos	Materiales auxiliares, suministros y repuestos
+6131	igual	Materiales auxiliares	Materiales auxiliares
+6132	igual	Suministros	Suministros
+6133	igual	Repuestos	Repuestos
+614	igual	Envases y embalajes	Envases y embalajes
+6141	igual	Envases	Envases
+6142	igual	Embalajes	Embalajes
+62	CAMBIA	Gastos de personal 72 Producción de activo 82 Valor agregado	GASTOS DE PERSONAL Y DIRECTORES
+621	igual	Remuneraciones	Remuneraciones
+6211	igual	Sueldos y salarios	Sueldos y salarios
+6212	igual	Comisiones	Comisiones
+6213	igual	Remuneraciones en especie	Remuneraciones en especie
+6214	igual	Gratificaciones	Gratificaciones
+6215	igual	Vacaciones	Vacaciones
+6216	NUEVA		Pago basado en acciones
+622	igual	Otras remuneraciones	Otras remuneraciones
+623	igual	Indemnizaciones al personal	Indemnizaciones al personal
+624	igual	Capacitación	Capacitación
+625	igual	Atención al personal	Atención al personal
+627	igual	Seguridad, previsión social y otras contribuciones	Seguridad, previsión social y otras contribuciones
+6271	igual	Régimen de prestaciones de salud	Régimen de prestaciones de salud
+6272	igual	Régimen de pensiones - Aporte de empresa	Régimen de pensiones - Aporte de empresa
+6273	ELIMINADA	Seguro complementario de trabajo de riesgo, accidentes de trabajo y	
+6274	igual	Seguro de vida	Seguro de vida
+6275	ELIMINADA	Seguros particulares de prestaciones de salud – EPS y otros particulares	
+6276	igual	Caja de beneficios de seguridad social del pescador	Caja de beneficios de seguridad social del pescador
+6277	igual	Contribuciones al SENATI	Contribuciones al SENATI
+628	igual	Retribuciones al directorio	Retribuciones al directorio
+629	igual	Beneficios sociales de los trabajadores	Beneficios sociales de los trabajadores
+6291	igual	Compensación por tiempo de servicio	Compensación por tiempo de servicio
+6292	igual	Pensiones y jubilaciones	Pensiones y jubilaciones
+6293	igual	Otros beneficios post-empleo	Otros beneficios post-empleo
+6294	igual	Participación en las utilidades	Participación en las utilidades
+62941	ELIMINADA	Participación corriente	
+62942	ELIMINADA	Participación diferida	
+63	CAMBIA	Gastos de servicios 73 Descuentos, rebajas y 83 Excedente bruto	GASTOS DE SERVICIOS PRESTADOS POR TERCEROS
+631	igual	Transporte, correos y gastos de viaje	Transporte, correos y gastos de viaje
+6311	igual	Transporte	Transporte
+63111	NUEVA		De carga
+63112	NUEVA		De pasajeros
+6312	igual	Correos	Correos
+6313	igual	Alojamiento	Alojamiento
+6314	igual	Alimentación	Alimentación
+6315	igual	Otros gastos de viaje	Otros gastos de viaje
+632	igual	Asesoría y consultoría	Asesoría y consultoría
+6321	igual	Administrativa	Administrativa
+6322	igual	Legal y tributaria	Legal y tributaria
+6323	igual	Auditoría y contable	Auditoría y contable
+6324	igual	Mercadotecnia	Mercadotecnia
+6325	igual	Medioambiental	Medioambiental
+6326	igual	Investigación y desarrollo	Investigación y desarrollo
+6327	igual	Producción	Producción
+6328	NUEVA		Responsabilidad social
+6329	igual	Otros	Otros
+633	igual	Producción encargada a terceros	Producción encargada a terceros
+634	igual	Mantenimiento y reparaciones	Mantenimiento y reparaciones
+6341	igual	Propiedad de inversión	Propiedad de inversión
+6342	igual	Activos por derecho de uso	Activos por derecho de uso
+6343	CAMBIA	Propiedad, planta y equipo	Propiedades, planta y equipo
+6344	CAMBIA	Intangibles	Activos intangibles
+6345	igual	Activos biológicos	Activos biológicos
+635	igual	Alquileres	Alquileres
+6351	igual	Terrenos	Terrenos
+6352	igual	Edificaciones	Edificaciones
+6353	igual	Maquinarias y equipos de explotación	Maquinarias y equipos de explotación
+6354	igual	Equipo de transporte	Equipo de transporte
+6355	igual	Muebles y enseres	Muebles y enseres
+6356	igual	Equipos diversos	Equipos diversos
+636	igual	Servicios básicos	Servicios básicos
+6361	igual	Energía eléctrica	Energía eléctrica
+6362	igual	Gas	Gas
+6363	igual	Agua	Agua
+6364	igual	Teléfono	Teléfono
+6365	igual	Internet	Internet
+6366	igual	Radio	Radio
+6367	igual	Cable	Cable
+637	CAMBIA	Publicidad, publicaciones, relaciones públicas	Publicidad, publicaciones y relaciones públicas
+6371	igual	Publicidad	Publicidad
+6372	igual	Publicaciones	Publicaciones
+6373	igual	Relaciones públicas	Relaciones públicas
+638	igual	Servicios de contratistas	Servicios de contratistas
+639	igual	Otros servicios prestados por terceros	Otros servicios prestados por terceros
+6391	igual	Gastos bancarios	Gastos bancarios
+6392	igual	Gastos de laboratorio	Gastos de laboratorio
+64	CAMBIA	Gastos por tributos 74 Descuentos, rebajas y 84 Resultado de explotación	Gastos por tributos 84 Resultado de operación
+641	igual	Gobierno nacional	Gobierno nacional
+6411	igual	Impuesto general a las ventas y selectivo al consumo	Impuesto general a las ventas y selectivo al consumo
+6412	igual	Impuesto a las transacciones financieras	Impuesto a las transacciones financieras
+6413	igual	Impuesto temporal a los activos netos	Impuesto temporal a los activos netos
+6414	igual	Impuesto a los juegos de casino y máquinas tragamonedas	Impuesto a los juegos de casino y máquinas tragamonedas
+6415	igual	Regalías mineras	Regalías mineras
+6416	igual	Cánones	Cánones
+6419	igual	Otros	Otros
+642	igual	Gobierno regional	Gobierno regional
+643	igual	Gobierno local	Gobierno local
+6431	igual	Impuesto predial	Impuesto predial
+6432	igual	Arbitrios municipales y seguridad ciudadana	Arbitrios municipales y seguridad ciudadana
+6433	igual	Impuesto al patrimonio vehicular	Impuesto al patrimonio vehicular
+6434	igual	Licencia de funcionamiento	Licencia de funcionamiento
+6439	igual	Otros	Otros
+644	igual	Otros gastos por tributos	Otros gastos por tributos
+6442	igual	Contribución al SENCICO	Contribución al SENCICO
+6443	igual	Otros	Otros
+645	igual	Gastos en deuda tributaria	Gastos en deuda tributaria
+6451	igual	Intereses	Intereses
+6452	igual	intereses - fraccionamiento	Intereses - fraccionamiento
+6453	igual	Multas	Multas
+6454	igual	Costas y otros	Costas y otros
+65	CAMBIA	Otros gastos de 75 Otros ingresos de 85 Resultado antes de	Otros gastos de gestión 75 Otros ingresos de gestión 85 impuesto a las ganancias
+650	NUEVA		Gestión medioambiental y responsabilidad social
+651	igual	Seguros	Seguros
+652	igual	Regalías	Regalías
+653	igual	Suscripciones	Suscripciones
+654	igual	Licencias y derechos de vigencia	Licencias y derechos de vigencia
+655	ELIMINADA	Costo neto de enajenación de activos inmovilizados y operaciones discontinuadas	
+6551	igual	Costo neto de enajenación de activos inmovilizados	Costo neto de enajenación de activos inmovilizados
+65511	CAMBIA	Inversiones mobiliarias	Inversiones financieras
+65512	igual	Propiedades de inversión	Propiedades de inversión
+65513	igual	Activos por derecho de uso - arrendamiento financiero	Activos por derecho de uso - arrendamiento financiero
+65514	CAMBIA	Propiedad, planta y equipo	Propiedades, planta y equipo
+65515	CAMBIA	Intangibles	Activos intangibles
+65516	igual	Activos biológicos	Activos biológicos
+6552	igual	Operaciones discontinuadas – Abandono de activos	Operaciones discontinuadas – Abandono de activos
+65521	igual	Propiedades de inversión	Propiedades de inversión
+65522	igual	Activos por derecho de uso - Arrendamiento financiero	Activos por derecho de uso - Arrendamiento financiero
+65523	CAMBIA	Propiedad, planta y equipo	Propiedades, planta y equipo
+65524	CAMBIA	Intangibles	Activos intangibles
+65525	igual	Activos biológicos	Activos biológicos
+656	igual	Suministros	Suministros
+657	NUEVA		Pérdida por participación en resultados de entidades relacionadas
+6572	NUEVA		Pérdida por participación en negocios conjuntos
+658	CAMBIA	Gestión medioambiental	Diferencia de cambio
+6581	NUEVA		Operación
+6582	NUEVA		Inversión
+659	igual	Otros gastos de gestión	Otros gastos de gestión
+6591	igual	Donaciones	Donaciones
+6592	igual	Sanciones administrativas	Sanciones administrativas
+6593	NUEVA		Otros gastos de gestión
+66	CAMBIA	Perdida por 76 Ganancia por medición	valor razonable y valor impuesto las ganancias
+661	igual	Activo realizable	Activo realizable
+6611	igual	Mercaderías	Mercaderías
+6612	igual	Productos terminados	Productos terminados
+6613	igual	Activos no corrientes mantenidos para la venta	Activos no corrientes mantenidos para la venta
+66131	igual	Propiedades de inversión	Propiedades de inversión
+66132	CAMBIA	Propiedad, planta y equipo	Propiedades, planta y equipo
+66133	CAMBIA	Intangibles	Activos intangibles
+66134	igual	Activos biológicos	Activos biológicos
+662	igual	Activo inmovilizado	Activo inmovilizado
+6621	igual	Propiedades de inversión	Propiedades de inversión
+6622	igual	Activos biológicos	Activos biológicos
+67	igual	Gastos financieros 77 Ingresos financieros	Gastos financieros 77 Ingresos financieros
+671	igual	Gastos en operaciones de endeudamiento y otros	Gastos en operaciones de endeudamiento y otros
+6711	igual	Préstamos de instituciones financieras y otras entidades	Préstamos de instituciones financieras y otras entidades
+6712	igual	Contratos de arrendamiento financiero	Contratos de arrendamiento financiero
+6713	ELIMINADA	Emisión y colocación de instrumentos representativos de deuda y	
+6714	igual	Documentos vendidos o descontados	Documentos vendidos o descontados
+672	igual	Pérdida por instrumentos financieros derivados	Pérdida por instrumentos financieros derivados
+6721	NUEVA		Relacionados con obtención de financiación
+6722	NUEVA		Inversiones financieras
+6723	NUEVA		Instrumentos financieros representativos de derecho patrimonial
+673	igual	Intereses por préstamos y otras obligaciones	Intereses por préstamos y otras obligaciones
+6731	igual	Préstamos de instituciones financieras y otras entidades	Préstamos de instituciones financieras y otras entidades
+67311	igual	Instituciones financieras	Instituciones financieras
+67312	igual	Otras entidades	Otras entidades
+6732	igual	Contratos de arrendamiento financiero	Contratos de arrendamiento financiero
+6733	igual	Otros instrumentos financieros por pagar	Otros instrumentos financieros por pagar
+6734	igual	Documentos vendidos o descontados	Documentos vendidos o descontados
+6735	igual	Obligaciones emitidas	Obligaciones emitidas
+6736	igual	Obligaciones comerciales	Obligaciones comerciales
+674	igual	Gastos en operaciones de factoraje (factoring)	Gastos en operaciones de factoraje (factoring)
+6741	igual	Pérdida en instrumentos vendidos	Pérdida en instrumentos vendidos
+675	ELIMINADA	Descuentos concedidos por pronto pago	
+676	igual	Diferencia de cambio	Diferencia de cambio
+6761	NUEVA		Activos monetarios
+6762	NUEVA		Pasivos monetarios
+677	igual	Pérdida por medición de activos y pasivos financieros al valor razonable	Pérdida por medición de activos y pasivos financieros al valor razonable
+6771	ELIMINADA	Inversiones mantenidas para negociación	
+6772	igual	Otras inversiones financieras	Otras inversiones financieras
+6773	igual	Otros	Otros
+678	ELIMINADA	Participación en resultados de entidades relacionadas	
+6781	ELIMINADA	Participación en los resultados de subsidiarias y asociadas bajo el método	
+6782	ELIMINADA	Participaciones en negocios conjuntos	
+679	igual	Otros gastos financieros	Otros gastos financieros
+6791	igual	Primas por opciones	Primas por opciones
+6792	igual	Gastos financieros en medición a valor descontado	Gastos financieros en medición a valor descontado
+6793	igual	Gastos financieros en actualización de activos por derecho de uso	Gastos financieros en actualización de activos por derecho de uso
+6799	NUEVA		Otros gastos financieros
+68	CAMBIA	Valuación y 78 Cargas cubiertas por 88 Impuesto a la renta	VALUACIÓN Y DETERIORO DE ACTIVOS Y PROVISIONES
+681	igual	Depreciación de propiedades de inversión	Depreciación de propiedades de inversión
+6811	CAMBIA	Edificaciones	Propiedades de inversión – Costo
+68111	CAMBIA	Costo	Edificaciones
+68112	ELIMINADA	Revaluación	
+68113	ELIMINADA	Costo de financiación	
+6812	NUEVA		Propiedades de inversión – Costos por préstamos
+68121	NUEVA		Edificaciones
+682	CAMBIA	Depreciación de activos por derecho de uso - arrendamiento financiero	Depreciación de propiedades de inversión - Arrendamiento financiero
+6821	CAMBIA	Propiedades de inversión	Propiedades de inversión – Arrendamiento financiero – Costo
+68211	igual	Edificaciones	Edificaciones
+6822	ELIMINADA	Propiedad, planta y equipo	
+68221	ELIMINADA	Edificaciones	
+68222	ELIMINADA	Maquinarias y equipos de explotación	
+68223	ELIMINADA	Unidades de transporte	
+68225	ELIMINADA	Equipos diversos	
+683	CAMBIA	Depreciación de activos por derecho de uso - arrendamiento operativo	Depreciación de propiedades, planta y equipo
+6831	CAMBIA	Depreciación de activos por derecho de uso - arrendamiento operativo	Propiedades, planta y equipo – Costo
+68311	CAMBIA	Edificaciones	Plantas productoras
+68312	CAMBIA	Maquinarias y equipos de explotación	Edificaciones, instalaciones y mejoras en locales arrendados
+68313	CAMBIA	Unidades de transporte	Maquinaria y equipo de explotación
+68314	NUEVA		Unidades de transporte
+68315	CAMBIA	Equipos diversos	Muebles y enseres
+68316	NUEVA		Equipos diversos
+68317	NUEVA		Herramientas
+68318	NUEVA		Unidades de reemplazo
+6832	NUEVA		Propiedades, planta y equipo – Revaluación
+68321	NUEVA		Plantas productoras
+68322	NUEVA		Edificaciones, instalaciones y mejoras en locales arrendados
+68323	NUEVA		Maquinaria y equipo de explotación
+68324	NUEVA		Unidades de transporte
+68325	NUEVA		Muebles y enseres
+68326	NUEVA		Equipos diversos
+68327	NUEVA		Herramientas
+68328	NUEVA		Unidades de reemplazo
+6833	NUEVA		Propiedades, planta y equipo - Costos por préstamos
+68331	NUEVA		Plantas productoras en desarrollo
+68332	NUEVA		Edificaciones, instalaciones y mejoras en locales arrendados
+68333	NUEVA		Maquinaria y equipo de explotación
+68334	NUEVA		Equipos diversos
+684	CAMBIA	Depreciación de propiedad, planta y equipo	Depreciación de propiedades, planta y equipo - Arrendamiento financiero
+6841	CAMBIA	Depreciación de propiedad, planta y equipo - Costo	Propiedades, planta y equipo - Arrendamiento financiero – Costo
+68410	ELIMINADA	Plantas productoras	
+68411	CAMBIA	Edificaciones	Plantas productoras
+68412	CAMBIA	Maquinarias y equipos de explotación	Edificaciones
+68413	CAMBIA	Unidades de transporte	Maquinarias y equipos de explotación
+68414	CAMBIA	Muebles y enseres	Unidades de transporte
+68415	CAMBIA	Equipos diversos	Muebles y enseres
+68416	CAMBIA	Herramientas y unidades de reemplazo	Equipos diversos
+6842	ELIMINADA	Depreciación de propiedad, planta y equipo - Revaluación	
+68420	ELIMINADA	Plantas productoras	
+68421	CAMBIA	Edificaciones	Plantas productoras
+68422	CAMBIA	Maquinarias y equipos de explotación	Edificaciones
+68423	CAMBIA	Unidades de transporte	Maquinarias y equipos de explotación
+68424	CAMBIA	Muebles y enseres	Unidades de transporte
+68425	CAMBIA	Equipos diversos	Muebles y enseres
+68426	CAMBIA	Herramientas y unidades de reemplazo	Equipos diversos
+6843	ELIMINADA	Depreciación de propiedad, planta y equipo - Costos de financiación	
+68430	ELIMINADA	Plantas productoras	
+68431	ELIMINADA	Edificaciones	
+68432	ELIMINADA	Maquinarias y equipos de explotación	
+685	igual	Depreciación de activos biológicos en producción	Depreciación de activos biológicos en producción
+6851	CAMBIA	Depreciación de activos biológicos en producción - costo	Activos biológicos en producción – Costo
+68511	igual	Activos biológicos de origen animal	Activos biológicos de origen animal
+68512	igual	Activos biológicos de origen vegetal	Activos biológicos de origen vegetal
+6852	CAMBIA	Depreciación de activos biológicos en producción - costo de financiación	Activos biológicos en producción - Costos por préstamos
+68521	igual	Activos biológicos de origen animal	Activos biológicos de origen animal
+68522	igual	Activos biológicos de origen vegetal	Activos biológicos de origen vegetal
+686	CAMBIA	Amortización de intangibles	Amortización de activos intangibles
+6861	CAMBIA	Amortización de intangibles – Costo	Activos intangibles – Costo
+68611	igual	Concesiones, licencias y otros derechos	Concesiones, licencias y otros derechos
+68612	igual	Patentes y propiedad industrial	Patentes y propiedad industrial
+68613	igual	Programas de computadora (software)	Programas de computadora (software)
+68614	igual	Costos de exploración y desarrollo	Costos de exploración y desarrollo
+68615	igual	Fórmulas, diseños y prototipos	Fórmulas, diseños y prototipos
+68619	igual	Otros activos intangibles	Otros activos intangibles
+6862	CAMBIA	Amortización de intangibles – Revaluación	Activos intangibles – Revaluación
+68621	igual	Concesiones, licencias y otros derechos	Concesiones, licencias y otros derechos
+68622	igual	Patentes y propiedad industrial	Patentes y propiedad industrial
+68623	igual	Programas de computadora (software)	Programas de computadora (software)
+68624	igual	Costos de exploración y desarrollo	Costos de exploración y desarrollo
+68625	igual	Fórmulas, diseños y prototipos	Fórmulas, diseños y prototipos
+68629	igual	Otros activos intangibles	Otros activos intangibles
+6863	NUEVA		Activos intangibles – Costos por préstamos
+68631	NUEVA		Concesiones
+68632	NUEVA		Programas de computadora (software)
+68633	NUEVA		Costos de exploración y desarrollo
+68634	NUEVA		Fórmulas, diseños y prototipos
+68635	NUEVA		Otros activos intangibles
+687	igual	Valuación de activos	Valuación de activos
+6871	CAMBIA	Estimación de cuentas de cobranza dudosa	Deterioro por pérdida crediticia esperada o incurrida
+68711	igual	Cuentas por cobrar comerciales – Terceros	Cuentas por cobrar comerciales – Terceros
+68712	igual	Cuentas por cobrar comerciales – Relacionadas	Cuentas por cobrar comerciales – Relacionadas
+68713	igual	Cuentas por cobrar al personal, a los accionistas (socios) y	Cuentas por cobrar al personal, a los accionistas (socios) y
+68714	igual	Cuentas por cobrar diversas – Terceros	Cuentas por cobrar diversas – Terceros
+68715	igual	Cuentas por cobrar diversas – Relacionadas	Cuentas por cobrar diversas – Relacionadas
+68716	NUEVA		Activos del contrato
+68717	NUEVA		Préstamo a largo plazo a asociadas / negocios conjuntos
+6873	ELIMINADA	Desvalorización de inversiones mobiliarias	
+68731	CAMBIA	Inversiones a ser mantenidas hasta el vencimiento	Subsidiarias
+68732	CAMBIA	Instrumentos financieros representativos de derecho	Asociadas
+68733	NUEVA		Negocios conjuntos
+688	igual	Deterioro del valor de los activos	Deterioro del valor de los activos
+6881	NUEVA		Deterioro de propiedades de inversión
+68811	NUEVA		Terrenos
+68812	NUEVA		Edificaciones
+68813	NUEVA		Construcciones en curso
+6882	CAMBIA	Desvalorización de propiedad de inversión	Deterioro de propiedades de inversión - arrendamiento financiero
+68820	ELIMINADA	Planta productora en producción	
+68821	CAMBIA	Planta productora en desarrollo	Terrenos
+68822	CAMBIA	Terrenos	Edificaciones
+68823	ELIMINADA	Edificaciones	
+68824	ELIMINADA	Maquinarias y equipos de explotación	
+68825	ELIMINADA	Unidades de transporte	
+68826	ELIMINADA	Muebles y enseres	
+68827	ELIMINADA	Equipos diversos	
+68828	ELIMINADA	Herramientas y unidades de reemplazo	
+6883	CAMBIA	Desvalorización de propiedad, planta y equipo	Deterioro de propiedades, planta y equipo - Arrendamiento financiero
+68830	ELIMINADA	Planta productora en producción	
+68831	CAMBIA	Planta productora en desarrollo	Plantas productoras
+68832	igual	Terrenos	Terrenos
+68833	igual	Edificaciones	Edificaciones
+68834	igual	Maquinarias y equipos de explotación	Maquinarias y equipos de explotación
+68835	igual	Unidades de transporte	Unidades de transporte
+68836	igual	Muebles y enseres	Muebles y enseres
+68837	igual	Equipos diversos	Equipos diversos
+68838	ELIMINADA	Herramientas y unidades de reemplazo	
+6884	CAMBIA	Desvalorización de intangibles	Deterioro de propiedades, planta y equipo
+68841	CAMBIA	Concesiones, licencias y otros derechos	Planta productora
+68842	CAMBIA	Patentes y propiedad industrial	Terrenos
+68843	CAMBIA	Programas de computadora (software)	Edificaciones
+68844	CAMBIA	Costos de exploración y desarrollo	Maquinarias y equipos de explotación
+68845	CAMBIA	Fórmulas, diseños y prototipos	Unidades de transporte
+68846	CAMBIA	Otros activos intangibles	Muebles y enseres
+68847	CAMBIA	Plusvalía mercantil	Equipo/s diversos
+68848	NUEVA		Piezas de repuesto y unidades de reemplazo
+68849	NUEVA		Obras en curso
+6885	NUEVA		Deterioro de activos intangibles
+68851	NUEVA		Concesiones, licencias y otros derechos
+68852	NUEVA		Patentes y propiedad industrial
+68853	NUEVA		Programas de computadora (software)
+68854	NUEVA		Costos de exploración y desarrollo
+68855	NUEVA		Fórmulas, diseños y prototipos
+68857	NUEVA		Plusvalía
+68858	NUEVA		Criptoactivos
+68859	NUEVA		Otros activos intangibles
+6886	NUEVA		Costos de contrato con clientes
+68861	NUEVA		Costos del contrato
+68862	NUEVA		Costos para obtener contratos
+6889	CAMBIA	Desvalorización de activos biológicos en producción	Deterioro de activos biológicos en producción
+68891	igual	Activos biológicos de origen animal	Activos biológicos de origen animal
+68892	igual	Activos biológicos de origen vegetal	Activos biológicos de origen vegetal
+689	ELIMINADA	Provisiones	
+6891	igual	Provisión para litigios	Provisión para litigios
+68911	ELIMINADA	Provisión para litigios – Costo	
+68912	ELIMINADA	Provisión para litigios – Actualización financiera	
+6892	ELIMINADA	Provisión por desmantelamiento, retiro o rehabilitación del inmovilizado	
+68921	ELIMINADA	Provisión por desmantelamiento, retiro o rehabilitación del	
+68922	ELIMINADA	Provisión por desmantelamiento, retiro o rehabilitación del	
+6893	igual	Provisión para reestructuraciones	Provisión para reestructuraciones
+6894	igual	Provisión para protección y remediación del medio ambiente	Provisión para protección y remediación del medio ambiente
+68941	ELIMINADA	Provisión para protección y remediación del medio ambiente –	
+68942	ELIMINADA	Provisión para protección y remediación del medio ambiente –	
+6895	NUEVA		Provisión para gastos de responsabilidad social
+6896	igual	Provisión para garantías	Provisión para garantías
+68961	ELIMINADA	Provisión para garantías – Costo	
+68962	ELIMINADA	Provisión para garantías – Actualización financiera	
+6897	CAMBIA	Provisión por activos por derecho de uso	Provisión de pasivo por arrendamiento
+68971	ELIMINADA	Provisión por activos por derecho de uso arrendamiento	
+68972	ELIMINADA	Provisión por activos por derecho de uso arrendamiento	
+6899	igual	Otras provisiones	Otras provisiones
+69	CAMBIA	Costo de ventas 79 Cargas imputables a 89 Determinación del	Costo de ventas 79 cuentas de costos y 89
+691	igual	Mercaderías	Mercaderías
+6911	igual	Mercaderías - exportación	Mercaderías – exportación
+69111	igual	Terceros	Terceros
+69112	igual	Relacionadas	Relacionadas
+6912	igual	Mercaderías - venta local	Mercaderías - venta local
+69121	igual	Terceros	Terceros
+69122	igual	Relacionadas	Relacionadas
+692	igual	Productos terminados	Productos terminados
+6921	igual	Productos terminados - Exportación	Productos terminados – Exportación
+69211	igual	Terceros	Terceros
+69212	igual	Relacionadas	Relacionadas
+6922	igual	Productos terminados - Venta local	Productos terminados - Venta local
+69221	igual	Terceros	Terceros
+69222	igual	Relacionadas	Relacionadas
+6923	ELIMINADA	Costos de financiación – Productos terminados	
+69231	ELIMINADA	Terceros	
+69232	ELIMINADA	Relacionadas	
+6924	igual	Costos de producción no absorbido – Productos terminados	Costos de producción no absorbido – Productos terminados
+6925	igual	Costo de ineficiencia – Productos terminados	Costo de ineficiencia – Productos terminados
+693	CAMBIA	Servicios terminados	Servicios prestados
+6931	igual	Servicios – Exportación	Servicios – Exportación
+69311	igual	Terceros	Terceros
+69312	igual	Relacionadas	Relacionadas
+6932	igual	Servicios – local	Servicios – Local
+69321	igual	Terceros	Terceros
+69322	igual	Relacionadas	Relacionadas
+694	igual	Subproductos, desechos y desperdicios	Subproductos, desechos y desperdicios
+6941	igual	Subproductos	Subproductos
+69411	igual	Terceros	Terceros
+69412	igual	Relacionadas	Relacionadas
+6942	igual	Desechos y desperdicios	Desechos y desperdicios
+69421	igual	Terceros	Terceros
+69422	igual	Relacionadas	Relacionadas
+695	CAMBIA	Gastos por desvalorización de inventarios al costo	Gastos por deterioro de inventarios al costo
+6951	igual	Mercaderías	Mercaderías
+6952	igual	Productos terminados	Productos terminados
+6953	igual	Subproductos, desechos y desperdicios	Subproductos, desechos y desperdicios
+6954	igual	Productos en proceso	Productos en proceso
+6955	igual	Materias primas	Materias primas
+6956	igual	Materiales auxiliares, suministros y repuestos	Materiales auxiliares, suministros y repuestos
+6957	igual	Envases y embalajes	Envases y embalajes
+6958	igual	Inventarios por recibir	Inventarios por recibir
+70	igual	VENTAS	VENTAS
+701	igual	Mercaderías	Mercaderías
+7011	igual	Mercaderías - venta de exportación	Mercaderías - venta de exportación
+70111	igual	Terceros	Terceros
+70112	igual	Relacionadas	Relacionadas
+7012	igual	Mercaderías - venta local	Mercaderías - venta local
+70121	NUEVA		Terceros
+70122	NUEVA		Relacionadas
+702	igual	Productos terminados	Productos terminados
+7021	igual	Productos terminados - venta de exportación	Productos terminados - venta de exportación
+70211	igual	Terceros	Terceros
+70212	igual	Relacionadas	Relacionadas
+7022	igual	Productos terminados - venta local	Productos terminados - venta local
+70221	igual	Terceros	Terceros
+70222	igual	Relacionadas	Relacionadas
+703	CAMBIA	Servicios terminados	Servicios prestados
+7031	igual	Servicios – exportación	Servicios – exportación
+70311	igual	Terceros	Terceros
+70312	igual	Relacionadas	Relacionadas
+7032	igual	Servicios – local	Servicios – local
+70321	igual	Terceros	Terceros
+70322	igual	Relacionadas	Relacionadas
+704	igual	Subproductos, desechos y desperdicios	Subproductos, desechos y desperdicios
+7041	igual	Subproductos	Subproductos
+70411	igual	Terceros	Terceros
+70412	igual	Relacionadas	Relacionadas
+7042	igual	Desechos y desperdicios	Desechos y desperdicios
+70421	igual	Terceros	Terceros
+70422	igual	Relacionadas	Relacionadas
+706	NUEVA		Descuentos concedidos por pronto pago
+707	NUEVA		Ingresos de actividades ordinarias como agente
+709	igual	Devoluciones sobre ventas	Devoluciones sobre ventas
+7090	NUEVA		Mercaderías - Venta de exportación
+70901	NUEVA		Terceros
+7091	CAMBIA	Mercaderías - Venta de exportación	Mercaderías - Venta local
+70911	igual	Terceros	Terceros
+70912	igual	Relacionadas	Relacionadas
+7092	CAMBIA	Mercaderías - Venta local	Productos terminados - Venta de exportación
+70921	igual	Terceros	Terceros
+70922	igual	Relacionadas	Relacionadas
+7093	CAMBIA	Productos terminados - Venta de exportación	Productos terminados - Venta local
+70931	igual	Terceros	Terceros
+70932	igual	Relacionadas	Relacionadas
+7094	CAMBIA	Productos terminados - Venta local	Inventarios de servicios rechazados
+70941	igual	Terceros	Terceros
+70942	igual	Relacionadas	Relacionadas
+7095	CAMBIA	Inventarios de servicios rechazados	Subproductos, desechos y desperdicios
+70951	igual	Terceros	Terceros
+70952	igual	Relacionadas	Relacionadas
+7096	CAMBIA	Subproductos, desechos y desperdicios	Devoluciones esperadas
+70961	ELIMINADA	Terceros	
+70962	ELIMINADA	Relacionadas	
+7097	NUEVA		Contraprestación variable
+70971	NUEVA		Descuentos
+70972	NUEVA		Bonificaciones
+70973	NUEVA		Incentivos
+7098	NUEVA		Contraprestación pagadera a clientes
+7099	NUEVA		Otros
+70991	NUEVA		Programa de fidelización de clientes
+70992	NUEVA		Relacionadas
+70993	NUEVA		Otros
+71	igual	VARIACIÓN DE LA PRODUCCIÓN ALMACENADA	VARIACIÓN DE LA PRODUCCIÓN ALMACENADA
+711	igual	Variación de productos terminados	Variación de productos terminados
+7111	igual	Productos terminados	Productos terminados
+712	igual	Variación de subproductos, desechos y desperdicios	Variación de subproductos, desechos y desperdicios
+7121	igual	Subproductos	Subproductos
+7122	igual	Desechos y desperdicios	Desechos y desperdicios
+713	igual	Variación de productos en proceso	Variación de productos en proceso
+7131	igual	Productos en proceso de manufactura	Productos en proceso de manufactura
+714	igual	Variación de envases y embalajes	Variación de envases y embalajes
+7141	igual	Envases	Envases
+7142	igual	Embalajes	Embalajes
+715	igual	Variación de inventarios de servicios	Variación de inventarios de servicios
+7151	CAMBIA	Inventarios de servicios en	Inventarios de servicios en proceso
+72	igual	PRODUCCIÓN DE ACTIVO INMOVILIZADO	PRODUCCIÓN DE ACTIVO INMOVILIZADO
+721	igual	Propiedades de inversión	Propiedades de inversión
+7211	igual	Edificaciones	Edificaciones
+722	CAMBIA	Propiedad, planta y equipo	Propiedades, planta y equipo
+7220	igual	Planta productora	Planta productora
+7221	igual	Edificaciones	Edificaciones
+7222	igual	Maquinarias y otros equipos de explotación	Maquinarias y otros equipos de explotación
+7223	igual	Unidades de transporte	Unidades de transporte
+7224	igual	Muebles y enseres	Muebles y enseres
+7225	igual	Equipos diversos	Equipos diversos
+7226	NUEVA		Piezas de repuestos y unidades de reemplazo
+723	CAMBIA	Intangibles	Activos intangibles
+7231	igual	Programas de computadora (software)	Programas de computadora (software)
+7232	igual	Costos de exploración y desarrollo	Costos de exploración y desarrollo
+7233	igual	Fórmulas, diseños y prototipos	Fórmulas, diseños y prototipos
+724	igual	Activos biológicos	Activos biológicos
+7241	igual	Activos biológicos en desarrollo de origen animal	Activos biológicos en desarrollo de origen animal
+7242	igual	Activos biológicos en desarrollo de origen vegetal	Activos biológicos en desarrollo de origen vegetal
+725	CAMBIA	Costos de financiación capitalizados	Costos por préstamos capitalizados
+7251	CAMBIA	Costos de financiación – Propiedades de inversión	Costos por préstamos – Propiedades de inversión
+72511	ELIMINADA	Plantas productoras en desarrollo	
+72512	igual	Edificaciones	Edificaciones
+7252	CAMBIA	Costos de financiación – Propiedad, planta y equipo	Costos por préstamos – Propiedades, planta y equipo
+72521	igual	Plantas productoras en desarrollo	Plantas productoras en desarrollo
+72522	igual	Edificaciones	Edificaciones
+72523	igual	Maquinarias y otros equipos de explotación	Maquinarias y otros equipos de explotación
+72524	NUEVA		Unidades de transporte
+72525	NUEVA		Muebles y enseres
+72526	NUEVA		Equipos diversos
+7253	CAMBIA	Costos de financiación – Intangibles	Costos por préstamos – Activos intangibles
+7254	CAMBIA	Costos de financiación – Activos biológicos en desarrollo	Costos por préstamos – Activos biológicos en desarrollo
+72541	igual	Activos biológicos de origen animal	Activos biológicos de origen animal
+72542	igual	Activos biológicos de origen vegetal	Activos biológicos de origen vegetal
+73	ELIMINADA	DESCUENTOS, REBAJAS Y BONIFICACIONES OBTENIDOS	
+731	ELIMINADA	Descuentos, rebajas y bonificaciones obtenidos	
+7311	ELIMINADA	Terceros	
+7312	ELIMINADA	Relacionadas	
+74	ELIMINADA	DESCUENTOS, REBAJAS y BONIFICACIONES CONCEDIDOS	
+741	ELIMINADA	Descuentos, rebajas y bonificaciones concedidos	
+7411	ELIMINADA	Terceros	
+7412	ELIMINADA	Relacionadas	
+75	igual	OTROS INGRESOS DE GESTIÓN	OTROS INGRESOS DE GESTIÓN
+750	NUEVA		Ganancia por instrumento financiero derivado
+7501	NUEVA		Operación
+7502	NUEVA		Inversión
+751	igual	Servicios en beneficio del personal	Servicios en beneficio del personal
+752	igual	Comisiones y corretajes	Comisiones y corretajes
+753	igual	Regalías	Regalías
+754	igual	Alquileres	Alquileres
+7540	igual	Plantas productoras	Plantas productoras
+7541	igual	Terrenos	Terrenos
+7542	igual	Edificaciones	Edificaciones
+7543	igual	Maquinarias y equipos de explotación	Maquinarias y equipos de explotación
+7544	igual	Unidades de transporte	Unidades de transporte
+7545	igual	Equipos diversos	Equipos diversos
+755	ELIMINADA	Recuperación de cuentas de valuación	
+7551	CAMBIA	Recuperación – Cuentas de cobranza dudosa	Recuperación de deterioro de pérdida crediticia esperada o incurrida
+7552	CAMBIA	Recuperación – Desvalorización de inventarios	Recuperación de deterioro de inventarios
+7553	CAMBIA	Recuperación – Desvalorización de inversiones mobiliarias	Recuperación de deterioro de inversiones financieras
+7554	NUEVA		Recuperación de deterioro de propiedades de inversión
+7555	NUEVA		Recuperación de deterioro de propiedades, planta y equipo
+7556	NUEVA		Recuperación de deterioro de activos intangibles
+7557	NUEVA		Recuperación de deterioro de activos biológicos
+756	igual	Enajenación de activos inmovilizados	Enajenación de activos inmovilizados
+7561	CAMBIA	Inversiones mobiliarias	Inversiones financieras
+75611	NUEVA		Operación
+75612	NUEVA		Inversión
+7562	igual	Propiedades de inversión	Propiedades de inversión
+75621	NUEVA		Operación
+75622	NUEVA		Inversión
+7563	ELIMINADA	Activos adquiridos en arrendamiento financiero	
+7564	CAMBIA	Propiedad, planta y equipo	Propiedades, planta y equipo
+75641	NUEVA		Operación
+75642	NUEVA		Inversión
+7565	CAMBIA	Intangibles	Activos intangibles
+75651	NUEVA		Operación
+75652	NUEVA		Inversión
+7566	ELIMINADA	Activos biológicos	
+757	CAMBIA	Recuperación de deterioro de cuentas de activos inmovilizados	Participación en resultados de entidades relacionadas
+7571	ELIMINADA	Recuperación de deterioro de propiedades de inversión	
+7572	CAMBIA	Recuperación de deterioro de propiedad, planta y equipo	Ingresos por participaciones en negocios conjuntos
+7573	ELIMINADA	Recuperación de deterioro de intangibles	
+7574	ELIMINADA	Recuperación de deterioro de activos biológicos	
+758	NUEVA		Diferencia de cambio
+7581	NUEVA		Operación
+7582	NUEVA		Inversión
+759	igual	Otros ingresos de gestión	Otros ingresos de gestión
+7591	igual	Subsidios gubernamentales	Subsidios gubernamentales
+7592	igual	Reclamos al seguro	Reclamos al seguro
+7593	igual	Donaciones	Donaciones
+7594	igual	Devoluciones tributarias	Devoluciones tributarias
+7595	NUEVA		Ganancia por venta de activos con arrendamiento posterior
+7596	NUEVA		Rendimientos ganados
+75961	NUEVA		Depósitos en instituciones financieras
+75962	NUEVA		Cuentas por cobrar comerciales
+7599	igual	Otros ingresos de gestión	Otros ingresos de gestión
+76	CAMBIA	GANANCIA POR MEDICIÓN DE ACTIVOS NO FINANCIEROS AL VALOR RAZONABLE	Ganancia por medición de
+761	igual	Activo realizable	Activo realizable
+7611	igual	Mercaderías	Mercaderías
+7612	igual	Productos terminados	Productos terminados
+7613	igual	Activos no corrientes mantenidos para la venta	Activos no corrientes mantenidos para la venta
+76131	igual	Propiedades de inversión	Propiedades de inversión
+76132	CAMBIA	Propiedad, planta y equipo	Propiedades, planta y equipo
+76133	CAMBIA	Intangibles	Activos intangibles
+76134	igual	Activos biológicos	Activos biológicos
+762	igual	Activo inmovilizado	Activo inmovilizado
+7621	igual	Propiedades de inversión	Propiedades de inversión
+7622	igual	Activos biológicos	Activos biológicos
+77	igual	INGRESOS FINANCIEROS	INGRESOS FINANCIEROS
+771	igual	Ganancia por instrumento financiero derivado	Ganancia por instrumento financiero derivado
+7711	NUEVA		Relacionados con obtención de financiación
+7712	NUEVA		Inversiones financieras
+7713	NUEVA		Instrumentos financieros representativos de derecho patrimonial
+772	ELIMINADA	Rendimientos ganados	
+7721	ELIMINADA	Depósitos en instituciones financieras	
+7722	ELIMINADA	Cuentas por cobrar comerciales	
+7723	ELIMINADA	Préstamos otorgados	
+7724	ELIMINADA	Inversiones a ser mantenidas hasta el vencimiento	
+7725	ELIMINADA	Instrumentos financieros representativos de derecho patrimonial	
+773	igual	Dividendos	Dividendos
+774	igual	Ingresos en operaciones de factoraje (factoring)	Ingresos en operaciones de factoraje (factoring)
+775	ELIMINADA	Descuentos obtenidos por pronto pago	
+776	CAMBIA	Diferencia en cambio	Diferencia de cambio
+7761	NUEVA		Activos monetarios
+7762	NUEVA		Pasivos monetarios
+777	igual	Ganancia por medición de activos y pasivos financieros al valor razonable	Ganancia por medición de activos y pasivos financieros al valor razonable
+7771	CAMBIA	Inversiones mantenidas para negociación	Inversiones Financieras
+7772	igual	Otras inversiones	Otras inversiones
+7773	ELIMINADA	Otras	
+778	CAMBIA	Participación en resultados de entidades relacionadas	Intereses por préstamos medidos bajo tasa efectiva
+7781	ELIMINADA	Participación en los resultados de subsidiarias y asociadas bajo el método	
+7782	ELIMINADA	Ingresos por participaciones en negocios conjuntos	
+779	igual	Otros ingresos financieros	Otros ingresos financieros
+7792	igual	Ingresos financieros en medición a valor descontado	Ingresos financieros en medición a valor descontado
+7793	NUEVA		Otros ingresos financieros
+78	igual	CARGAS CUBIERTAS POR PROVISIONES	CARGAS CUBIERTAS POR PROVISIONES
+781	igual	Cargas cubiertas por provisiones	Cargas cubiertas por provisiones
+79	igual	CARGAS IMPUTABLES A CUENTAS DE COSTOS Y GASTOS	CARGAS IMPUTABLES A CUENTAS DE COSTOS Y GASTOS
+791	igual	Cargas imputables a cuentas de costos y gastos	Cargas imputables a cuentas de costos y gastos
+792	igual	Gastos financieros imputables a cuentas de inventarios	Gastos financieros imputables a cuentas de inventarios
+80	igual	MARGEN COMERCIAL	MARGEN COMERCIAL
+801	igual	Margen comercial	Margen comercial
+81	igual	PRODUCCIÓN DEL EJERCICIO	PRODUCCIÓN DEL EJERCICIO
+811	igual	Producción de bienes	Producción de bienes
+812	igual	Producción de servicios	Producción de servicios
+813	igual	Producción de activo inmovilizado	Producción de activo inmovilizado
+82	igual	VALOR AGREGADO	VALOR AGREGADO
+821	igual	Valor agregado	Valor agregado
+83	igual	EXCEDENTE BRUTO (INSUFICIENCIA BRUTA) DE EXPLOTACIÓN	EXCEDENTE BRUTO (INSUFICIENCIA BRUTA) DE EXPLOTACIÓN
+831	igual	Excedente bruto (insuficiencia bruta) de explotación	Excedente bruto (insuficiencia bruta) de explotación
+84	CAMBIA	RESULTADO DE EXPLOTACIÓN	RESULTADO DE OPERACIÓN
+841	CAMBIA	Resultado de explotación	Resultado de operación
+85	CAMBIA	RESULTADO ANTES DE IMPUESTO A LAS GANANCIAS	RESULTADO ANTES DE IMPUESTO A LAS GANANCIAS Y FINANCIAMIENTO
+851	ELIMINADA	Resultado antes del impuesto a las ganancias	
+86	NUEVA		RESULTADO ANTES DE IMPUESTO A LAS GANANCIAS
+88	igual	IMPUESTO A LAS GANANCIAS	IMPUESTO A LAS GANANCIAS
+881	igual	Impuesto a las ganancias – Corriente	Impuesto a las ganancias – Corriente
+882	igual	Impuesto a las ganancias – Diferido	Impuesto a las ganancias – Diferido
+883	NUEVA		Impuesto a las ganancias – Diferencia de cambio
+8831	NUEVA		Ganancia por diferencia de cambio
+8832	NUEVA		Pérdida por diferencia de cambio
+89	igual	DETERMINACIÓN DEL RESULTADO DEL EJERCICIO	DETERMINACIÓN DEL RESULTADO DEL EJERCICIO
+891	igual	Utilidad	Utilidad
+892	igual	Pérdida	Pérdida
+91	NUEVA		Gastos de operación 92 Gastos de inversión 93 Gastos de financiamiento
+92	NUEVA		GASTOS DE INVERSIÓN
+93	NUEVA		GASTOS DE FINANCIAMIENTO

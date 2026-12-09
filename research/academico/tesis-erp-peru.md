@@ -1,6 +1,6 @@
 # Tesis peruanas sobre implementación de ERP: verificación y extracción
 
-Fecha: 2026-12-04. Fuente de partida: sección 4 de `research_notes/Conocimiento ERP mercado peruano/benchmark_erp_y_academia.md`.
+Fecha: 2026-12-04. Fuente de partida: sección 4 de `research/informes/conocimiento-erp-mercado-peruano/notas/benchmark_erp_y_academia.md`.
 
 **Método.** Se abrió cada URL. Los PDF se descargaron en `sources/academia/` y su texto se extrajo en `sources/texto/academia-<slug>.txt`. Los metadatos se tomaron de la API de ALICIA (`alicia.concytec.gob.pe/vufind/api/v1`) y de las API DSpace 7 de UNI y UPC. Las páginas que se citan siguen la numeración impresa del documento.
 
@@ -241,7 +241,7 @@ Fecha: 2026-12-04. Fuente de partida: sección 4 de `research_notes/Conocimiento
 
 **Advertencia metodológica.** Casi todas las cifras de antes y después (T17a–d, A1) vienen de informes de suficiencia profesional escritos por quien implementó, sin grupo de control. Sirven como orden de magnitud, no como evidencia causal.
 
-## Lecciones para un equipo que construye ERP
+## Lecciones para TWNSTUDIOS
 
 1. **La localización es el foso competitivo.** El GAP de G4S (detracción por socio en SAP B1) y los ajustes de tipo de cambio en Odoo (A2) muestran que los ERP extranjeros fallan en lo peruano. Conviene modelar desde el inicio:
    - la detracción por **bien o servicio** (artículo y tipo de operación), y no solo por proveedor;

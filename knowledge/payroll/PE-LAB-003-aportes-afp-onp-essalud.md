@@ -11,8 +11,11 @@ vigente_desde: 2026-08-01
 vigente_hasta: null
 fecha_verificacion: 2026-12-04
 nivel_evidencia: A/E
-estado: borrador (parcial)
+estado: borrador
 validado_por: null
+fuente_local:
+  - sources/oficial/ds-015-2026-tr.pdf (texto: sources/texto/ds-015-2026-tr.txt)
+  - sources/oficial/sbs/comision_prima.htm (tabla SBS de comisiones y primas)
 ---
 
 ## Tasas del trabajador dependiente
@@ -58,11 +61,33 @@ El D.S. 015-2026-TR fija un segundo tramo de S/ 70 (RMV de S/ 1 300), pero su vi
 - Maestro de administradoras abierto: nuevas entidades desde 2027 y códigos AFPnet históricos (ver [[PE-LAB-002]]).
 - Tipo de comisión por trabajador (flujo, mixta, saldo) con vigencia.
 
-## Pendiente
+## Entidades y estados
+
+- `AfiliacionPensionaria(trabajador, sistema[ONP|AFP], administradora, cuspp, tipo_comision[flujo|mixta|saldo], vigente_desde, vigente_hasta)`: un registro por cambio; nunca se sobrescribe.
+- `TasaSPP(administradora, tipo_comision, concepto[aporte|prima|comision], tasa, devengue_desde, devengue_hasta, fuente)`.
+- `RMA(periodo_desde, periodo_hasta, monto, fuente)`, trimestral.
+- `AporteCalculado(planilla, trabajador, devengue, concepto, base, tasa, importe)`: queda fijo al cerrar la planilla, aunque luego cambie la tasa.
+
+## Casos de prueba (datos sintéticos)
+
+Redondeo a 2 decimales, mitad hacia arriba, por concepto (`[INFERENCIA]`, pendiente de DEC-007).
+
+| # | Caso | Resultado esperado |
+|---|---|---|
+| 1 | AFP Integra, comisión sobre flujo, remuneración S/ 3 000, devengue nov-2026 | Aporte 300,00 · prima 1,37 % = 41,10 · comisión 1,55 % = 46,50 · **retención 387,60**. EsSalud del empleador 270,00 |
+| 2 | El mismo trabajador, devengue ene-2027 | Prima 1,12 % = 33,60 · **retención 380,10** (cambia por devengue, no por fecha de pago) |
+| 3 | Devengue dic-2026 pagado en ene-2027 | Prima 1,37 %: manda el devengue |
+| 4 | AFP Prima, flujo, remuneración S/ 15 000, devengue nov-2026 | Prima sobre la RMA: 12 732,70 × 1,37 % = 174,44 · aporte 1 500,00 · comisión 240,00 · **retención 1 914,44**. RMA de fuente E **[NV]** |
+| 5 | AFP Habitat, comisión sobre saldo, S/ 3 000, nov-2026 | Aporte 300,00 + prima 41,10 = **341,10**; la comisión no se retiene en planilla |
+| 6 | ONP, S/ 2 000 | ONP 13 % = **260,00**; EsSalud 180,00 |
+| 7 | Trabajador que elige comisión sobre saldo en ene-2027 | Devengues hasta may-2027 con su comisión sobre flujo; desde jun-2027, comisión mixta **[NV]** |
+
+## Preguntas abiertas para el especialista
 
 - Confirmar en la página de la SBS (descarga manual; bloquea clientes automáticos) las tasas y la RMA de diciembre de 2026.
-- Resolución SBS que regula el cambio de comisión.
+- Resolución SBS que regula el cambio de comisión y la mecánica de la comisión mixta.
 - Tasas de EsSalud agrario, SCTR y Vida Ley.
+- ¿Cuándo aplica la base mínima de EsSalud (RMV) a trabajadores a tiempo parcial o con días no laborados?
 
 ## Fuentes
 

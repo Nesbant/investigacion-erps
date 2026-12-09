@@ -23,7 +23,7 @@ fuente_local:
   - sources/repos/thegreenter_greenter/packages/ws/src/Ws/Services/ (SunatEndpoints.php, BillSender.php, SummarySender.php, ExtService.php, ConsultCdrService.php)
   - sources/repos/thegreenter_greenter/packages/ws/src/Ws/Api/ApiFactory.php
   - sources/repos/giansalex_lycet/README.md
-  - research_notes/CPE 2027 RS 048 y 143/anexo_parte2_see_y_otros.md (anexo 6 y anexos B y C, tal como los reproduce la RS 048)
+  - research/informes/cpe-2027-rs-048-y-143/notas/anexo_parte2_see_y_otros.md (anexo 6 y anexos B y C, tal como los reproduce la RS 048)
 relacionadas: [PE-CPE-001, PE-CPE-002, PE-CPE-003]
 ---
 
@@ -125,7 +125,7 @@ Seguridad: **WS-Security UsernameToken**. El usuario es **RUC + usuario SOL secu
 
 - **GRE** (guía de remisión): API REST **asíncrona con ticket**, autenticada por OAuth2 (*grant type* `password`, `client_id`/`client_secret` creados en SOL y usuario SOL), con *scope* `https://api-cpe.sunat.gob.pe`.
   - Fuente: Greenter `ApiFactory.php` (nivel B); plan, sección 2.5.
-  - Las rutas exactas están en el "Manual de servicios GRE" de `cpe.sunat.gob.pe` (**403**, descarga manual pendiente).
+  - Rutas según `thegreenter/gre-api` (`sources/repos/thegreenter_gre-api/openapi.yaml`, nivel C): token en `https://api-seguridad.sunat.gob.pe/v1/clientessol/{client_id}/oauth2/token/`; envío en `https://api-cpe.sunat.gob.pe/v1/contribuyente/gem/comprobantes/{filename}`; consulta en `.../contribuyente/gem/comprobantes/envios/{numTicket}`. **[NV]** contra el "Manual de servicios GRE" oficial (403, descarga manual pendiente).
 - **Consulta integrada de validez de CPE** (lado compras): API REST con OAuth2 en `api-seguridad.sunat.gob.pe` (plan, sección 2.6).
 - **SIRE:** API REST (PE-ACC-001).
 
@@ -178,7 +178,7 @@ Seguridad: **WS-Security UsernameToken**. El usuario es **RUC + usuario SOL secu
 
 | Concepto | Debe | Haber |
 |---|---|---|
-| Servicio mensual del OSE o PSE (gravado) | 6343 Mantenimiento y reparaciones de intangibles o 6391 / 6399 Otros servicios prestados por terceros **[NV: subcuenta según política]**; 40111 IGV crédito fiscal | 4212 Emitidas |
+| Servicio mensual del OSE o PSE (gravado) | 6344 Mantenimiento y reparaciones – intangibles o 639 Otros servicios prestados por terceros **[NV: subcuenta según política]**; 40111 IGV crédito fiscal | 4212 Emitidas |
 | Certificado digital (vigencia de 1 a 3 años) | 18x Gastos pagados por adelantado, y luego 63x por devengo **[INFERENCIA]** | 4212 / 104 |
 | Comprobante fuera de plazo (no es comprobante) | Sin asiento de venta válido para el adquirente. Riesgo de contingencia (infracción del art. 174 del Código Tributario) **[NV]** | |
 

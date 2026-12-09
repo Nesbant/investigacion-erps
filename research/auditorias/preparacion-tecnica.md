@@ -1,8 +1,10 @@
 # Preparación técnica: ¿puede el equipo empezar a construir el ERP?
 
+> **Histórico (2026-12-04).** Evaluó las 9 fichas que existían ese día; varias conclusiones ya no aplican. El estado actual está en `docs/registro-fichas.md` y `docs/matriz-modulos.md`.
+
 - **Fecha:** 2026-12-04
 - **Mirada:** arquitecto de software y tech lead de una software factory pequeña.
-- **Insumos leídos:** `plan-investigacion-erp-peru.md` (v0.3), las 9 fichas de `knowledge/`, `regulations/changelog.md`, `research/industry-cases/benchmark-odoo-enterprise-y-sap-b1-peru.md`, `research/academic-research/tesis-erp-peru.md` (patrones y lecciones) e inspección superficial de `sources/repos/` (licencias, estructura, README). No se ejecutó código de esos repositorios.
+- **Insumos leídos:** `plan-investigacion-erp-peru.md` (v0.3), las 9 fichas de `knowledge/`, `regulations/changelog.md`, `research/casos-industria/benchmark-odoo-enterprise-y-sap-b1-peru.md`, `research/academico/tesis-erp-peru.md` (patrones y lecciones) e inspección superficial de `sources/repos/` (licencias, estructura, README). No se ejecutó código de esos repositorios.
 - **Advertencia:** ninguna ficha está validada por un contador (`validado_por: null` en las 9). Lo que sigue evalúa la preparación de ingeniería, no la exactitud tributaria.
 
 ---
@@ -30,7 +32,7 @@ El riesgo mayor no es técnico: es empezar a codificar un "ERP genérico" sin cl
 
 | Artefacto | Estado | Utilidad para construir |
 |---|---|---|
-| Plan v0.3 con 12 principios de diseño | Borrador para revisión | Alta: son requisitos no funcionales de arquitectura (vigencia, catálogos versionados, padrones consultados, mecanismo de integración explícito) |
+| Plan v0.3 con 12 principios de diseño | Borrador para Sagar | Alta: son requisitos no funcionales de arquitectura (vigencia, catálogos versionados, padrones consultados, mecanismo de integración explícito) |
 | 9 fichas normativas (CPE 2027, libros y SIRE, detracciones TXT, IGV MYPE, percepciones, PLAME/AFPnet, aportes, depreciación, mermas) | Borrador, nivel A en su mayoría, 0 validadas | Alta para reglas y casos; cubren 9 de las 23 fichas candidatas de la sección 5.1 |
 | 39 casos de prueba con datos sintéticos en las fichas | Texto libre | Media: derivables a pruebas, pero sin oráculo validado y varios marcados [NV] |
 | Vigilancia normativa (`regulations/changelog.md`) | Una revisión hecha | Alta: es el embrión del proceso de mantenimiento |
@@ -63,8 +65,8 @@ El riesgo mayor no es técnico: es empezar a codificar un "ERP genérico" sin cl
 
 | Opción | A favor | En contra | Licencia |
 |---|---|---|---|
-| **A. Odoo Community + módulos propios peruanos** | Contabilidad, inventario, compras, ventas, usuarios, permisos, multiempresa y multimoneda ya resueltos. `l10n_pe` da plan de cuentas e impuestos. Los huecos que ni Enterprise cubre (retenciones, percepciones, SIRE por API, TXT de detracciones, anticipos, PLAME) son justo el diferencial que identificó el benchmark | Hay que construir el equivalente de `l10n_pe_edi` (CPE) y `l10n_pe_reports` (PLE/SIRE), que Odoo ya vende en Enterprise: se compite contra el propio Odoo. Migración de módulos en cada versión anual. Python y el ORM de Odoo no están en el stack documentado del equipo (el stack web actual del equipo). `l10n_pe` solo trae IGV 18 % (PE-TAX-011) | LGPL-3: los módulos propios pueden distribuirse con licencia propia si solo usan Odoo como biblioteca; **requiere confirmación legal y decisión del responsable del proyecto** (principio 12) |
-| **B. Revender/implementar Odoo Enterprise + extensiones** | CPE, GRE, PLE y kardex PLE ya existen. Menor riesgo de certificación. El equipo vende implementación y los módulos que faltan | Costo de licencia por usuario sin fuente en el repo (no se estima). Código Enterprise no auditable. El cliente queda atado a Odoo S.A. y a Digiflow vía IAP. Margen de servicio, no de producto | Propietaria (Enterprise) + módulos propios |
+| **A. Odoo Community + módulos propios peruanos** | Contabilidad, inventario, compras, ventas, usuarios, permisos, multiempresa y multimoneda ya resueltos. `l10n_pe` da plan de cuentas e impuestos. Los huecos que ni Enterprise cubre (retenciones, percepciones, SIRE por API, TXT de detracciones, anticipos, PLAME) son justo el diferencial que identificó el benchmark | Hay que construir el equivalente de `l10n_pe_edi` (CPE) y `l10n_pe_reports` (PLE/SIRE), que Odoo ya vende en Enterprise: se compite contra el propio Odoo. Migración de módulos en cada versión anual. Python y el ORM de Odoo no están en el stack documentado del equipo (`estandar-desarrollo-web.md` es Astro, Tina, WordPress). `l10n_pe` solo trae IGV 18 % (PE-TAX-011) | LGPL-3: los módulos propios pueden distribuirse con licencia propia si solo usan Odoo como biblioteca; **requiere confirmación legal y decisión de Sagar** (principio 12) |
+| **B. Revender/implementar Odoo Enterprise + extensiones** | CPE, GRE, PLE y kardex PLE ya existen. Menor riesgo de certificación. TWNSTUDIOS vende implementación y los módulos que faltan | Costo de licencia por usuario sin fuente en el repo (no se estima). Código Enterprise no auditable. El cliente queda atado a Odoo S.A. y a Digiflow vía IAP. Margen de servicio, no de producto | Propietaria (Enterprise) + módulos propios |
 | **C. Producto propio con librería CPE abierta (Greenter u OpenUBL)** | Control total del modelo de datos con vigencia desde el día uno. Licencias MIT/Apache sin fricción. Greenter es PHP, el único lenguaje de servidor que el equipo ya opera | Hay que construir todo lo que no es CPE: contabilidad de partida doble, inventario, permisos, multiempresa, cierre, reportes. Es el camino más largo y el que más mantenimiento exige a un equipo pequeño | MIT / Apache-2.0 |
 | **D. Desde cero, incluida la capa CPE** | Ninguno relevante | Reimplementar firma XMLDSig, UBL, SOAP y GRE ya resueltos por librerías maduras | — |
 | **E. Delegar la capa CPE a un OSE/PSE con API (p. ej. Nubefact, desde S/ 70/mes según el plan)** combinable con A o C | Quita firma, certificado y envío del alcance; API JSON | Costo recurrente por cliente; dependencia de terceros; sigue habiendo que validar antes de enviar | Contrato comercial |
@@ -143,8 +145,8 @@ Ningún ADR existe. Lo que las fichas ya exigen:
 | Tema | Qué se sabe | Qué falta |
 |---|---|---|
 | Homologación | Existe en el repo la "Guía de Homologación GEM, Anexo 1" (dentro de xhandler-rust): grupos FF11–FF50 y BB11–BB50 con casos de factura, boleta, notas y resumen. El plan cita un manual de homologación OSE de 2017 marcado "antiguo" | **No está verificado qué proceso de homologación o validación exige hoy SUNAT a un sistema propio (SEE-Del) ni a un PSE.** [NV]. Es la primera pregunta de la fase de certificación |
-| Modalidad de emisión | Odoo documenta tres vías: IAP con Digiflow, Digiflow directo, SUNAT directo. Nubefact es OSE y PSE | Decidir si el equipo emite por SUNAT directo, vía OSE contratado o se registra como PSE. El padrón OSE/PSE vigente no está descargado |
-| Certificado digital | Necesario para SUNAT directo y OSE directo; el IAP de Odoo lo incluye. El DOAE exige firma con certificado propio, no del PSE (PE-CPE-001) | Quién lo compra (cliente o proveedor del ERP), dónde se custodia, renovación. Sin fuente de costo en el repo |
+| Modalidad de emisión | Odoo documenta tres vías: IAP con Digiflow, Digiflow directo, SUNAT directo. Nubefact es OSE y PSE | Decidir si TWNSTUDIOS emite por SUNAT directo, vía OSE contratado o se registra como PSE. El padrón OSE/PSE vigente no está descargado |
+| Certificado digital | Necesario para SUNAT directo y OSE directo; el IAP de Odoo lo incluye. El DOAE exige firma con certificado propio, no del PSE (PE-CPE-001) | Quién lo compra (cliente o TWNSTUDIOS), dónde se custodia, renovación. Sin fuente de costo en el repo |
 | Ambiente beta | SOAP de CPE tiene beta (xhandler `--beta`). **GRE no tiene beta** (README de xhandler-rust). SIRE: no investigado | Estrategia de pruebas para GRE y SIRE; credenciales de prueba |
 | Operación | Plazos de envío de 1, 3 y 7 días (PE-CPE-001); contingencia con declaración jurada | Monitoreo, alertas, soporte, respaldo de XML y CDR (conservación), runbook de rechazos |
 | Hito externo | Vigencia de la RS 048 el **1-ene-2027** y designaciones el **1-abr-2027** | Si el primer incremento emite CPE, nace ya con las reglas de 2027 |
@@ -166,11 +168,11 @@ Ningún ADR existe. Lo que las fichas ya exigen:
 | Riesgo | Evidencia | Mitigación propuesta |
 |---|---|---|
 | Sin contador validador | Decisión 2 del plan abierta; 0 fichas validadas | Contratar horas acotadas a validar los casos de prueba del primer incremento, no las fichas completas |
-| Equipo de una sola persona y sin horas asignadas | Decisión 3 abierta | Fijar horas y un responsable técnico antes de la fase de construcción |
+| Equipo con un practicante y sin horas asignadas | Decisión 3 abierta | Fijar horas y un responsable técnico antes de la fase de construcción |
 | Stack ajeno al de la casa | El estándar del equipo es web (Astro, Tina, WordPress/PHP); Odoo exige Python y su ORM | Pesa a favor de Greenter (PHP) o de un núcleo independiente con API |
 | Mantenimiento normativo continuo | 2026: RMV, PLAME 4.7, IGV MYPE, percepciones, SIRE, CPE y catálogos cambiaron; reforma SPOT anunciada sin norma | Presupuestar vigilancia semanal como costo fijo del producto, no del proyecto |
 | Dependencia de un mantenedor (Greenter) y APIs en transición (OpenUBL 6.0) | `UPGRADE-6.0.md`; README de xhandler-java | Encapsular la librería CPE detrás de una interfaz propia |
-| Licencias | LGPL-3 (Odoo), AGPL (OCA, descartado) | Decisión explícita del responsable del proyecto (principio 12) y, si se elige Odoo, consulta legal |
+| Licencias | LGPL-3 (Odoo), AGPL (OCA, descartado) | Decisión explícita de Sagar (principio 12) y, si se elige Odoo, consulta legal |
 | Adopción y resistencia del contador del cliente | Tesis T05, T17b, T04 | Capacitación y migración de saldos dentro del alcance |
 | Datos personales de planillas | Ley 29733, D.S. 016-2024-JUS | Diseño de accesos desde el primer modelo |
 
@@ -182,12 +184,12 @@ Ningún ADR existe. Lo que las fichas ya exigen:
 
 | # | Decisión | Quién | Desbloquea |
 |---|---|---|---|
-| 1 | Segmento y cliente piloto (con su régimen y tramo de ingresos) | Dirección / comercial | Alcance, MVP, prioridad de fichas P1 |
-| 2 | Plataforma: A (Odoo Community + módulos), B (Odoo Enterprise + extensiones) o C (producto propio con Greenter/OpenUBL) | Dirección, con este documento | Lenguaje, modelo de datos, estimación |
-| 3 | Licencias aceptables (LGPL-3 de Odoo) | Dirección | Opción A |
-| 4 | Contador aliado y horas de validación | Dirección | Oráculo de pruebas |
-| 5 | Modalidad de emisión CPE: SUNAT directo, OSE contratado o PSE | Tech lead + dirección | Certificación, costos recurrentes |
-| 6 | Horas del equipo y responsable técnico | Dirección | Cronograma real |
+| 1 | Segmento y cliente piloto (con su régimen y tramo de ingresos) | Sagar / comercial | Alcance, MVP, prioridad de fichas P1 |
+| 2 | Plataforma: A (Odoo Community + módulos), B (Odoo Enterprise + extensiones) o C (producto propio con Greenter/OpenUBL) | Sagar, con este documento | Lenguaje, modelo de datos, estimación |
+| 3 | Licencias aceptables (LGPL-3 de Odoo) | Sagar | Opción A |
+| 4 | Contador aliado y horas de validación | Sagar | Oráculo de pruebas |
+| 5 | Modalidad de emisión CPE: SUNAT directo, OSE contratado o PSE | Tech lead + Sagar | Certificación, costos recurrentes |
+| 6 | Horas del equipo y responsable técnico | Sagar | Cronograma real |
 
 ---
 
@@ -208,8 +210,8 @@ El primer incremento propuesto es **independiente de la plataforma**: un núcleo
 
 Estimación cualitativa por fase:
 
-- **Pasos 0–1:** bajo en ingeniería, alto en dependencia de la dirección y del cliente. Es el cuello de botella.
-- **Pasos 2–4:** medio. Mucho trabajo manual de datos y de redacción; adecuado para un perfil junior con revisión del tech lead.
+- **Pasos 0–1:** bajo en ingeniería, alto en dependencia de Sagar y del cliente. Es el cuello de botella.
+- **Pasos 2–4:** medio. Mucho trabajo manual de datos y de redacción; adecuado para el practicante con revisión del tech lead.
 - **Paso 5:** bajo si se usa Greenter u OpenUBL; el riesgo está en credenciales y certificado, no en el código.
 - **Paso 6:** medio. Acotado y sin integraciones en línea.
 - **Paso 7 en adelante:** alto y continuo. La certificación, las colas y el mantenimiento normativo dominan el esfuerzo; con la opción C se suma todo el núcleo contable.

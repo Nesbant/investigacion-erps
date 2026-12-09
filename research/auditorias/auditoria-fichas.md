@@ -1,5 +1,7 @@
 # Auditoría de las fichas de conocimiento (contraste con fuentes)
 
+> **Histórico (2026-12-04).** Evaluó las 9 fichas que existían ese día; varias conclusiones ya no aplican. El estado actual está en `docs/registro-fichas.md` y `docs/matriz-modulos.md`.
+
 - Fecha: 2026-12-04
 - Alcance: las 9 fichas de `knowledge/`, el plan `plan-investigacion-erp-peru.md` y las fuentes locales de `sources/oficial/` y `sources/texto/`.
 - Método: para cada ficha se eligieron entre 3 y 5 afirmaciones críticas para el software y se cotejaron con la fuente local que cita la ficha (grep o sed sobre los `.txt` y `.tsv`). Las fichas sin fuente local se revisaron con búsquedas web en dominios oficiales (máximo 2 por ficha). También se recalculó la aritmética de los casos de prueba. Las fichas no se modificaron.

@@ -1,9 +1,11 @@
 # Cobertura funcional de la base de conocimiento frente a un ERP peruano mínimo viable
 
+> **Histórico (2026-12-04).** Evaluó las 9 fichas que existían ese día; varias conclusiones ya no aplican. El estado actual está en `docs/registro-fichas.md` y `docs/matriz-modulos.md`.
+
 - **Fecha:** 2026-12-04
 - **Pregunta:** ¿Con la base de conocimiento actual, un equipo de software podría construir un ERP para pymes peruanas? ¿Qué falta?
 - **Perspectiva:** consultor funcional de ERP en Perú (contabilidad, SUNAT, planillas, logística), escéptico.
-- **Material leído:** `plan-investigacion-erp-peru.md` (v0.3), las 9 fichas de `knowledge/`, `reports/Conocimiento ERP mercado peruano.md` (vistazo), `research/industry-cases/benchmark-odoo-enterprise-y-sap-b1-peru.md`. Se revisó además qué fuentes crudas existen en `sources/` y `regulations/changelog.md`, sin leerlas a fondo.
+- **Material leído:** `plan-investigacion-erp-peru.md` (v0.3), las 9 fichas de `knowledge/`, `research/informes/conocimiento-erp-mercado-peruano/informe.md` (vistazo), `research/casos-industria/benchmark-odoo-enterprise-y-sap-b1-peru.md`. Se revisó además qué fuentes crudas existen en `sources/` y `regulations/changelog.md`, sin leerlas a fondo.
 - **Búsquedas web:** ninguna. Todo lo que se marca como faltante es obligación conocida y estable (gratificaciones, vacaciones, CTS, boleta de pago, representación impresa del CPE, cronograma de vencimientos); no hizo falta confirmarlo.
 
 ## Criterios
